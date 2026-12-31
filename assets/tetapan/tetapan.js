@@ -51,7 +51,7 @@ document.addEventListener('keydown',e=>{ if(e.key==='Escape'&&!menu.hidden){ ope
 const dlg=$('ttDlg'), f=$('ttForm'), say=$('ttSay'), reset=$('ttReset'), playBtn=$('ttPlay'), KEPT='Pilihan anda disimpan dalam peranti ini sahaja.';
 let undo=null;
 function sync(){
-  f.elements.kurang.checked=JsSet.calm(); f.elements.lagu.value=JsSet.get('lagu');
+  f.elements.teks.value=JsSet.get('teks'); f.elements.kurang.checked=JsSet.calm(); f.elements.lagu.value=JsSet.get('lagu');
   f.elements.vol.value=JsSet.get('vol'); $('ttVolO').textContent=JsSet.get('vol')+'%';
   playBtn.textContent=note==='Memuatkan…'?note:cur?'Hentikan muzik':'Mainkan muzik';
   $('ttMusSay').textContent=note==='Tidak dapat dimainkan'?'Muzik tidak dapat dimainkan. Sila cuba sekali lagi.':'';
