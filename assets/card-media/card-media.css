@@ -79,7 +79,7 @@
 }
 
 .cm-credit:hover {
-  color: var(--lime);
+  color: var(--accent);
   border-color: rgba(220, 235, 148, .45);
 }
 
@@ -104,7 +104,7 @@
   font-family: 'Amiri', 'Noto Serif', Georgia, serif;
   font-size: 32px;
   line-height: 1.25;
-  color: var(--lime);
+  color: var(--accent);
   word-break: break-word;
 }
 
@@ -155,8 +155,8 @@
 }
 
 .cm-lb-close:hover {
-  border-color: var(--lime);
-  color: var(--lime);
+  border-color: var(--accent);
+  color: var(--accent);
 }
 
 .cm-lb-shot {
@@ -187,7 +187,7 @@
 }
 
 .cm-lb-meta a {
-  color: var(--lime);
+  color: var(--accent);
   text-decoration: underline;
 }
 

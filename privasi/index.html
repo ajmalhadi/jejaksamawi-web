@@ -19,8 +19,8 @@
 <meta property="og:image" content="https://jejaksamawi.my/og-image.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&family=Amiri:wght@400;700&display=swap">
-<link rel="stylesheet" href="/assets/halaman.css?v=20270101">
-<script>try{document.documentElement.dataset.teks=JSON.parse(localStorage.getItem('js-tetapan')).teks||''}catch(e){}</script>
+<link rel="stylesheet" href="/assets/halaman.css?v=20270101b">
+<script>try{const t=JSON.parse(localStorage.getItem('js-tetapan'))||{},d=document.documentElement.dataset;d.teks=t.teks||'';if(t.tema==='cerah'||t.tema==='peranti'&&matchMedia('(prefers-color-scheme: light)').matches){d.tema='cerah';document.querySelector('meta[name=theme-color]')?.setAttribute('content','#F5F7F0')}}catch(e){}</script>
 <script data-goatcounter="https://jejaksamawi.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </head>
 <body>
@@ -51,7 +51,7 @@
 <p>Laman ini menggunakan penyedia luar untuk pengehosan, pangkalan data dan fon. Pelayan mereka mungkin berada di luar Malaysia. Apabila halaman dibuka, pelayar anda berhubung dengan pelayan penyedia ini, dan mereka boleh merekod alamat IP serta maklumat pelayar dalam log teknikal mengikut dasar privasi masing-masing. Kami tidak menerima log tersebut. Hubungi kami jika anda ingin mengetahui senarai penyedia.</p>
 <h3>Storan dalam peranti anda</h3>
 <p>Supaya laman lebih pantas dan boleh dibuka tanpa talian, pelayar anda boleh menyimpan salinan halaman dan data (cache dan IndexedDB). Salinan ini kekal dalam peranti anda dan tidak dihantar kepada kami. Anda boleh memadamnya melalui tetapan pelayar.</p>
-<p>Pilihan anda dalam panel Tetapan (seperti saiz teks, animasi dan muzik latar) dan kemajuan kembara anda juga disimpan dalam pelayar anda sahaja (localStorage), supaya kekal pada lawatan seterusnya.</p>
+<p>Pilihan anda dalam panel Tetapan (seperti saiz teks, tema, animasi dan muzik latar) dan kemajuan kembara anda juga disimpan dalam pelayar anda sahaja (localStorage), supaya kekal pada lawatan seterusnya.</p>
 
 <h2>4. Akaun media sosial Jejak Samawi</h2>
 <p>Jejak Samawi menerbitkan kandungan di TikTok, Instagram dan Threads. Untuk mengukur prestasi kandungan sendiri, kami menggunakan API rasmi platform tersebut (termasuk TikTok Login Kit dan Display API) <b>hanya untuk akaun Jejak Samawi sendiri</b>, selepas pemilik akaun memberi kebenaran.</p>
@@ -90,7 +90,7 @@
 <h3>3. When you browse this site</h3>
 <p><b>Visitor statistics.</b> We use a cookie-free analytics service, which records aggregate data such as pages viewed, referrers, browser and operating system, language, screen width, and country or region. It sets no cookies and does not store your IP address; the IP is used only briefly to estimate location and count unique visits.</p>
 <p><b>Technical providers.</b> The site uses external providers for hosting, its database and fonts. Their servers may be located outside Malaysia. Your browser connects to their servers, which may log your IP address and browser details under their own privacy policies. We do not receive those logs. Contact us if you would like the list of providers.</p>
-<p><b>Storage on your device.</b> Your browser may keep cached copies of pages and data (cache and IndexedDB) so the site loads faster and works offline. These stay on your device and are not sent to us. Your choices in the Settings panel (such as text size, animations and background music) and your progress in the guided journeys are also kept only in your browser (localStorage).</p>
+<p><b>Storage on your device.</b> Your browser may keep cached copies of pages and data (cache and IndexedDB) so the site loads faster and works offline. These stay on your device and are not sent to us. Your choices in the Settings panel (such as text size, theme, animations and background music) and your progress in the guided journeys are also kept only in your browser (localStorage).</p>
 <h3>4. Jejak Samawi's social media accounts</h3>
 <p>Jejak Samawi publishes on TikTok, Instagram and Threads. To measure the performance of its own content, it uses the platforms' official APIs (including TikTok Login Kit and Display API) <b>only for the Jejak Samawi accounts themselves</b>, after the account owner has authorised access. We read: basic profile information of the Jejak Samawi account (display name, avatar); account statistics (follower, following, likes and video counts); and the list of Jejak Samawi videos or posts with their statistics (views, likes, comments, shares, publish date).</p>
 <p>This data is stored in a private database that only the Jejak Samawi team can access, and is used for internal performance reports only. We do not access other users' accounts, read private messages, post on anyone's behalf, or collect the names or profiles of individual followers or commenters. Access tokens are stored as encrypted secrets and never shown on this site. Authorisation can be revoked at any time from the authorised-apps settings of the platform account; after that, no new data is read.</p>
