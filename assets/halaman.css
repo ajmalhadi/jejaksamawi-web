@@ -4,7 +4,7 @@
 :root[data-teks=besar]{--ts:1.15;--tl:1.06}
 :root[data-teks=paling]{--ts:1.3;--tl:1.12}
 /* Dark is the default; [data-tema=cerah] is the light theme chosen in Tetapan. Same values as index.html. */
-:root,[data-tema=cerah] .cm-static{
+:root,[data-tema=cerah] .cm-static-shot{
   --bg:#141A22;--hero:#1C2430;--surface:#1E2633;--surface-2:#273142;--line:#2E3949;--grid:rgba(255,255,255,.045);
   --ink:#F1F3EE;--ink-2:#C9D1DC;--muted:#9BA7B6;--lime:#DCEB94;--lime-ink:#17200C;--lime-hi:#E9F4B4;--accent:#DCEB94;
   --c-jtw:#DCEB94;--c-sh:#F38C75;--c-pl:#9CC8FF;--c-bg:#A5DDAF;--c-bj:#F1BC62;--c-jtm:#C9B8F5;--c-pk:#F5A9CB;--c-tn:#C8A27A;--c-tr:#F2DFB4;
