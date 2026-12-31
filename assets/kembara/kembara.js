@@ -1,6 +1,6 @@
 // Kembara: guided journeys told in chapters, step by step. Used by index.html (home page card and the #bab-… addresses).
 // Order in this file: chapter 1 and shared data, the five journeys, the menu of doors, chapters 2 to 7, then the code that draws and moves.
-// To add a chapter: push it to JOURNEYS, mark it ready in SERIES, and check every fact first (_rulebook/).
+// To add a chapter: push it to JOURNEYS, mark it ready in SERIES, and check every fact first.
 window.Kembara=(()=>{
 // The story, separate from the code, so that another journey can be added as another object like this one.
 // Source kinds: q = Quran, h = hadith or history, t = narration, genealogy books or the Bible.

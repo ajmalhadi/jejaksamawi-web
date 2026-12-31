@@ -2604,7 +2604,7 @@ function refStart(){
       .catch(err=>{ console.error(err); refP=null; sub.textContent='Senarai rujukan tidak dapat dimuatkan. Semak sambungan internet anda, kemudian buka tab ini sekali lagi.'; return false; }); }
   return refP;
 }
-// Add citations from Evolusi Bahasa (Supabase) and Jadual Bangsa (SG).
+// Add citations from Evolusi Bahasa and Jadual Bangsa (SG).
 async function refExtend(){
   const ex=[], ext=new Map();
   // texts: plain strings (Jadual Bangsa) or {text,sid,loc} (Evolusi Bahasa).
@@ -3084,13 +3084,13 @@ function jbInit(){
 // Unregistered family ids fall back to 'lain', never to 'isolat': a missing entry must not be shown as an isolate.
 const SG_FAM={semitik:['Semitik','#E8B04B'],mesir:['Mesir (Afro-Asia)','#F38C75'],berber:['Berber (Afro-Asia)','#C8A27A'],iran:['Iran (Indo-Eropah)','#9CC8FF'],anatolia:['Anatolia (Indo-Eropah)','#7E9CF0'],phrygia:['Phrygia (Indo-Eropah)','#C4A6F0'],armenia:['Armenia (Indo-Eropah)','#B9A4FF'],yunani:['Yunani (Indo-Eropah)','#5FC9D8'],turkik:['Turkik','#FF7A7A'],austronesia:['Austronesia','#FFE17A'],austroasia:['Austroasia','#B9D46A'],hurri:['Hurri-Urartu','#A5DDAF'],mongolik:['Mongolik','#F59AD3'],taikadai:['Tai-Kadai','#4FD1A5'],sinotibet:['Sino-Tibet','#D98A3D'],italik:['Italik (Indo-Eropah)','#E8607F'],kelt:['Kelt (Indo-Eropah)','#5DBB63'],jermanik:['Jermanik (Indo-Eropah)','#3C8DDB'],slavik:['Slavik (Indo-Eropah)','#B07CE0'],baltik:['Baltik (Indo-Eropah)','#A3B18A'],indoarya:['Indo-Arya (Indo-Eropah)','#FF9F1C'],dravida:['Dravida','#D4A5A5'],uralik:['Uralik','#B5835A'],tungusik:['Tungusik','#7A86FF'],koreanik:['Koreanik','#F7C6E0'],japonik:['Japonik','#F2F2B0'],hmongmien:['Hmong-Mien','#E76F51'],nakhdaghestan:['Nakh-Daghestan','#C2479B'],kaukasusbaratlaut:['Kaukasus Barat Laut','#9DAA3F'],kartvelia:['Kartvelia','#3FA796'],albania:['Albania (Indo-Eropah)','#D96C4F'],tokhari:['Tokhari (Indo-Eropah)','#8FB8DE'],nuristani:['Nuristan (Indo-Eropah)','#D9A441'],kushitik:['Kushitik (Afro-Asia)','#F2A65A'],chadik:['Chadik (Afro-Asia)','#D77A9B'],omotik:['Omotik (Afro-Asia)','#A98BD6'],atlantikkongo:['Atlantik-Kongo','#6FCF97'],mande:['Mande','#F2C94C'],nilotik:['Nilotik','#56B6E9'],songhay:['Songhay','#E08E79'],sahara:['Sahara','#CDB38B'],sudantengah:['Sudan Tengah','#9BD1C9'],dogon:['Dogon','#C58F5C'],ijoid:['Ijoid','#7FA7E8'],kru:['Kru','#B8D977'],furan:['Fur','#E3A3C7'],nubia:['Nubia','#E6C36A'],hadza:['Hadza','#B49FDC'],sandawe:['Sandawe','#86C5A4'],khoekwadi:['Khoe-Kwadi','#E9967A'],kxa:["Kx'a",'#8AC6D1'],tuu:['Tuu','#D3B2E5'],yeniseik:['Yeniseik','#89C2D9'],nivkh:['Nivkh','#D6A2AD'],chukotkokamchatka:['Chukotko-Kamchatka','#A8C686'],yukaghir:['Yukaghir','#C3A6D8'],hatti:['Hatti','#D4B483'],halmaherautara:['Halmahera Utara','#8ED081'],eskimoaleut:['Eskimo-Aleut','#8FD3F4'],athabaskaeyaktlingit:['Athabaska-Eyak-Tlingit','#F6A06B'],haida:['Haida','#B7A3E3'],algik:['Algik','#7BD389'],iroquoian:['Iroquoia','#F28482'],muskogean:['Muskogea','#E9C46A'],natchez:['Natchez','#A6B1E1'],siouan:['Sioux','#6CB4EE'],caddoan:['Caddo','#D9A5B3'],utoaztek:['Uto-Aztek','#FFB347'],kiowatanoan:['Kiowa-Tano','#94C9A9'],zuni:['Zuni','#D0A3BF'],sahaptian:['Sahaptia','#A3C4BC'],salish:['Salish','#7AA5D2'],wakashan:['Wakash','#C9A66B'],chinook:['Chinook','#B5C99A'],otomangue:['Oto-Mangue','#EE8E7B'],maya:['Maya','#5CC8A8'],mixezoque:['Mixe-Zoque','#C7B446'],totonaktepehua:['Totonak-Tepehua','#A393EB'],taraska:['Taraska','#E7A977'],misumalpa:['Misumalpa','#8DB1AB'],lenka:['Lenka','#D8B4A0'],chibcha:['Chibcha','#E57FA0'],arawak:['Arawak','#69B7CE'],karib:['Karib','#F0B67F'],quechua:['Quechua','#F4D35E'],aymara:['Aymara','#C48BD8'],uruchipaya:['Uru-Chipaya','#7FC8A9'],tupi:['Tupi','#8CCB5E'],yanomami:['Yanomami','#E29578'],chicham:['Chicham','#9FA8DA'],ticunayuri:['Ticuna-Yuri','#C2D076'],panotakana:['Pano-Takana','#DE9BC1'],makrojeteras:['Makro-Jê','#76C1D4'],bororoan:['Bororo','#D2A679'],warao:['Warao','#A9C6E8'],araucania:['Araucania','#E88873'],chon:['Chon','#92C7CF'],yamana:['Yahgan','#BBA0CA'],guaikuru:['Guaikuru','#D5C067'],charruan:['Charrúa','#9DBF9E'],pamanyungan:['Pama-Nyunga','#F08A5D'],tiwi:['Tiwi','#8BB9D6'],transnewguineateras:['Trans-New Guinea','#74C69D'],anim:['Anim','#CE97B0'],ndu:['Ndu','#D8BE6E'],kreol:['Kreol (bahasa campuran)','#F5B7C8'],isolat:['Isolat / tidak terkelas','#9BA7B6'],tidakterkelas:['Belum dikelaskan','#7F8B9A'],lain:['Keluarga bahasa belum didaftarkan','#C9D1DC']};
 const SG_LT={serap:['Diserap / digantikan','#9BA7B6',''],pecah:['Bercabang','#DCEB94',''],gabung:['Bergabung / memerintah','#DCEB94','6 3'],bahasa:['Tukar bahasa','#F1BC62','2 3'],dakwaan:['Dakwaan kesinambungan','#C9B8F5','1 4'],pewaris:['Pewaris wilayah','#5FC9D8','8 4']};
-// Lane data lives in Supabase (people_regions, people_groups, peoples, people_phases, people_links); see sgLoad().
+// Lane data comes from data/ (people_regions, people_groups, peoples, people_phases, people_links); see sgLoad().
 let SG_REG=[], SG_GRP=[], SG=[], SGL=[], sgBy={};
 const SGX=[[-3500,0],[-2000,.22],[-1000,.40],[0,.56],[1000,.76],[2026,1]];
 function sgx(y){ for(let i=1;i<SGX.length;i++){ const [y0,p0]=SGX[i-1],[y1,p1]=SGX[i]; if(y<=y1) return p0+(p1-p0)*(Math.max(y,y0)-y0)/(y1-y0); } return 1; }
 const sgYr=y=>y<0?`${-y} SM`:y===0?'0':`${y} M`;
 const sg={sel:null,hov:null,built:false,ro:null,reg:'',open:new Set()};
-// Load the lanes once from Supabase and rebuild the in-page shapes: SG_REG [id,name], SG_GRP [id,name,region], SG lanes, SGL links.
+// Load the lanes once and rebuild the in-page shapes: SG_REG [id,name], SG_GRP [id,name,region], SG lanes, SGL links.
 let sgP=null;
 function sgLoad(){
   if(sgP) return sgP;
@@ -3221,7 +3221,7 @@ function sgBuild(host){
       return {id:l.id,n:l.n,sub:[sgRegName(sgRegOf(l)),sgGrpName(l.g),ph.join(' · ')].filter(Boolean).join(' · '),txt:[(SG_FAM[l.fam]||[])[0],l.note,l.end].join(' ')}; }),
     id=>{ sgShow(id); const c=document.getElementById('sgCard'); if(c) c.scrollIntoView({behavior:'smooth',block:'center'}); });
 }
-// ---------- Evolusi Bahasa: 3D geographic neuron forest (data from Supabase; Three.js r128 loaded on first visit) ----------
+// ---------- Evolusi Bahasa: 3D geographic neuron forest (Three.js r128 loaded on first visit) ----------
 // Every language sits at its own place (longitude, latitude) and grows upward through time; families overlap where they meet. Focus levels: forest -> family -> branch.
 // Zoom-based labels with collision culling; wireframe only on the focused/selected branch or when zoomed close.
 let EB=[], EB_REFS=[], EB_REFSRC=[], EB_REFLINK=[], EB_CONTACT=[], EB_TRAD=[];
@@ -3873,7 +3873,7 @@ if(!Home.ready()) route();
 <script src="/assets/card-media/card-media.js?v=20261231c"></script>
 <script>
 // Jejak Samawi - data loader.
-// The data is read from ready-made files in data/, built from Supabase by .github/scripts/build_data.py:
+// The data is read from ready-made files in data/:
 // core.json first (tree, map, search); card details, references, peoples and languages when they are needed.
 // 'no-cache' = the browser keeps the files but asks each time whether there is a newer one.
 const siteFile=(name,res,onBytes)=>(res||fetch(`/data/${name}.json`,{cache:'no-cache'})).then(async res=>{

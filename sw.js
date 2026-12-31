@@ -2,7 +2,7 @@
 // - Page (HTML): network first, so new versions show right away; cached copy when offline.
 // - Icons, fonts and libraries: served from cache, refreshed in the background.
 // - Data files (/data/): network first, saved copy when offline.
-// - Supabase and analytics are not touched here.
+// - Analytics is not touched here.
 const VERSION = 'js-v3';
 const SHELL = ['./', 'index.html', 'manifest.webmanifest', 'favicon.svg', 'favicon-32.png',
                'apple-touch-icon.png', 'icon-192.png', 'icon-512.png'];
