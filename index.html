@@ -896,6 +896,18 @@ body:has(#tab-utama.on) .sitefoot{margin-top:0}
 @media (prefers-reduced-motion:reduce){.mus .bars i{animation:none!important}.hm-door{transition:none}}
 </style>
 <script>
+// Visitor settings, kept in this browser only. Runs first so that the page opens with them. Panel: assets/tetapan/.
+// JsSet.calm() = "Kurangkan animasi": the visitor's choice, otherwise the setting of the device.
+const JsSet=(()=>{ const KEY='js-tetapan', DEF={lagu:'dari-adam',vol:50}, mq=matchMedia('(prefers-reduced-motion: reduce)'); let own={};
+  const ok={kurang:v=>typeof v==='boolean',lagu:v=>v==='dari-adam'||v==='musafir-zaman',vol:v=>typeof v==='number'&&v>=0&&v<=100};
+  const clean=o=>Object.fromEntries(Object.entries(o||{}).filter(([k,v])=>Object.prototype.hasOwnProperty.call(ok,k)&&ok[k](v)));
+  try{ own=clean(JSON.parse(localStorage.getItem(KEY))); }catch(e){}
+  const calm=()=>own.kurang??mq.matches; let last=calm();
+  const apply=()=>{ const c=calm(); document.documentElement.classList.toggle('js-calm',c); if(c!==last){ last=c; dispatchEvent(new Event('js-calm')); } };
+  const replace=o=>{ own=clean(o); try{ if(Object.keys(own).length) localStorage.setItem(KEY,JSON.stringify(own)); else localStorage.removeItem(KEY); }catch(e){} apply(); };
+  mq.addEventListener?.('change',apply); apply();
+  return {calm,replace,get:k=>own[k]??DEF[k],set:o=>replace({...own,...o}),all:()=>({...own}),
+    isDefault:()=>calm()===mq.matches&&Object.keys(DEF).every(k=>(own[k]??DEF[k])===DEF[k])}; })();
 // Start the main data download now, side by side with the rest of the page. The loader at the end reads it.
 const coreRes=fetch('/data/core.json',{cache:'no-cache'}); coreRes.catch(()=>{});
 // Home first: with no address, #utama or a journey (#bab-…), the page shows before the data arrives.
@@ -906,6 +918,7 @@ if(/^#?(utama|bab-\d+-(langkah-\d+|tamat))?$/.test(location.hash)&&!(history.sta
 <link rel="stylesheet" href="/assets/kembara/kembara.css?v=20261231c">
 <link rel="stylesheet" href="/assets/rujukan/rujukan.css?v=5">
 <link rel="stylesheet" href="/assets/card-media/card-media.css?v=20261229a">
+<link rel="stylesheet" href="/assets/tetapan/tetapan.css?v=1">
 <!-- GoatCounter: privacy-friendly visitor analytics -->
 <script data-goatcounter="https://jejaksamawi.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </head>
@@ -930,6 +943,7 @@ if(/^#?(utama|bab-\d+-(langkah-\d+|tamat))?$/.test(location.hash)&&!(history.sta
   <button data-tab="rujukan" role="tab">Rujukan</button>
  </div>
   <button class="nrefresh" type="button" aria-label="Muat semula" title="Muat semula" onclick="this.classList.add('spin');setTimeout(()=>location.reload(),150)"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11a8.1 8.1 0 0 0-15.5-2M4 4v5h5"/><path d="M4 13a8.1 8.1 0 0 0 15.5 2M20 20v-5h-5"/></svg></button>
+  <button class="tt-gear" id="ttGear" type="button" aria-label="Tetapan" title="Tetapan" aria-haspopup="dialog"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.900 2.900l-.1-.1a1.700 1.700 0 0 0-2.800 1.200V21a2 2 0 0 1-4 0v-.1a1.700 1.700 0 0 0-2.900-1.200l-.1.1a2 2 0 1 1-2.800-2.900l.1-.1A1.700 1.700 0 0 0 3.100 14H3a2 2 0 0 1 0-4h.1a1.700 1.700 0 0 0 1.200-2.900l-.1-.1A2 2 0 1 1 7.100 4.200l.1.1A1.700 1.700 0 0 0 10 3.100V3a2 2 0 0 1 4 0v.1a1.700 1.700 0 0 0 2.900 1.200l.1-.1a2 2 0 1 1 2.800 2.900l-.1.1a1.700 1.700 0 0 0 1.200 2.800h.1a2 2 0 0 1 0 4h-.1a1.700 1.700 0 0 0-1.500 1z"/></svg></button>
 </div></nav>
 <main class="in tabs">
 
@@ -1056,6 +1070,15 @@ if(/^#?(utama|bab-\d+-(langkah-\d+|tamat))?$/.test(location.hash)&&!(history.sta
 </div>
 <div class="mus-menu" id="musMenu" role="group" aria-label="Pilih muzik latar" hidden><p>Pilih muzik latar</p><button type="button" data-track="dari-adam" aria-pressed="false"><span>Dari Adam</span><small>1:36</small></button><button type="button" data-track="musafir-zaman" aria-pressed="false"><span>Musafir Zaman</span><small>3:09</small></button><button type="button" class="off" id="musOff" hidden>Matikan muzik</button></div>
 <button class="mus" id="mus" type="button" aria-pressed="false" aria-expanded="false" aria-controls="musMenu" aria-label="Pilih muzik latar" title="Muzik latar"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/></svg><span class="t" id="musT">Muzik latar</span><span class="bars" aria-hidden="true"><i></i><i></i><i></i></span></button>
+<dialog class="tt-dlg" id="ttDlg" aria-labelledby="ttT"><div class="tt-top"><h2 id="ttT">Tetapan</h2><button class="tt-x" id="ttX" type="button" aria-label="Tutup tetapan"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+<form class="tt-set" id="ttForm">
+<fieldset><legend>Bahasa laman</legend><div class="tt-seg"><label><input type="radio" name="bahasa" value="ms" checked><span>Bahasa Melayu</span><i class="tt-on"></i></label><label class="tt-soon"><input type="radio" name="bahasa" value="en" disabled><span><span lang="en">English</span><small>Akan datang</small></span></label><label class="tt-soon"><input type="radio" name="bahasa" value="ar" disabled><span><span lang="ar" dir="rtl">العربية</span><small>Akan datang</small></span></label></div></fieldset>
+<fieldset><label class="tt-row"><span><b>Kurangkan animasi</b><span class="tt-hint">Glob berhenti berputar sendiri dan kesan bergerak dimatikan.</span></span><input class="tt-sw" type="checkbox" role="switch" name="kurang"></label></fieldset>
+<fieldset><legend>Muzik latar</legend><div class="tt-seg"><label><input type="radio" name="lagu" value="dari-adam"><span>Dari Adam</span><i class="tt-on"></i></label><label><input type="radio" name="lagu" value="musafir-zaman"><span>Musafir Zaman</span><i class="tt-on"></i></label></div>
+<label class="tt-vol"><span>Kelantangan</span><input type="range" name="vol" min="0" max="100" step="5"><output id="ttVolO"></output></label>
+<button type="button" class="tt-btn" id="ttPlay">Mainkan muzik</button><p class="tt-hint" id="ttMusSay" role="status"></p></fieldset>
+<div class="tt-end"><button type="button" class="tt-btn" id="ttReset">Kembalikan tetapan asal</button><p class="tt-hint" id="ttSay" role="status"></p></div>
+</form></dialog>
 <footer class="sitefoot"><div class="in"><div class="foot-top"><a class="foot-brand" href="/"><img src="/favicon.svg" width="32" height="32" alt=""><span>Jejak <i>Samawi</i></span></a><nav class="foot-social" aria-label="Media sosial Jejak Samawi"><a href="https://www.tiktok.com/@jejaksamawi.my" target="_blank" rel="noopener" aria-label="Jejak Samawi di TikTok" title="TikTok"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg></a><a href="https://www.instagram.com/jejaksamawi/" target="_blank" rel="noopener" aria-label="Jejak Samawi di Instagram" title="Instagram"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path fill="currentColor" d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></svg></a><a href="https://www.threads.net/@jejaksamawi" target="_blank" rel="noopener" aria-label="Jejak Samawi di Threads" title="Threads"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path fill="currentColor" d="M18.263 11.097c-.03-3.486-1.92-5.586-5.111-5.586-2.13 0-3.922.963-4.863 2.499l2.062 1.438c.535-.843 1.272-1.543 2.628-1.543 1.528 0 2.318.85 2.544 2.431a15 15 0 0 0-2.236-.173c-4.125 0-6.068 1.867-6.068 4.336s1.943 3.99 4.804 3.99c3.139 0 5.013-2.115 5.781-4.735.798.361 1.348 1.204 1.348 2.47 0 3.387-3.907 5.232-7.22 5.232-4.885 0-8.077-3.207-8.077-8.424 0-6.392 4.223-10.487 9.9-10.487 3.808 0 5.69 1.671 6.97 3.914l2.108-1.475C21.44 2.078 18.331 0 13.663 0 6.227 0 1.168 5.277 1.168 12.934c0 7 4.953 11.066 10.856 11.066 4.878 0 9.809-2.846 9.809-7.716 0-2.545-1.46-4.231-3.569-5.187m-6.33 4.855c-1.077 0-2.026-.512-2.026-1.453 0-1.483 1.822-1.934 3.606-1.934.678 0 1.34.045 1.927.173-.422 1.927-1.671 3.215-3.508 3.214Z"/></svg></a><a href="mailto:jejaksamawi@gmail.com" aria-label="E-mel Jejak Samawi" title="E-mel"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></a></nav></div><nav class="sitelinks" aria-label="Jelajah halaman"><a href="/pokok-induk/">Pokok Induk</a> <span aria-hidden="true">·</span> <a href="/tokoh/huruf-a/">Indeks tokoh A–Z</a> <span aria-hidden="true">·</span> <a href="/sungai-bangsa/">Jadual Bangsa</a> <span aria-hidden="true">·</span> <a href="/evolusi-bahasa/">Evolusi Bahasa</a> <span aria-hidden="true">·</span> <a href="/peta-induk/">Peta mengikut negara</a> <span aria-hidden="true">·</span> <a href="/rujukan/">Senarai rujukan</a></nav><p class="foot-legal">© 2026 Jejak Samawi · Hak cipta terpelihara · <a href="/tentang/">Tentang Kami</a> · <a href="/privasi/">Dasar Privasi</a> · <a href="/terma/">Terma Perkhidmatan</a></p></div></footer>
 
 <script>
@@ -1207,7 +1230,7 @@ function geoInit(root,p){
   const drawPins=()=>{const r=V.w/110; gp.innerHTML=p.geo.map((g,i)=>{if(g.lat==null) return ''; const x=X(g.lon),y=Y(g.lat);return `<g class="gpin" data-i="${i}" style="cursor:pointer"><circle cx="${x}" cy="${y}" r="${r*2.4}" fill="#0f1520" fill-opacity=".35"/><circle cx="${x}" cy="${y}" r="${r*1.1}" fill="#0f1520" stroke="#DCEB94" stroke-width="${r*.55}"/><circle cx="${x}" cy="${y}" r="${r*.35}" fill="#DCEB94"/><text x="${x+r*1.7}" y="${y-r*1.3+(i%2?r*3.6:0)}" font-size="${r*3}" font-weight="800" fill="#ffffff" stroke="#0f1520" stroke-width="${r*1.1}" paint-order="stroke">${i+1}</text></g>`}).join('');};
   let anim=null;
   const apply=()=>{svg.setAttribute('viewBox',`${V.x} ${V.y} ${V.w} ${V.h}`); drawPins();};
-  const go=(T,ms=450)=>{T=clamp({...T}); const S={...V}, t0=performance.now(); cancelAnimationFrame(anim); const st=now=>{const k=Math.min(1,(now-t0)/ms), e=k<.5?2*k*k:1-Math.pow(-2*k+2,2)/2; V={x:S.x+(T.x-S.x)*e,y:S.y+(T.y-S.y)*e,w:S.w+(T.w-S.w)*e,h:S.h+(T.h-S.h)*e}; apply(); if(k<1) anim=requestAnimationFrame(st);}; anim=requestAnimationFrame(st);};
+  const go=(T,ms=450)=>{T=clamp({...T}); cancelAnimationFrame(anim); if(JsSet.calm()){V=T; apply(); return;} const S={...V}, t0=performance.now(); const st=now=>{const k=Math.min(1,(now-t0)/ms), e=k<.5?2*k*k:1-Math.pow(-2*k+2,2)/2; V={x:S.x+(T.x-S.x)*e,y:S.y+(T.y-S.y)*e,w:S.w+(T.w-S.w)*e,h:S.h+(T.h-S.h)*e}; apply(); if(k<1) anim=requestAnimationFrame(st);}; anim=requestAnimationFrame(st);};
   const show=t=>{if(t){info.textContent=t; info.style.display='block';} else info.style.display='none';};
   const pick=(id,zoom)=>{sel=(sel===id&&!zoom)?null:id; paint(); if(sel){const c=paths[sel]; show((nameMs[sel]||c.nm)+(inv.has(sel)?' · wilayah berkaitan':'')); if(zoom!==false){const b=c.bb; go(fitBox(b[0],b[1],b[2],b[3],Math.max(4,(b[2]-b[0])*.35)));}} else show(null);};
   const hl=i=>root.parentNode.querySelectorAll('.gli').forEach(li=>li.style.background=(+li.dataset.i===i)?'rgba(220,235,148,.12)':'');
@@ -2256,7 +2279,7 @@ function mtMapInit(){
 }
 
 // ----- Front view and overview
-const FRONT_SRC='/assets/pokok.js?v=1';
+const FRONT_SRC='/assets/pokok.js?v=2';
 let mtF=null, mtFSmall=null, mtFWait=null, mtFPlayed=false, mtMiniOpen=true, mtMiniKey='';
 const mtUnsure=id=>mtDash(by[id])||!!by[id].people_link;
 const mtUpText=id=>{ const L=mtLineage(id), n=L.length-1, u=L.filter(e=>mtUnsure(e.id)).length;
@@ -2357,7 +2380,7 @@ function mtSelect(id,center){
   if(!cardReady(id)) cardLoad(id).then(()=>p.notes[0]||'',()=>'Butiran kad tidak dapat dimuatkan.').then(t=>{ const e=document.getElementById('mtNote'); if(e&&mt.sel===id) e.textContent=t; });
   sh.scrollTop=0; sh.querySelectorAll('.phbox').forEach(b=>phPaint(b)); if(window.CardMedia) CardMedia.wire(sh);
   document.getElementById('mtX').onclick=e=>{ e.stopPropagation(); sh.hidden=true; };
-  document.getElementById('mtMore').onclick=()=>{ sh.hidden=true; if(mt.full) mtFull(false); document.getElementById('gdetail').scrollIntoView({behavior:'smooth',block:'start'}); };
+  document.getElementById('mtMore').onclick=()=>{ sh.hidden=true; if(mt.full) mtFull(false); document.getElementById('gdetail').scrollIntoView({behavior:JsSet.calm()?'auto':'smooth',block:'start'}); };
 }
 // Buttons that lead from a card to the other two views.
 function mtActs(id){ const r=rowKey(id), n=mtBelow(r);
@@ -2884,7 +2907,8 @@ function pgKick(){ if(pg.ready&&!pg.raf) pg.raf=requestAnimationFrame(pgFrame); 
 function pgFly(lon,lat,d,ms=900){ if(!pg.ready) return; pg.spin=false;
   d=Math.max(PG_DMIN,Math.min(PG_DMAX,d)); lat=Math.max(-85,Math.min(85,lat));
   let dl=((lon-pg.lon+540)%360)-180; const dist=Math.hypot(dl*Math.cos(lat*Math.PI/180),lat-pg.lat);
-  pg.fly={a:{lon:pg.lon,lat:pg.lat,d:pg.d},b:{lon,lat,d},dl,dist,t0:performance.now(),ms:dist<2?Math.min(ms,450):ms}; pgKick(); }
+  pg.fly={a:{lon:pg.lon,lat:pg.lat,d:pg.d},b:{lon,lat,d},dl,dist,t0:performance.now(),ms:dist<2?Math.min(ms,450):ms};
+  if(JsSet.calm()){ pg.fly=null; pg.lon=((lon+540)%360)-180; pg.lat=lat; pg.d=d; } pgKick(); }
 // Fly so that a lon/lat box fills most of the view. Box given in WORLD_C units (x 0–720, y 0–360).
 function pgFlyBox(x0,y0,x1,y1,minSpan=2){ const lon0=x0/2-180, lon1=x1/2-180, la0=90-y1/2, la1=90-y0/2;
   const cLat=(la0+la1)/2, span=Math.max(minSpan,(lon1-lon0)*Math.cos(cLat*Math.PI/180)*Math.min(1,(pg.H||500)/(pg.W||800)),la1-la0);
@@ -3005,7 +3029,8 @@ function pmInit(){
   document.addEventListener('keydown',e=>{ if(e.key==='Escape'&&pm.full) pmFull(false); });
   document.addEventListener('click',e=>{ const m=pmEl('pmChips'); if(m&&!m.hidden&&!e.target.closest('.pmdd')) m.hidden=true; });
   if(window.ResizeObserver) new ResizeObserver(()=>pgSize()).observe(pmEl('pmStage'));
-  if(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches) pg.spin=false;
+  if(JsSet.calm()) pg.spin=false;
+  addEventListener('js-calm',()=>{ pg.spin=!JsSet.calm(); pg.last=0; pgKick(); });
   pm.t=pmT4Y(-1000); pmTime(); pmTlSync();
   pmRefresh();
   pgThree().then(()=>{ if(pgBuild()){ pmRefresh(); pgKick(); } }).catch(()=>pgFail('Glob 3D gagal dimuatkan. Semak sambungan internet dan cuba muat semula halaman.'));
@@ -3157,7 +3182,7 @@ function sgLegend(){ const lg=document.getElementById('sgLeg'); if(!lg) return;
   const vis=sgVis(), fams=Object.entries(SG_FAM).filter(([k])=>vis.some(l=>l.fam===k)).map(([,v])=>`<span><i style="background:${v[1]}"></i>${esc(v[0])}</span>`).join('');
   lg.innerHTML=`<div>${fams}</div><div>${Object.values(SG_LT).map(([n,c,d])=>`<span><svg width="26" height="8"><line x1="1" x2="25" y1="4" y2="4" stroke="${c}" stroke-width="2"${d?` stroke-dasharray="${d}"`:''}/></svg>${esc(n)}</span>`).join('')}<span><svg width="26" height="10"><rect x="1" y="1" width="24" height="8" rx="3" fill="url(#sgFadeL)"/><defs><linearGradient id="sgFadeL"><stop offset="0" stop-color="#9BA7B6" stop-opacity="0"/><stop offset=".6" stop-color="#9BA7B6"/></linearGradient></defs></svg>Tarikh kabur</span></div>`; }
 function sgOpen(id){ showTab('bangsa',true);
-  sgLoad().then(()=>setTimeout(()=>{ if(!sgBy[id]) return; sgShow(id); const c=document.getElementById('sgCard'); if(c) c.scrollIntoView({behavior:'smooth',block:'center'}); },80)).catch(()=>{}); }
+  sgLoad().then(()=>setTimeout(()=>{ if(!sgBy[id]) return; sgShow(id); const c=document.getElementById('sgCard'); if(c) c.scrollIntoView({behavior:JsSet.calm()?'auto':'smooth',block:'center'}); },80)).catch(()=>{}); }
 // Select a lane; if the region filter hides it, show all regions first.
 function sgShow(id){ const l=sgBy[id]; if(!l) return; sg.open.add(sgRegOf(l)); sgFoldBtn(); if(sg.reg&&sgRegOf(l)!==sg.reg){ sg.reg=''; const r=document.getElementById('sgReg'); if(r) r.value=''; sgLegend(); sgCount(); }
   sg.sel=id; sgDraw(); sgCard(id); }
@@ -3219,7 +3244,7 @@ function sgBuild(host){
   xSearch(document.getElementById('sgSearch'),'Cari bangsa, nama lain atau bahasa…',
     ()=>SG.map(l=>{ const ph=[...new Set(l.ph.map(p=>p.n).filter(x=>x&&x!==l.n))];
       return {id:l.id,n:l.n,sub:[sgRegName(sgRegOf(l)),sgGrpName(l.g),ph.join(' · ')].filter(Boolean).join(' · '),txt:[(SG_FAM[l.fam]||[])[0],l.note,l.end].join(' ')}; }),
-    id=>{ sgShow(id); const c=document.getElementById('sgCard'); if(c) c.scrollIntoView({behavior:'smooth',block:'center'}); });
+    id=>{ sgShow(id); const c=document.getElementById('sgCard'); if(c) c.scrollIntoView({behavior:JsSet.calm()?'auto':'smooth',block:'center'}); });
 }
 // ---------- Evolusi Bahasa: 3D geographic neuron forest (Three.js r128 loaded on first visit) ----------
 // Every language sits at its own place (longitude, latitude) and grows upward through time; families overlap where they meet. Focus levels: forest -> family -> branch.
@@ -3459,6 +3484,7 @@ function ebCrumb(){ const el=document.getElementById('ebCrumb'); if(!el) return;
   el.innerHTML=`<button type="button" data-focus="${EB_FOREST}" class="${eb.focus===EB_FOREST?'on':''}" style="--c:#E6EAF0">Hutan Bahasa</button>`+out.map(k=>`<span>›</span><button type="button" data-focus="${k.id}" class="${k.id===eb.focus?'on':''}" style="--c:${ebCol(k)}">${esc(ebShort(k))}</button>`).join(''); }
 // ----- frame: camera, labels with collision culling -----
 function ebFrame(){ if(!eb.R) return; const pane=document.getElementById('tab-bahasa'); if(!pane||!pane.classList.contains('on')) return;
+  if(eb.goal&&!eb.drag&&JsSet.calm()){ eb.tgt.copy(eb.goal.tgt); eb.dist=eb.goal.dist; eb.goal=null; ebZoomLbl(); }
   if(eb.goal&&!eb.drag){ eb.tgt.lerp(eb.goal.tgt,.12); eb.dist+= (eb.goal.dist-eb.dist)*.12; if(eb.tgt.distanceTo(eb.goal.tgt)<.3&&Math.abs(eb.goal.dist-eb.dist)<1) eb.goal=null; ebZoomLbl(); }
   if(eb.rot&&!eb.drag) eb.yaw+=0.0016;
   if(ebWireOn()!==eb.wz) ebApply();
@@ -3725,7 +3751,7 @@ function figHash(id){
 function openFigure(id){
   cur=id; showTab('pokok',false);
   setTimeout(()=>{ mtGo('focus',id);
-    const d=document.getElementById('gdetail'); if(d) d.scrollIntoView({behavior:'smooth',block:'start'}); },120);
+    const d=document.getElementById('gdetail'); if(d) d.scrollIntoView({behavior:JsSet.calm()?'auto':'smooth',block:'start'}); },120);
 }
 function route(){
   const h=decodeURIComponent(location.hash.slice(1));
@@ -3821,53 +3847,14 @@ document.addEventListener('click',async e=>{
     b.addEventListener('click',home); b.addEventListener('keydown',e=>{ if(e.key==='Enter') home(); }); });
 })();
 
-// --- Background music: off by default; the button opens a track menu, the chosen track loops until turned off ---
-(()=>{
-  const btn=document.getElementById('mus'), lbl=document.getElementById('musT'), menu=document.getElementById('musMenu'), off=document.getElementById('musOff'); if(!btn||!menu) return;
-  const TRACKS={'dari-adam':{name:'Dari Adam',vol:.35},'musafir-zaman':{name:'Musafir Zaman',vol:.35}};
-  const items=[...menu.querySelectorAll('[data-track]')];
-  let ctx=null,cur=null,seq=0;
-  const fade=(tr,to,sec)=>{ const g=tr.gain.gain,t=ctx.currentTime; g.cancelScheduledValues(t); g.setValueAtTime(g.value,t); g.linearRampToValueAtTime(to,t+sec); };
-  function open(v){ menu.hidden=!v; btn.setAttribute('aria-expanded',v); }
-  function show(text){
-    items.forEach(b=>b.setAttribute('aria-pressed',b.dataset.track===cur));
-    off.hidden=!cur; btn.setAttribute('aria-pressed',!!cur);
-    btn.setAttribute('aria-label',cur?`Muzik latar: ${TRACKS[cur].name}. Tukar atau matikan`:'Pilih muzik latar');
-    lbl.textContent=text||(cur?TRACKS[cur].name:'Muzik latar');
-  }
-  function quiet(id){ const tr=TRACKS[id]; if(!tr||!tr.el) return; fade(tr,0,1.2); clearTimeout(tr.timer); tr.timer=setTimeout(()=>tr.el.pause(),1300); }
-  function load(id){
-    const tr=TRACKS[id]; if(tr.el) return tr;
-    tr.el=new Audio(`/assets/${id}.mp3`); tr.el.loop=true; tr.el.preload='auto';
-    tr.gain=ctx.createGain(); tr.gain.gain.value=0; ctx.createMediaElementSource(tr.el).connect(tr.gain).connect(ctx.destination);
-    return tr;
-  }
-  async function play(id){
-    if(id===cur) return;
-    const my=++seq, prev=cur;
-    try{
-      if(!ctx) ctx=new (window.AudioContext||window.webkitAudioContext)();
-      const tr=load(id); clearTimeout(tr.timer); if(prev) quiet(prev);
-      cur=id; show('Memuatkan…'); tr.el.currentTime=0;
-      // both calls stay inside the click so mobile browsers allow sound
-      await Promise.all([ctx.resume(),tr.el.play()]);
-      if(my!==seq) return;
-      fade(tr,tr.vol,2.5); show();
-    }catch(e){ if(my!==seq) return; if(TRACKS[id].el&&ctx) quiet(id); cur=null; show('Tidak dapat dimainkan'); }
-  }
-  btn.addEventListener('click',()=>open(menu.hidden));
-  items.forEach(b=>b.addEventListener('click',()=>{ play(b.dataset.track); open(false); btn.focus(); }));
-  off.addEventListener('click',()=>{ seq++; if(cur) quiet(cur); cur=null; show(); open(false); btn.focus(); });
-  document.addEventListener('click',e=>{ if(!menu.hidden&&!menu.contains(e.target)&&!btn.contains(e.target)) open(false); });
-  document.addEventListener('keydown',e=>{ if(e.key==='Escape'&&!menu.hidden){ open(false); btn.focus(); } });
-})();
 window.addEventListener('hashchange',route);
 // On a home page that is already showing, keep the visitor's place; otherwise open the address.
 if(!Home.ready()) route();
 }
 
 </script>
-<script src="/assets/kembara/kembara.js?v=20261231c"></script>
+<script src="/assets/tetapan/tetapan.js?v=1"></script>
+<script src="/assets/kembara/kembara.js?v=20270101a"></script>
 <script>Home.start();</script>
 <script src="/assets/rujukan/rujukan.js?v=4"></script>
 <script src="/assets/card-media/card-media.js?v=20261231c"></script>

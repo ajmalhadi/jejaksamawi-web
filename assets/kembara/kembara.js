@@ -908,7 +908,7 @@ function go(i,focus=true){ at=Math.max(-1,Math.min(N,i)); const home=at<0, fin=a
 
 // ---------- Home page card: a menu of journeys, then one card for each journey, side by side ----------
 let card=0; // 0 = the menu, 1.. = that journey's card
-const calm=()=>matchMedia('(prefers-reduced-motion:reduce)').matches;
+const calm=()=>JsSet.calm();
 function drawHome(){ const r=saved(), cont=r?`<button type="button" class="kb-ghost" data-resume>Sambung bab ${r[0]+1}, langkah ${r[1]+1}</button>`:'';
   const chap=(c,i,k)=>{ const tag=c.ready?'button':'div', p=PICS[k][i]; return `<${tag} class="kb-chap"${c.ready?` type="button" data-c="${i}"`:''}><img class="kb-thumb" src="/assets/kembara/bab/${p.f}" width="390" height="260" alt="" loading="lazy"${p.pos?` style="object-position:${p.pos}"`:''}><i><u>Bab </u>${i+1}</i><b>${esc(c.t)}</b><span>${esc(c.d)}</span>${c.ready?`<small>${JOURNEYS[i].stops.length} langkah</small>`:''}</${tag}>`; };
   $('rail').innerHTML=`<div class="kb-panel kb-menu"><div class="kb-top"><div><h2 id="kb-entryT" tabindex="-1">Ikut satu kembara</h2><p>Pilih satu pintu, kemudian ikut kisahnya<span> bab demi bab</span>.</p></div>${cont}</div>
@@ -933,7 +933,7 @@ let railW=0; const sizes=new ResizeObserver(()=>{ const w=$('rail').clientWidth;
 function drawSteps(){ $('chapName').textContent=`Bab ${ch+1}`; $('steps').innerHTML=J.stops.map((s,i)=>`<button type="button" data-i="${i}" aria-label="Langkah ${i+1}: ${esc(s.short)}" title="${esc(s.short)}"></button>`).join(''); }
 drawSteps();
 $('steps').onclick=e=>{ const b=e.target.closest('button'); if(b) go(+b.dataset.i); };
-$('jump').onclick=()=>{ $('entry').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth',block:'start'}); show(0,false); $('rail').querySelector('[data-trail]').focus({preventScroll:true}); };
+$('jump').onclick=()=>{ $('entry').scrollIntoView({behavior:calm()?'auto':'smooth',block:'start'}); show(0,false); $('rail').querySelector('[data-trail]').focus({preventScroll:true}); };
 $('rail').onclick=e=>{ const b=e.target.closest('button'); if(!b) return; const d=b.dataset, r=saved();
   if(d.trail) show(+d.trail,true,true); else if('all' in d) show(0,true,true); else if(d.c) open(+d.c,0); else if(b.id==='kb-start') open(0,0); else if('resume' in d&&r) open(r[0],r[1]); };
 $('dots').onclick=e=>{ const b=e.target.closest('button'); if(b) show(+b.dataset.k); };

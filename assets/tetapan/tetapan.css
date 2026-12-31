@@ -1,0 +1,56 @@
+/* Tetapan (visitor settings): gear in the top bar and the panel it opens. Every class starts with tt-.
+   Change ?v= in index.html when this file or tetapan.js changes. */
+
+/* "Kurangkan animasi": html.js-calm is set by the small script in <head> of index.html. */
+html.js-calm *,html.js-calm *::before,html.js-calm *::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+html.js-calm #sbLoad :is(.lj,.ls2){opacity:1}
+
+.tt-gear{margin-left:auto;flex:none;display:grid;place-items:center;width:44px;height:44px;padding:0;border:1px solid var(--line);border-radius:50%;background:var(--surface);color:var(--ink-2);cursor:pointer}
+.tt-gear:hover{color:var(--lime);border-color:var(--lime)}
+html.app-mode .nrefresh+.tt-gear{margin-left:-8px}
+@media (display-mode:standalone),(display-mode:fullscreen),(display-mode:minimal-ui){.nrefresh+.tt-gear{margin-left:-8px}}
+
+.tt-dlg{position:fixed;inset:auto 0 0;width:100%;max-width:none;max-height:min(76vh,680px);max-height:min(76dvh,680px);margin:0;padding:0;border:1px solid var(--line);border-width:1px 0 0;border-radius:22px 22px 0 0;background:var(--surface);color:var(--ink);box-shadow:0 -14px 44px rgba(0,0,0,.45);overflow:auto;overscroll-behavior:contain}
+.tt-dlg:not([open]){display:none}
+.tt-dlg::backdrop{background:rgba(8,12,18,.45)}
+.tt-dlg[open]{animation:tt-up .26s cubic-bezier(.2,.8,.2,1)}
+@keyframes tt-up{from{transform:translateY(40px);opacity:0}}
+.tt-dlg :focus-visible,.tt-gear:focus-visible{outline:2px solid var(--lime);outline-offset:2px}
+.tt-dlg [hidden]{display:none}
+.tt-top{position:sticky;top:0;z-index:2;display:flex;align-items:center;justify-content:space-between;padding:12px 12px 8px 20px;background:var(--surface)}
+.tt-top h2{font-size:21px;margin:0}
+.tt-x{display:grid;place-items:center;width:44px;height:44px;padding:0;border:0;border-radius:50%;background:var(--surface-2);color:var(--ink);cursor:pointer}
+.tt-set{margin:0;padding:0 20px calc(24px + env(safe-area-inset-bottom,0px))}
+.tt-set fieldset{min-width:0;margin:0;padding:14px 0 18px;border:0;border-bottom:1px solid var(--line)}
+.tt-set legend{float:left;width:100%;padding:0;font-size:16px;font-weight:700}
+.tt-set legend+*{clear:both}
+.tt-hint{margin:0;color:var(--muted);font-size:14px;line-height:1.45;font-weight:400}
+.tt-row{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:48px;cursor:pointer}
+.tt-row b{display:block;font-size:16px}
+.tt-sw{-webkit-appearance:none;appearance:none;flex:none;position:relative;width:54px;height:32px;margin:0;border:2px solid #75849A;border-radius:99px;background:var(--surface-2);cursor:pointer;transition:background .15s}
+.tt-sw::after{content:"";position:absolute;left:4px;top:4px;width:20px;height:20px;border-radius:50%;background:#9BA7B6;transition:transform .15s}
+.tt-sw:checked{background:var(--lime);border-color:var(--lime)}
+.tt-sw:checked::after{background:var(--lime-ink);transform:translateX(22px)}
+.tt-seg{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:4px;margin-top:10px;padding:4px;border-radius:14px;background:var(--surface-2)}
+.tt-seg label{position:relative;display:grid;place-items:center;align-content:center;min-height:52px;padding:5px 6px;border:1px solid transparent;border-radius:11px;text-align:center;font-size:14px;font-weight:600;line-height:1.2;color:var(--ink-2);cursor:pointer}
+.tt-seg input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
+.tt-seg input:checked+span{color:var(--lime-ink)}
+.tt-seg input:checked~.tt-on{position:absolute;inset:-1px;z-index:0;border-radius:11px;background:var(--lime)}
+.tt-seg span{position:relative;z-index:1;pointer-events:none}
+.tt-seg input:focus-visible~.tt-on{outline:2px solid var(--ink);outline-offset:2px}
+.tt-seg .tt-soon,.tt-seg .tt-soon input{cursor:default}
+.tt-seg .tt-soon{color:#A9B4C2;border:1px dashed #75849A}
+.tt-soon small{display:block;margin-top:2px;font-size:12.5px;font-weight:500}
+.tt-vol{display:flex;align-items:center;gap:14px;margin-top:10px;font-size:14px}
+.tt-vol input{flex:1;min-width:0;height:44px;margin:0;accent-color:var(--lime)}
+.tt-vol output{width:3.2em;text-align:right}
+.tt-btn{min-height:46px;padding:8px 18px;border:1px solid #75849A;border-radius:99px;background:none;color:var(--ink);font:inherit;font-weight:700;cursor:pointer}
+.tt-btn:hover{border-color:var(--lime)}
+.tt-btn:disabled{opacity:.55;cursor:default;border-color:#75849A}
+.tt-end{padding-top:18px}
+.tt-end .tt-btn{width:100%;margin-bottom:12px}
+@media (min-width:760px){
+  .tt-dlg{inset:0 0 0 auto;width:400px;height:100vh;height:100dvh;max-height:none;border-width:0 0 0 1px;border-radius:22px 0 0 22px}
+  @keyframes tt-up{from{transform:translateX(40px);opacity:0}}
+}
+@media (prefers-reduced-motion:reduce){.tt-dlg[open]{animation:none}.tt-sw,.tt-sw::after{transition:none}}

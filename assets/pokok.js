@@ -112,7 +112,7 @@ const cache = {}; // layouts are shared between the front view and the small ove
 function create(canvas, api, opt = {}) {
   const main = canvas.getContext('2d'); let ctx = main, base = null, bctx = null, baseV = null, whole = null; const DPR = () => Math.min((typeof opt.dpr === 'function' ? opt.dpr() : opt.dpr) || globalThis.devicePixelRatio || 1, 2.5);
   let L = null, v = { k: 1, x: 0, y: 0 }, inset = 0, sel = null, hover = null, t = 1, boxes = [], raf = 0, anim = null, moving = 0;
-  const still = () => opt.still || (globalThis.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches);
+  const still = () => opt.still || (typeof JsSet !== 'undefined' ? JsSet.calm() : globalThis.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches);
   const notable = (() => { const seen = new Set(), out = []; const add = (id, r) => { if (api.by[id] && !seen.has(id)) { seen.add(id); out.push({ id, r }); } };
     const all = Object.values(api.groups).flat().sort((a, b) => api.size(b) - api.size(a));
     FIRST.forEach((i, n) => add(i, n < 5 ? 0 : 1)); all.filter(i => api.size(i) >= 200).forEach(i => add(i, 1)); api.subs.filter(i => api.by[i] && api.size(i) >= 250).forEach(i => add(i, 2));
