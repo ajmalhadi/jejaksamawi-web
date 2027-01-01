@@ -55,6 +55,7 @@ html.app-mode .nrefresh+.tt-gear{margin-left:-8px}
 .tt-songs small{color:var(--muted);font-size:calc(13px*var(--ts,1))}
 .tt-songs button[aria-pressed="true"]{background:var(--lime);color:var(--lime-ink)}
 .tt-songs button[aria-pressed="true"] small{color:inherit}
+.tt-more{display:inline-flex;align-items:center;min-height:44px;color:var(--accent);font-size:calc(14px*var(--ts,1));font-weight:600;text-underline-offset:3px}
 .tt-gear.tt-sound{background:var(--lime);border-color:var(--lime);color:var(--lime-ink)}
 .tt-vol{display:flex;align-items:center;gap:14px;margin-top:10px;font-size:calc(14px*var(--ts,1))}
 .tt-vol input{flex:1;min-width:0;height:44px;margin:0;accent-color:var(--accent)}
