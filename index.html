@@ -894,33 +894,13 @@ body:has(#tab-utama.on) .sitefoot{margin-top:0}
 .hm-note{margin:-24px auto 0;max-width:46ch;text-align:center;color:var(--muted);font-size:calc(14px*var(--ts,1));line-height:1.5}
 @media(max-width:700px){#tab-utama{gap:30px}.hm-note{margin-top:-10px}}
 .brand{cursor:pointer}
-/* background music toggle */
-.mus{position:fixed;right:18px;bottom:18px;z-index:40;display:inline-flex;align-items:center;gap:8px;background:var(--surface);border:1px solid var(--line);color:var(--ink-2);border-radius:999px;font:inherit;font-size:calc(14px*var(--ts,1));font-weight:700;padding:0 16px 0 12px;min-height:48px;cursor:pointer;box-shadow:0 10px 28px rgb(0 0 0/calc(.4*var(--sh)))}
-.mus:hover{border-color:var(--accent);color:var(--ink)}
-.mus[aria-pressed="true"]{background:var(--lime);border-color:var(--lime);color:var(--lime-ink)}
-.mus .bars{display:inline-flex;align-items:flex-end;gap:2px;height:14px}
-.mus .bars i{width:3px;height:4px;background:currentColor;border-radius:2px}
-.mus[aria-pressed="true"] .bars i{animation:mus-eq 1.1s ease-in-out infinite}
-.mus .bars i:nth-child(2){animation-delay:.25s}.mus .bars i:nth-child(3){animation-delay:.5s}
-@keyframes mus-eq{0%,100%{height:4px}50%{height:14px}}
-.mus-menu{position:fixed;right:18px;bottom:76px;z-index:41;width:min(260px,calc(100vw - 36px));background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:8px;box-shadow:0 14px 36px rgb(0 0 0/calc(.5*var(--sh)))}
-.mus-menu[hidden]{display:none}
-.mus-menu p{margin:6px 10px 8px;color:var(--muted);font-size:calc(13px*var(--ts,1))}
-.mus-menu button{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;min-height:48px;padding:0 12px;border:0;border-radius:12px;background:none;color:var(--ink);font:inherit;font-size:calc(15px*var(--ts,1));font-weight:700;text-align:left;cursor:pointer}
-.mus-menu button:hover{background:rgb(var(--fg-c)/.06)}
-.mus-menu button:focus-visible,.mus:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
-.mus-menu button[aria-pressed="true"]{background:var(--lime);color:var(--lime-ink)}
-.mus-menu button small{font-size:calc(13px*var(--ts,1));font-weight:500;opacity:.8}
-.mus-menu .off{color:var(--ink-2);font-weight:500}
-.mus-menu .off[hidden]{display:none}
-@media(max-width:520px){.mus .t{display:none}.mus{padding:0 14px}}
-@media (prefers-reduced-motion:reduce){.mus .bars i{animation:none!important}.hm-door{transition:none}}
+@media (prefers-reduced-motion:reduce){.hm-door{transition:none}}
 </style>
 <script>
 // Visitor settings, kept in this browser only. Runs first so that the page opens with them. Panel: assets/tetapan/.
 // JsSet.calm() = "Kurangkan animasi": the visitor's choice, otherwise the setting of the device.
 const JsSet=(()=>{ const KEY='js-tetapan', DEF={teks:'biasa',tema:'gelap',lagu:'dari-adam',vol:50}, mq=matchMedia('(prefers-reduced-motion: reduce)'); let own={};
-  const ok={tema:v=>v==='gelap'||v==='cerah'||v==='peranti',teks:v=>v==='biasa'||v==='besar'||v==='paling',kurang:v=>typeof v==='boolean',lagu:v=>v==='dari-adam'||v==='musafir-zaman',vol:v=>typeof v==='number'&&v>=0&&v<=100};
+  const ok={tema:v=>v==='gelap'||v==='cerah'||v==='peranti',teks:v=>v==='biasa'||v==='besar'||v==='paling',kurang:v=>typeof v==='boolean',lagu:v=>['dari-adam','musafir-zaman','merentas-langit','yang-pergi','menunggu-pulang','sebelum-ribut','pertolongan-tiba','dodoi'].includes(v),vol:v=>typeof v==='number'&&v>=0&&v<=100};
   const clean=o=>Object.fromEntries(Object.entries(o||{}).filter(([k,v])=>Object.prototype.hasOwnProperty.call(ok,k)&&ok[k](v)));
   try{ own=clean(JSON.parse(localStorage.getItem(KEY))); }catch(e){}
   const calm=()=>own.kurang??mq.matches; let last=calm();
@@ -940,7 +920,7 @@ if(/^#?(utama|bab-\d+-(langkah-\d+|tamat))?$/.test(location.hash)&&!(history.sta
 <link rel="stylesheet" href="/assets/kembara/kembara.css?v=20270101b">
 <link rel="stylesheet" href="/assets/rujukan/rujukan.css?v=7">
 <link rel="stylesheet" href="/assets/card-media/card-media.css?v=20270101b">
-<link rel="stylesheet" href="/assets/tetapan/tetapan.css?v=3">
+<link rel="stylesheet" href="/assets/tetapan/tetapan.css?v=4">
 <!-- GoatCounter: privacy-friendly visitor analytics -->
 <script data-goatcounter="https://jejaksamawi.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </head>
@@ -1090,15 +1070,15 @@ if(/^#?(utama|bab-\d+-(langkah-\d+|tamat))?$/.test(location.hash)&&!(history.sta
     <button type="button" class="kb-go" id="kb-next"></button>
   </div>
 </div>
-<div class="mus-menu" id="musMenu" role="group" aria-label="Pilih muzik latar" hidden><p>Pilih muzik latar</p><button type="button" data-track="dari-adam" aria-pressed="false"><span>Dari Adam</span><small>1:36</small></button><button type="button" data-track="musafir-zaman" aria-pressed="false"><span>Musafir Zaman</span><small>3:09</small></button><button type="button" class="off" id="musOff" hidden>Matikan muzik</button></div>
-<button class="mus" id="mus" type="button" aria-pressed="false" aria-expanded="false" aria-controls="musMenu" aria-label="Pilih muzik latar" title="Muzik latar"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/></svg><span class="t" id="musT">Muzik latar</span><span class="bars" aria-hidden="true"><i></i><i></i><i></i></span></button>
 <dialog class="tt-dlg" id="ttDlg" aria-labelledby="ttT"><div class="tt-top"><h2 id="ttT">Tetapan</h2><button class="tt-x" id="ttX" type="button" aria-label="Tutup tetapan"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
 <form class="tt-set" id="ttForm">
 <fieldset><legend>Saiz teks</legend><div class="tt-seg tt-aa"><label><input type="radio" name="teks" value="biasa"><span><b style="font-size:15px">Aa</b>Biasa</span><i class="tt-on"></i></label><label><input type="radio" name="teks" value="besar"><span><b style="font-size:19px">Aa</b>Besar</span><i class="tt-on"></i></label><label><input type="radio" name="teks" value="paling"><span><b style="font-size:23px">Aa</b>Paling besar</span><i class="tt-on"></i></label></div></fieldset>
 <fieldset><legend>Tema</legend><div class="tt-seg"><label><input type="radio" name="tema" value="gelap"><span>Gelap</span><i class="tt-on"></i></label><label><input type="radio" name="tema" value="cerah"><span>Cerah</span><i class="tt-on"></i></label><label><input type="radio" name="tema" value="peranti"><span>Ikut peranti</span><i class="tt-on"></i></label></div></fieldset>
 <fieldset><legend>Bahasa laman</legend><div class="tt-seg"><label><input type="radio" name="bahasa" value="ms" checked><span>Bahasa Melayu</span><i class="tt-on"></i></label><label class="tt-soon"><input type="radio" name="bahasa" value="en" disabled><span><span lang="en">English</span><small>Akan datang</small></span></label><label class="tt-soon"><input type="radio" name="bahasa" value="ar" disabled><span><span lang="ar" dir="rtl">العربية</span><small>Akan datang</small></span></label></div></fieldset>
 <fieldset><label class="tt-row"><span><b>Kurangkan animasi</b><span class="tt-hint">Glob berhenti berputar sendiri dan kesan bergerak dimatikan.</span></span><input class="tt-sw" type="checkbox" role="switch" name="kurang"></label></fieldset>
-<fieldset><legend>Muzik latar</legend><div class="tt-seg"><label><input type="radio" name="lagu" value="dari-adam"><span>Dari Adam</span><i class="tt-on"></i></label><label><input type="radio" name="lagu" value="musafir-zaman"><span>Musafir Zaman</span><i class="tt-on"></i></label></div>
+<fieldset><legend>Muzik latar</legend>
+<button type="button" class="tt-pick" id="ttPick" aria-expanded="false" aria-controls="ttSongs"><span><small>Pilih lagu</small><b id="ttSong"></b></span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+<div class="tt-songs" id="ttSongs" role="group" aria-label="Senarai lagu" hidden></div>
 <label class="tt-vol"><span>Kelantangan</span><input type="range" name="vol" min="0" max="100" step="5"><output id="ttVolO"></output></label>
 <button type="button" class="tt-btn" id="ttPlay">Mainkan muzik</button><p class="tt-hint" id="ttMusSay" role="status"></p></fieldset>
 <div class="tt-end"><button type="button" class="tt-btn" id="ttReset">Kembalikan tetapan asal</button><p class="tt-hint" id="ttSay" role="status"></p></div>
@@ -3884,7 +3864,7 @@ if(!Home.ready()) route();
 }
 
 </script>
-<script src="/assets/tetapan/tetapan.js?v=3"></script>
+<script src="/assets/tetapan/tetapan.js?v=4"></script>
 <script src="/assets/kembara/kembara.js?v=20270101a"></script>
 <script>Home.start();</script>
 <script src="/assets/rujukan/rujukan.js?v=4"></script>

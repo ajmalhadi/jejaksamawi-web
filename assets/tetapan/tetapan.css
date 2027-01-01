@@ -42,6 +42,20 @@ html.app-mode .nrefresh+.tt-gear{margin-left:-8px}
 .tt-seg .tt-soon{color:var(--muted);border:1px dashed var(--e4)}
 .tt-soon small{display:block;margin-top:2px;font-size:calc(12.5px*var(--ts,1));font-weight:500}
 .tt-aa b{display:block;line-height:1.15}
+.tt-pick{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;min-height:58px;margin-top:10px;padding:8px 16px;border:1px solid var(--e4);border-radius:14px;background:var(--surface-2);color:var(--ink);font:inherit;text-align:left;cursor:pointer}
+.tt-pick:hover{border-color:var(--accent)}
+.tt-pick small{display:block;color:var(--muted);font-size:calc(13px*var(--ts,1))}
+.tt-pick b{font-size:calc(16px*var(--ts,1))}
+.tt-pick svg{flex:none;transition:transform .15s}
+.tt-pick[aria-expanded="true"] svg{transform:rotate(180deg)}
+.tt-songs{display:grid;gap:2px;margin-top:6px;padding:4px;border-radius:14px;background:var(--surface-2)}
+.tt-songs button{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:52px;padding:7px 12px;border:0;border-radius:11px;background:none;color:var(--ink);font:inherit;text-align:left;cursor:pointer}
+.tt-songs button:hover{background:rgb(var(--fg-c)/.06)}
+.tt-songs b{display:block;font-size:calc(15px*var(--ts,1))}
+.tt-songs small{color:var(--muted);font-size:calc(13px*var(--ts,1))}
+.tt-songs button[aria-pressed="true"]{background:var(--lime);color:var(--lime-ink)}
+.tt-songs button[aria-pressed="true"] small{color:inherit}
+.tt-gear.tt-sound{background:var(--lime);border-color:var(--lime);color:var(--lime-ink)}
 .tt-vol{display:flex;align-items:center;gap:14px;margin-top:10px;font-size:calc(14px*var(--ts,1))}
 .tt-vol input{flex:1;min-width:0;height:44px;margin:0;accent-color:var(--accent)}
 .tt-vol output{width:3.2em;text-align:right}
@@ -54,4 +68,4 @@ html.app-mode .nrefresh+.tt-gear{margin-left:-8px}
   .tt-dlg{inset:0 0 0 auto;width:400px;height:100vh;height:100dvh;max-height:none;border-width:0 0 0 1px;border-radius:22px 0 0 22px}
   @keyframes tt-up{from{transform:translateX(40px);opacity:0}}
 }
-@media (prefers-reduced-motion:reduce){.tt-dlg[open]{animation:none}.tt-sw,.tt-sw::after{transition:none}}
+@media (prefers-reduced-motion:reduce){.tt-dlg[open]{animation:none}.tt-sw,.tt-sw::after,.tt-pick svg{transition:none}}

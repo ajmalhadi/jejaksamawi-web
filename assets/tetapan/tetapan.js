@@ -5,19 +5,28 @@
 const $=id=>document.getElementById(id);
 
 // --- Background music: off by default; the chosen track loops until turned off ---
-const TRACKS={'dari-adam':{name:'Dari Adam'},'musafir-zaman':{name:'Musafir Zaman'}};
-const btn=$('mus'), lbl=$('musT'), menu=$('musMenu'), off=$('musOff'), items=[...menu.querySelectorAll('[data-track]')];
+// A new song needs its MP3 in /assets/, a line here and its id in JsSet (index.html).
+const TRACKS={
+  'dari-adam':{name:'Dari Adam',mood:'Tenang, renungan',len:'1:36'},
+  'musafir-zaman':{name:'Musafir Zaman',mood:'Epik, perjalanan',len:'3:09'},
+  'merentas-langit':{name:'Merentas Langit',mood:'Gembira, harapan',len:'2:52'},
+  'yang-pergi':{name:'Yang Pergi',mood:'Sedih, kehilangan',len:'2:43'},
+  'menunggu-pulang':{name:'Menunggu Pulang',mood:'Melankolik, rindu',len:'2:39'},
+  'sebelum-ribut':{name:'Sebelum Ribut',mood:'Tegang, ancaman',len:'2:25'},
+  'pertolongan-tiba':{name:'Pertolongan Tiba',mood:'Agung, kemenangan',len:'2:49'},
+  'dodoi':{name:'Dodoi',mood:'Kasih sayang, keluarga',len:'2:42'},
+};
+const gear=$('ttGear'), pick=$('ttPick'), list=$('ttSongs'), GEAR=gear.getAttribute('aria-label')||'Tetapan';
+list.innerHTML=Object.entries(TRACKS).map(([id,t])=>`<button type="button" data-track="${id}"><span><b>${t.name}</b><small>${t.mood}</small></span><small>${t.len}</small></button>`).join('');
 let ctx=null, cur=null, seq=0, note='';
 // 50% on the slider is the loudness the site has always had (0.35).
 const level=()=>.7*JsSet.get('vol')/100;
 const fade=(tr,to,sec)=>{ const g=tr.gain.gain,t=ctx.currentTime; g.cancelScheduledValues(t); g.setValueAtTime(g.value,t); g.linearRampToValueAtTime(to,t+sec); };
-function openMenu(v){ menu.hidden=!v; btn.setAttribute('aria-expanded',v); }
+function openList(v){ list.hidden=!v; pick.setAttribute('aria-expanded',v); }
 function show(text=''){
   note=text;
-  items.forEach(b=>b.setAttribute('aria-pressed',b.dataset.track===cur));
-  off.hidden=!cur; btn.setAttribute('aria-pressed',!!cur);
-  btn.setAttribute('aria-label',cur?`Muzik latar: ${TRACKS[cur].name}. Tukar atau matikan`:'Pilih muzik latar');
-  lbl.textContent=text||(cur?TRACKS[cur].name:'Muzik latar');
+  // the gear turns lime while music plays, so visitors know where to stop it
+  gear.classList.toggle('tt-sound',!!cur); gear.setAttribute('aria-label',cur?`${GEAR}. Muzik sedang dimainkan: ${TRACKS[cur].name}`:GEAR);
   sync();
 }
 function quiet(id){ const tr=TRACKS[id]; if(!tr||!tr.el) return; fade(tr,0,1.2); clearTimeout(tr.timer); tr.timer=setTimeout(()=>tr.el.pause(),1300); }
@@ -41,17 +50,16 @@ async function play(id){
   }catch(e){ if(my!==seq) return; if(TRACKS[id].el&&ctx) quiet(id); cur=null; show('Tidak dapat dimainkan'); }
 }
 function stop(){ seq++; if(cur) quiet(cur); cur=null; show(); }
-btn.addEventListener('click',()=>openMenu(menu.hidden));
-items.forEach(b=>b.addEventListener('click',()=>{ JsSet.set({lagu:b.dataset.track}); play(b.dataset.track); openMenu(false); btn.focus(); }));
-off.addEventListener('click',()=>{ stop(); openMenu(false); btn.focus(); });
-document.addEventListener('click',e=>{ if(!menu.hidden&&!menu.contains(e.target)&&!btn.contains(e.target)) openMenu(false); });
-document.addEventListener('keydown',e=>{ if(e.key==='Escape'&&!menu.hidden){ openMenu(false); btn.focus(); } });
+pick.addEventListener('click',()=>{ openList(list.hidden); if(!list.hidden) list.scrollIntoView({block:'nearest'}); });
+list.addEventListener('click',e=>{ const b=e.target.closest('[data-track]'); if(!b) return;
+  undo=null; say.textContent=KEPT; JsSet.set({lagu:b.dataset.track}); play(b.dataset.track); openList(false); sync(); pick.focus(); });
 
 // --- Settings panel ---
 const dlg=$('ttDlg'), f=$('ttForm'), say=$('ttSay'), reset=$('ttReset'), playBtn=$('ttPlay'), KEPT='Pilihan anda disimpan dalam peranti ini sahaja.';
 let undo=null;
 function sync(){
-  f.elements.teks.value=JsSet.get('teks'); f.elements.tema.value=JsSet.get('tema'); f.elements.kurang.checked=JsSet.calm(); f.elements.lagu.value=JsSet.get('lagu');
+  f.elements.teks.value=JsSet.get('teks'); f.elements.tema.value=JsSet.get('tema'); f.elements.kurang.checked=JsSet.calm();
+  const song=JsSet.get('lagu'); $('ttSong').textContent=TRACKS[song].name; for(const b of list.children) b.setAttribute('aria-pressed',b.dataset.track===song);
   f.elements.vol.value=JsSet.get('vol'); $('ttVolO').textContent=JsSet.get('vol')+'%';
   playBtn.textContent=note==='Memuatkan…'?note:cur?'Hentikan muzik':'Mainkan muzik';
   $('ttMusSay').textContent=note==='Tidak dapat dimainkan'?'Muzik tidak dapat dimainkan. Sila cuba sekali lagi.':'';
@@ -65,7 +73,7 @@ f.addEventListener('input',e=>{ const {name,type,checked,value}=e.target; if(nam
 playBtn.addEventListener('click',()=>cur?stop():play(JsSet.get('lagu')));
 reset.addEventListener('click',()=>{ const was=JsSet.all(); JsSet.replace(undo||{}); undo=undo?null:was;
   say.textContent=undo?'Tetapan asal telah dikembalikan.':'Pilihan anda telah dipulihkan.'; sound(); sync(); });
-$('ttGear').addEventListener('click',()=>{ undo=null; say.textContent=KEPT; openMenu(false); sync(); if(dlg.showModal) dlg.showModal(); else dlg.setAttribute('open',''); dlg.scrollTop=0; });
+gear.addEventListener('click',()=>{ undo=null; say.textContent=KEPT; openList(false); sync(); if(dlg.showModal) dlg.showModal(); else dlg.setAttribute('open',''); dlg.scrollTop=0; });
 // Browsers without <dialog> support (iOS before 15.4) still get a plain panel.
 const shut=()=>dlg.close?dlg.close():dlg.removeAttribute('open');
 $('ttX').addEventListener('click',shut);
