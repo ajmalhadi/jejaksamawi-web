@@ -1,7 +1,7 @@
 {"refs":{
 "0":["Pleiades, A Gazetteer of Past Places (pleiades.stoa.org), koordinat tapak",571],
 "5":["Ibn al-Athir, Usd al-Ghabah fi Ma‘rifat al-Sahabah, jil. 3, hlm. 7, “‘Asim bin Thabit” (teks OpenITI, 0630IbnAthirCizzDin.UsdGhaba)",312,"https://shamela.ws/book/23700/1094","jil. 3, hlm. 7, “‘Asim bin Thabit” (teks OpenITI, 0630IbnAthirCizzDin.UsdGhaba)"],
-"10":["Vallat, F., “Elam i. The history of Elam”, Encyclopaedia Iranica, jil. VIII, fasc. 3",732],
+"10":["Vallat, F., “Elam i. The history of Elam”, Encyclopaedia Iranica, jil. VIII, fasc. 3",732,"https://www.iranicaonline.org/articles/elam-i/","Vallat, F., “Elam i. The history of Elam”, Encyclopaedia Iranica"],
 "12":["M.R. James (terj.), Pseudo-Philo, Liber Antiquitatum Biblicarum, sacred-texts.com, 1–2",1025,"https://sacred-texts.com/bib/bap/index.htm","M.R. James (terj.), Pseudo-Philo, Liber Antiquitatum Biblicarum, sacred-texts.com"],
 "14":["UNESCO World Heritage Centre, “Susa” (No. 1455)",716],
 "18":["UNESCO World Heritage Centre, “Babylon” (No. 278)",716],
@@ -46,7 +46,7 @@
 "918":["“Archi Responds to Pettinato”, Biblical Archaeology Review 6(6), hlm. 42–43",89],
 "933":["Brahma Purana, kisah korban Manu kepada Mitra-Varuṇa",105],
 "983":["CDLI (Cuneiform Digital Library Initiative), RIME 3/1.01.06.12 composite (P431934)",143],
-"1138":["Encyclopaedia Iranica, “Cyrus iii. Cyrus II the Great”",217],
+"1138":["Encyclopaedia Iranica, “Cyrus iii. Cyrus II the Great”",217,"https://www.iranicaonline.org/articles/cyrus-iii/","“Cyrus iii. Cyrus II the Great”"],
 "1175":["Ezra 1:1–4; 6:3–5",32,"https://www.biblegateway.com/passage/?search=Ezra%201%3A1-4%3BEzra%206%3A3-5&version=NRSVUE","Ezra 1:1–4; 6:3–5"],
 "1282":["Ibn al-Jazari, Ghayat an-Nihayah fi Tabaqat al-Qurra’, 1/502–503",918,"https://shamela.ws/book/12040/512","1/502–503"],
 "1291":["International Association for Assyriology, “The Archives of Ebla: A Primer”",321],

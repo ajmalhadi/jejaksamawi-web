@@ -1,7 +1,7 @@
 {"refs":{
 "0":["Pleiades, A Gazetteer of Past Places (pleiades.stoa.org), koordinat tapak",571],
 "7":["“The Sumerian king list: translation”, ETCSL (Oxford), t.2.1.1",229],
-"10":["Vallat, F., “Elam i. The history of Elam”, Encyclopaedia Iranica, jil. VIII, fasc. 3",732],
+"10":["Vallat, F., “Elam i. The history of Elam”, Encyclopaedia Iranica, jil. VIII, fasc. 3",732,"https://www.iranicaonline.org/articles/elam-i/","Vallat, F., “Elam i. The history of Elam”, Encyclopaedia Iranica"],
 "13":["Mahābhārata, Ādi Parva, Seksyen XCV, terj. K.M. Ganguli (wisdomlib.org)",980],
 "14":["UNESCO World Heritage Centre, “Susa” (No. 1455)",716],
 "18":["UNESCO World Heritage Centre, “Babylon” (No. 278)",716],
@@ -50,7 +50,7 @@
 "2591":["TDV İslâm Ansiklopedisi, “Hayzürân” (K. Kırbıyık)",700],
 "2593":["TDV İslâm Ansiklopedisi, “Bermekîler”",700],
 "2596":["TDV İslâm Ansiklopedisi, “İbrâhim b. Abdullah (Ali evlâdı)”",700],
-"2665":["Encyclopaedia Iranica, “Moḥammad al-Jawād”",217],
+"2665":["Encyclopaedia Iranica, “Moḥammad al-Jawād”",217,"https://www.iranicaonline.org/articles/mohammad-al-jawad/","“Moḥammad al-Jawād”"],
 "2679":["Ibn al-Athir, al-Kamil fi at-Tarikh, jil. 6, hlm. 233, peristiwa tahun 252 H (teks OpenITI, 0630IbnAthirCizzDin.Kamil)",916,"https://shamela.ws/book/21712/3179","jil. 6, hlm. 233, peristiwa tahun 252 H (teks OpenITI, 0630IbnAthirCizzDin.Kamil)"],
 "2681":["al-Khatib al-Baghdadi, Tarikh Baghdad, jil. 2, hlm. 6, biografi no. 424 (al-Bukhari) (teks OpenITI, 0463KhatibBaghdadi.TarikhBaghdad)",813,"https://shamela.ws/book/23764/433","jil. 2, hlm. 6, biografi no. 424 (al-Bukhari) (teks OpenITI, 0463KhatibBaghdadi.TarikhBaghdad)"],
 "2731":["Ibn Kathir, al-Bidayah wa an-Nihayah, jil. 18, hlm. 559 dan 563, peristiwa tahun 755 H (teks OpenITI, 0774IbnKathir.Bidaya)",934,"https://shamela.ws/book/4445/12040","jil. 18, hlm. 559 dan 563, peristiwa tahun 755 H (teks OpenITI, 0774IbnKathir.Bidaya)"],
