@@ -119,7 +119,7 @@
 "5175":["Yohanes 12:1",32,"https://www.biblegateway.com/passage/?search=John%2012%3A1&version=NRSVUE","Yohanes 12:1"],
 "5220":["Eusebius, Historia Ecclesiastica, terj. A.C. McGiffert, New Advent, 3.4.7",1693],
 "5237":["Leont’i Mroveli, “The Lives of the Georgian Kings”, terj. D. Gamq’relidze, dalam Kartlis Tskhovreba (A History of Georgia), peny. S. Jones, Artanuji Publishing, Tbilisi, hlm. 16",1704],
-"5245":["Hammarström, H., Forkel, R., Haspelmath, M. & Bank, S., Glottolog 5.4 (glottolog.org; data glottolog-cldf v5.4), Max Planck Institute for Evolutionary Anthropology, Leipzig, oldg1234 (Old Georgian)",1108],
+"5245":["Hammarström, H., Forkel, R., Haspelmath, M. & Bank, S., Glottolog 5.4 (glottolog.org; data glottolog-cldf v5.4), Max Planck Institute for Evolutionary Anthropology, Leipzig, oldg1234 (Old Georgian)",1108,"https://glottolog.org/resource/languoid/id/oldg1234","oldg1234 (Old Georgian)"],
 "5247":["Pleiades, “Meschistha” (place 863840)",571],
 "5474":["Sima Qian, Shiji, 6: Qin Shihuang benji (Catatan Maharaja Pertama Qin)",1043],
 "5478":["Sima Qian, Shiji, 87: Li Si liezhuan (Biografi Li Si)",1043],
@@ -138,9 +138,9 @@
 "6283":["1 Tawarikh 12:20",32,"https://www.biblegateway.com/passage/?search=1%20Chronicles%2012%3A20&version=NRSVUE","1 Tawarikh 12:20"],
 "6310":["International Standard Bible Encyclopedia, entri “Jediael”",322,"https://www.internationalstandardbible.com/J/jediael.html","entri “Jediael”"],
 "6311":["International Standard Bible Encyclopedia, entri “Tizite”",322,"https://www.internationalstandardbible.com/T/tizite.html","entri “Tizite”"],
-"6342":["Keil, C.F. & Delitzsch, F., Biblical Commentary on the Old Testament, Bible Hub, 1 Tawarikh 11:41",1875],
-"6373":["Ellicott, C.J. (peny.), Commentary for English Readers, Bible Hub, 1 Tawarikh 11:45",1876],
-"6387":["Pulpit Commentary, Bible Hub, 1 Tawarikh 11:41–47",1026]
+"6342":["Keil, C.F. & Delitzsch, F., Biblical Commentary on the Old Testament, Bible Hub, 1 Tawarikh 11:41",1875,"https://biblehub.com/commentaries/kad/1_chronicles/11.htm#:~:text=Uriah%20the%20Hittite%2C%20Zabad%20the","1 Tawarikh 11:41"],
+"6373":["Ellicott, C.J. (peny.), Commentary for English Readers, Bible Hub, 1 Tawarikh 11:45",1876,"https://biblehub.com/commentaries/ellicott/1_chronicles/11.htm#:~:text=Jediael%20the%20son%20of%20Shimri","1 Tawarikh 11:45"],
+"6387":["Pulpit Commentary, Bible Hub, 1 Tawarikh 11:41–47",1026,"https://biblehub.com/commentaries/pulpit/1_chronicles/11.htm#:~:text=Uriah%20the%20Hittite%2C%20Zabad%20the","1 Tawarikh 11:41–47"]
 },"cards":{
 "abbasmustazhir":{"notes":["Membaiah saudaranya al-Mustarsyid pada 512 H (Ibn al-Athir).","Pada 555 H dia orang pertama yang membaiah anak saudaranya al-Mustanjid (Ibn al-Athir)."],"refs":[3837]},
 "abdmalikmuktafi":{"notes":["Anak al-Muktafi (Ibn Hazm)."],"refs":[3589]},

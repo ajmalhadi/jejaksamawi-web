@@ -105,12 +105,12 @@
 "6197":["2 Samuel 21:18",32,"https://www.biblegateway.com/passage/?search=2%20Samuel%2021%3A18&version=NRSVUE","2 Samuel 21:18"],
 "6198":["1 Tawarikh 20:4",32,"https://www.biblegateway.com/passage/?search=1%20Chronicles%2020%3A4&version=NRSVUE","1 Tawarikh 20:4"],
 "6199":["1 Tawarikh 4:4",32,"https://www.biblegateway.com/passage/?search=1%20Chronicles%204%3A4&version=NRSVUE","1 Tawarikh 4:4"],
-"6322":["Keil, C.F. & Delitzsch, F., Biblical Commentary on the Old Testament, Bible Hub, 2 Samuel 23:27",1875],
-"6352":["Ellicott, C.J. (peny.), Commentary for English Readers, Bible Hub, 1 Tawarikh 4:4",1876],
+"6322":["Keil, C.F. & Delitzsch, F., Biblical Commentary on the Old Testament, Bible Hub, 2 Samuel 23:27",1875,"https://biblehub.com/commentaries/kad/2_samuel/23.htm#:~:text=Abiezer%20the%20Anethothite%2C%20Mebunnai%20the","2 Samuel 23:27"],
+"6352":["Ellicott, C.J. (peny.), Commentary for English Readers, Bible Hub, 1 Tawarikh 4:4",1876,"https://biblehub.com/commentaries/ellicott/1_chronicles/4.htm#:~:text=And%20Penuel%20the%20father%20of","1 Tawarikh 4:4"],
 "6502":["1 Tawarikh 6:10",32,"https://www.biblegateway.com/passage/?search=1%20Chronicles%206%3A10&version=NRSVUE","1 Tawarikh 6:10"],
 "6730":["1 Raja-raja 18:3–4",32,"https://www.biblegateway.com/passage/?search=1%20Kings%2018%3A3-4&version=NRSVUE","1 Raja-raja 18:3–4"],
 "6731":["1 Raja-raja 18:7–8",32,"https://www.biblegateway.com/passage/?search=1%20Kings%2018%3A7-8&version=NRSVUE","1 Raja-raja 18:7–8"],
-"6764":["Gill, John, Exposition of the Entire Bible, Bible Hub, 1 Raja-raja 18:3",1878],
+"6764":["Gill, John, Exposition of the Entire Bible, Bible Hub, 1 Raja-raja 18:3",1878,"https://biblehub.com/commentaries/gill/1_kings/18.htm#:~:text=And%20Ahab%20called%20Obadiah%2C%20which","1 Raja-raja 18:3"],
 "6795":["Pleiades, place 678370 (Samaria/Sebaste)",571],
 "6818":["2 Tawarikh 26:17",32,"https://www.biblegateway.com/passage/?search=2%20Chronicles%2026%3A17&version=NRSVUE","2 Tawarikh 26:17"],
 "6819":["2 Tawarikh 26:17–18",32,"https://www.biblegateway.com/passage/?search=2%20Chronicles%2026%3A17-18&version=NRSVUE","2 Tawarikh 26:17–18"],
@@ -118,8 +118,8 @@
 "6821":["2 Tawarikh 26:18",32,"https://www.biblegateway.com/passage/?search=2%20Chronicles%2026%3A18&version=NRSVUE","2 Tawarikh 26:18"],
 "6857":["Yeremia 35:3",32,"https://www.biblegateway.com/passage/?search=Jeremiah%2035%3A3&version=NRSVUE","Yeremia 35:3"],
 "6858":["Yeremia 35:3, 6",32,"https://www.biblegateway.com/passage/?search=Jeremiah%2035%3A3%2C6&version=NRSVUE","Yeremia 35:3, 6"],
-"6900":["Cambridge Bible for Schools and Colleges, Bible Hub, 2 Tawarikh 26:17",1879],
-"6949":["Gill, John, Exposition of the Entire Bible, Bible Hub, 2 Tawarikh 26:17",1878]
+"6900":["Cambridge Bible for Schools and Colleges, Bible Hub, 2 Tawarikh 26:17",1879,"https://biblehub.com/commentaries/cambridge/2_chronicles/26.htm#17","2 Tawarikh 26:17"],
+"6949":["Gill, John, Exposition of the Entire Bible, Bible Hub, 2 Tawarikh 26:17",1878,"https://biblehub.com/commentaries/gill/2_chronicles/26.htm#:~:text=And%20Azariah%20the%20priest%20went","2 Tawarikh 26:17"]
 },"cards":{
 "ab_ummkulthum":{"notes":["Lahir selepas bapanya wafat. Berkahwin dengan Talhah bin ‘Ubaidillah (anak: Zakariya dan ‘Aisyah); selepas Talhah terbunuh, berkahwin dengan ‘Abdurrahman bin ‘Ubaidillah al-Makhzumi. Tabi‘iyyah dan perawi hadis."],"yrsrc":"Ibn al-Athir, Usd al-Ghabah","refs":[4335,4429]},
 "abbasmuhammad":{"notes":["Anak bongsu Muhammad bin ‘Ali; lahir dua tahun sebelum bapanya wafat, pada tahun 120 H. Ibunya ummu walad (Ibn Hazm)."],"yrsrc":"Ibn Hazm","refs":[3564]},

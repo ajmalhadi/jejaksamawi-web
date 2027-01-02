@@ -82,7 +82,7 @@
 "5094":["Cawley, C., Medieval Lands: Italy: Roman Emperors, Kings of Italy, Foundation for Medieval Genealogy (fmg.ac), Carloman [Pepin]",1691],
 "5109":["QS as-Saff 61:14",28,"https://quran.com/ms/61/14","as-Saff 61:14"],
 "5234":["Leont’i Mroveli, “The Lives of the Georgian Kings”, terj. D. Gamq’relidze, dalam Kartlis Tskhovreba (A History of Georgia), peny. S. Jones, Artanuji Publishing, Tbilisi, hlm. 13–14",1704],
-"5245":["Hammarström, H., Forkel, R., Haspelmath, M. & Bank, S., Glottolog 5.4 (glottolog.org; data glottolog-cldf v5.4), Max Planck Institute for Evolutionary Anthropology, Leipzig, oldg1234 (Old Georgian)",1108],
+"5245":["Hammarström, H., Forkel, R., Haspelmath, M. & Bank, S., Glottolog 5.4 (glottolog.org; data glottolog-cldf v5.4), Max Planck Institute for Evolutionary Anthropology, Leipzig, oldg1234 (Old Georgian)",1108,"https://glottolog.org/resource/languoid/id/oldg1234","oldg1234 (Old Georgian)"],
 "5438":["W. G. Aston (terj.), Nihongi: Chronicles of Japan from the Earliest Times to A.D. 697, jil. 1, Kegan Paul, Trench, Trübner, hlm. 224",1777],
 "5471":["Nihon Shoki (teks asal bahasa Cina klasik), Wikisource, jilid 9",1778],
 "5473":["Sima Qian, Shiji, 5: Qin benji (Catatan Qin)",1043],
@@ -109,8 +109,8 @@
 "6165":["1 Tawarikh 8:1–4",32,"https://www.biblegateway.com/passage/?search=1%20Chronicles%208%3A1-4&version=NRSVUE","1 Tawarikh 8:1–4"],
 "6481":["1 Tawarikh 8:35",32,"https://www.biblegateway.com/passage/?search=1%20Chronicles%208%3A35&version=NRSVUE","1 Tawarikh 8:35"],
 "6482":["1 Tawarikh 9:41",32,"https://www.biblegateway.com/passage/?search=1%20Chronicles%209%3A41&version=NRSVUE","1 Tawarikh 9:41"],
-"6553":["Keil, C.F. & Delitzsch, F., Biblical Commentary on the Old Testament, Bible Hub, 1 Tawarikh 8:34",1875],
-"6595":["Ellicott, C.J. (peny.), Commentary for English Readers, Bible Hub, 1 Tawarikh 8:35",1876],
+"6553":["Keil, C.F. & Delitzsch, F., Biblical Commentary on the Old Testament, Bible Hub, 1 Tawarikh 8:34",1875,"https://biblehub.com/commentaries/kad/1_chronicles/8.htm#:~:text=And%20the%20son%20of%20Jonathan","1 Tawarikh 8:34"],
+"6595":["Ellicott, C.J. (peny.), Commentary for English Readers, Bible Hub, 1 Tawarikh 8:35",1876,"https://biblehub.com/commentaries/ellicott/1_chronicles/8.htm#:~:text=And%20the%20sons%20of%20Micah","1 Tawarikh 8:35"],
 "6653":["2 Raja-raja 23:36",32,"https://www.biblegateway.com/passage/?search=2%20Kings%2023%3A36&version=NRSVUE","2 Raja-raja 23:36"],
 "6654":["2 Raja-raja 23:34, 36",32,"https://www.biblegateway.com/passage/?search=2%20Kings%2023%3A34%2C36&version=NRSVUE","2 Raja-raja 23:34, 36"],
 "6655":["2 Raja-raja 24:1",32,"https://www.biblegateway.com/passage/?search=2%20Kings%2024%3A1&version=NRSVUE","2 Raja-raja 24:1"],
@@ -120,7 +120,7 @@
 "6755":["2 Raja-raja 23:34",32,"https://www.biblegateway.com/passage/?search=2%20Kings%2023%3A34&version=NRSVUE","2 Raja-raja 23:34"],
 "6758":["at-Tabari, Tarikh al-Rusul wa al-Muluk, jil. 1, hlm. 536 (teks OpenITI, 0310Tabari.Tarikh)",825,"https://shamela.ws/book/9783/533","jil. 1, hlm. 536 (teks OpenITI, 0310Tabari.Tarikh)"],
 "6759":["al-Ya‘qubi, Tarikh al-Ya‘qubi, jil. 1, hlm. 65 (teks OpenITI, 0292Yacqubi.Tarikh)",827,"https://archive.org/details/in.ernet.dli.2015.361126","al-Ya‘qubi, Tarikh al-Ya‘qubi"],
-"6784":["Pulpit Commentary, Bible Hub, 1 Raja-raja 16:9",1026],
+"6784":["Pulpit Commentary, Bible Hub, 1 Raja-raja 16:9",1026,"https://biblehub.com/commentaries/pulpit/1_kings/16.htm#:~:text=And%20his%20servant%20Zimri%2C%20captain","1 Raja-raja 16:9"],
 "6806":["2 Tawarikh 17:17",32,"https://www.biblegateway.com/passage/?search=2%20Chronicles%2017%3A17&version=NRSVUE","2 Tawarikh 17:17"]
 },"cards":{
 "abdazizmustansir":{"notes":["Saudara seibu sebapa al-Musta‘sim (Ibn Kathir, tahun 640 H)."],"refs":[3901]},

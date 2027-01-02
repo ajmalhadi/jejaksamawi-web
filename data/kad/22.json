@@ -94,7 +94,7 @@
 "3083":["Ibn Khaldun, Kitab al-‘Ibar (Tarikh Ibn Khaldun), jil. 1, hlm. 106–107, al-Muqaddimah (teks OpenITI, 0808IbnKhaldun.Tarikh)",1526,"https://shamela.ws/book/12320/104","jil. 1, hlm. 106–107, al-Muqaddimah (teks OpenITI, 0808IbnKhaldun.Tarikh)"],
 "3091":["TDV İslâm Ansiklopedisi, “Eflak” (K. Karpat), jil. 10 (1994), h. 466–469",700],
 "3095":["Ela Cosma, “Ethnogonical Myths and Historical Imaginary Regarding the Genesis of the Romanians and Vlachs”, Studia Universitatis Babeș-Bolyai, Historia 64(2), hlm. 40–41",1531],
-"3100":["Hammarström, H., Forkel, R., Haspelmath, M. & Bank, S., Glottolog 5.4 (glottolog.org; data glottolog-cldf v5.4), Max Planck Institute for Evolutionary Anthropology, Leipzig, roma1327 (Romanian)",1108],
+"3100":["Hammarström, H., Forkel, R., Haspelmath, M. & Bank, S., Glottolog 5.4 (glottolog.org; data glottolog-cldf v5.4), Max Planck Institute for Evolutionary Anthropology, Leipzig, roma1327 (Romanian)",1108,"https://glottolog.org/resource/languoid/id/roma1327","roma1327 (Romanian)"],
 "3142":["Austrian Academy of Sciences, Institute for Medieval Research, TIB Balkan / Maps of Power (pangkalan data prosopografi), Austrian Academy of Sciences, entiti 117027 (Lazar Hrebeljanović)",1546],
 "3484":["Encyclopedia.com, “Abd al-Rahman I” (Encyclopedia of World Biography)",221,"https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/abd-al-rahman-i","“Abd al-Rahman I” (Encyclopedia of World Biography)"],
 "3485":["Medieval Architecture (glosari), Columbia University, “Abd ar-Rahman I”",1596],
@@ -164,9 +164,9 @@
 "6877":["Yeremia 28:1",32,"https://www.biblegateway.com/passage/?search=Jeremiah%2028%3A1&version=NRSVUE","Yeremia 28:1"],
 "6878":["Yeremia 28:1–4, 10–11",32,"https://www.biblegateway.com/passage/?search=Jeremiah%2028%3A1-4%2C10-11&version=NRSVUE","Yeremia 28:1–4, 10–11"],
 "6879":["Yeremia 28:15–17",32,"https://www.biblegateway.com/passage/?search=Jeremiah%2028%3A15-17&version=NRSVUE","Yeremia 28:15–17"],
-"6908":["Barnes, Albert, Notes on the Bible, Bible Hub, Yeremia 36:14",1880],
-"6930":["Pulpit Commentary, Bible Hub, Yeremia 36:14",1026],
-"6940":["Keil, C.F. & Delitzsch, F., Biblical Commentary on the Old Testament, Bible Hub, Yeremia 36:14",1875]
+"6908":["Barnes, Albert, Notes on the Bible, Bible Hub, Yeremia 36:14",1880,"https://biblehub.com/commentaries/barnes/jeremiah/36.htm#:~:text=Therefore%20all%20the%20princes%20sent","Yeremia 36:14"],
+"6930":["Pulpit Commentary, Bible Hub, Yeremia 36:14",1026,"https://biblehub.com/commentaries/pulpit/jeremiah/36.htm#:~:text=Therefore%20all%20the%20princes%20sent","Yeremia 36:14"],
+"6940":["Keil, C.F. & Delitzsch, F., Biblical Commentary on the Old Testament, Bible Hub, Yeremia 36:14",1875,"https://biblehub.com/commentaries/kad/jeremiah/36.htm#:~:text=Therefore%20all%20the%20princes%20sent","Yeremia 36:14"]
 },"cards":{
 "abdullahamrulas":{"notes":["Sahabat dan anak ‘Amr bin al-‘As; Ibn Hazm menyebutnya “min fudala’ as-sahabah” dengan keturunan hampir seratus orang di al-Waht dan Makkah."],"refs":[2551]},
 "abusufyan":{"notes":["Pemimpin Quraisy menentang Nabi ﷺ hingga memeluk Islam semasa pembukaan Makkah. Bapa Ummu Habibah dan Mu‘awiyah."],"refs":[4352,4438]},

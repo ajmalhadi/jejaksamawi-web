@@ -129,7 +129,7 @@
 "5032":["ESV Global Study Bible, carta “The Divided Kingdom: Kings of Israel”",881],
 "5033":["ESV Global Study Bible, “Old Testament Timeline”",881],
 "5266":["Encyclopedia of World Cultures, “Abkhazians” (B. G. Hewitt dan E. Watson)",1400,"https://www.encyclopedia.com/humanities/encyclopedias-almanacs-transcripts-and-maps/abkhazians","“Abkhazians” (B. G. Hewitt dan E. Watson)"],
-"5268":["Hammarström, H., Forkel, R., Haspelmath, M. & Bank, S., Glottolog 5.4 (glottolog.org; data glottolog-cldf v5.4), Max Planck Institute for Evolutionary Anthropology, Leipzig, abkh1244 (Abkhaz)",1108],
+"5268":["Hammarström, H., Forkel, R., Haspelmath, M. & Bank, S., Glottolog 5.4 (glottolog.org; data glottolog-cldf v5.4), Max Planck Institute for Evolutionary Anthropology, Leipzig, abkh1244 (Abkhaz)",1108,"https://glottolog.org/resource/languoid/id/abkh1244","abkh1244 (Abkhaz)"],
 "5364":["Gamakharia, J. (peny.), Assays from the History of Georgia: Abkhazia from Ancient Times till the Present Days, hlm. 79 (nota 78, memetik Teimuraz Bagrationi, 1848, hlm. 56), 90–91",1746],
 "5590":["TDV İslâm Ansiklopedisi, “Şeddâdîler” (G. Öğün Bezer), jil. 38 (2010), h. 409–411",700],
 "5636":["TDV İslâm Ansiklopedisi, “Zengîler”, bahagian 1 (G. Öğün Bezer), jil. 44 (2013), h. 268–272",700],
@@ -154,9 +154,9 @@
 "6283":["1 Tawarikh 12:20",32,"https://www.biblegateway.com/passage/?search=1%20Chronicles%2012%3A20&version=NRSVUE","1 Tawarikh 12:20"],
 "6310":["International Standard Bible Encyclopedia, entri “Jediael”",322,"https://www.internationalstandardbible.com/J/jediael.html","entri “Jediael”"],
 "6311":["International Standard Bible Encyclopedia, entri “Tizite”",322,"https://www.internationalstandardbible.com/T/tizite.html","entri “Tizite”"],
-"6342":["Keil, C.F. & Delitzsch, F., Biblical Commentary on the Old Testament, Bible Hub, 1 Tawarikh 11:41",1875],
-"6373":["Ellicott, C.J. (peny.), Commentary for English Readers, Bible Hub, 1 Tawarikh 11:45",1876],
-"6387":["Pulpit Commentary, Bible Hub, 1 Tawarikh 11:41–47",1026]
+"6342":["Keil, C.F. & Delitzsch, F., Biblical Commentary on the Old Testament, Bible Hub, 1 Tawarikh 11:41",1875,"https://biblehub.com/commentaries/kad/1_chronicles/11.htm#:~:text=Uriah%20the%20Hittite%2C%20Zabad%20the","1 Tawarikh 11:41"],
+"6373":["Ellicott, C.J. (peny.), Commentary for English Readers, Bible Hub, 1 Tawarikh 11:45",1876,"https://biblehub.com/commentaries/ellicott/1_chronicles/11.htm#:~:text=Jediael%20the%20son%20of%20Shimri","1 Tawarikh 11:45"],
+"6387":["Pulpit Commentary, Bible Hub, 1 Tawarikh 11:41–47",1026,"https://biblehub.com/commentaries/pulpit/1_chronicles/11.htm#:~:text=Uriah%20the%20Hittite%2C%20Zabad%20the","1 Tawarikh 11:41–47"]
 },"cards":{
 "abbasahfadl":{"notes":["Puteri al-Fadl bin Sahl; dikahwinkan dengan Muhammad bin al-Hasan bin Sahl di Fam as-Silh (at-Tabari)."],"yrsrc":"at-Tabari (tahun 210 H)","refs":[3645]},
 "abbashilmi1":{"notes":["TDV İslâm Ansiklopedisi (“Abbas Hilmi I”) menyebut ‘Abbas Hilmi I cucu Muhammad ‘Ali Pasya dan anak Ahmad Tosun Pasya. Dia menjadi gabenor Mesir pada 1848 M selepas bapa saudaranya Ibrahim Pasya wafat, dan wafat di Benha pada 19 Syawal 1270 H / 15 Julai 1854 M.","Anaknya Ibrahim Ilhami berkahwin dengan Munirah Sultan, puteri Sultan ‘Abd al-Majid (TDV)."],"dis":"Kematiannya: TDV (“Abbas Hilmi I”) menyebut dia wafat secara mengejut dan sebabnya tidak jelas; TDV (“Said Paşa”) menyebut dia dibunuh.","yrsrc":"TDV İslâm Ansiklopedisi (“Abbas Hilmi I”)","geonote":"Peta menunjukkan Kaherah, pusat pemerintahannya.","office":["‘Abbas Hilmi I menjadi gabenor selepas bapa saudaranya Ibrahim wafat pada 1848 M",[5653]],"refs":[5653,5651]},

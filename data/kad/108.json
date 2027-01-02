@@ -142,7 +142,7 @@
 "5070":["Cawley, C., Medieval Lands: France, Capetian Kings, Foundation for Medieval Genealogy (fmg.ac), Philippe VI",1685],
 "5238":["Leont’i Mroveli, “The Lives of the Georgian Kings”, terj. D. Gamq’relidze, dalam Kartlis Tskhovreba (A History of Georgia), peny. S. Jones, Artanuji Publishing, Tbilisi, hlm. 17–18",1704],
 "5241":["Leont’i Mroveli, “The Lives of the Georgian Kings”, terj. D. Gamq’relidze, dalam Kartlis Tskhovreba (A History of Georgia), peny. S. Jones, Artanuji Publishing, Tbilisi, hlm. 71 (nota 5–6)",1704],
-"5245":["Hammarström, H., Forkel, R., Haspelmath, M. & Bank, S., Glottolog 5.4 (glottolog.org; data glottolog-cldf v5.4), Max Planck Institute for Evolutionary Anthropology, Leipzig, oldg1234 (Old Georgian)",1108],
+"5245":["Hammarström, H., Forkel, R., Haspelmath, M. & Bank, S., Glottolog 5.4 (glottolog.org; data glottolog-cldf v5.4), Max Planck Institute for Evolutionary Anthropology, Leipzig, oldg1234 (Old Georgian)",1108,"https://glottolog.org/resource/languoid/id/oldg1234","oldg1234 (Old Georgian)"],
 "5309":["Ngô Sĩ Liên, Đại Việt sử ký toàn thư (terj. Inggeris Liam C. Kelley), Viet Texts, Ngoại kỷ 1, lembar 9a–10a",1740],
 "5352":["Ngô Sĩ Liên, Đại Việt sử ký toàn thư (terj. Inggeris Liam C. Kelley), Viet Texts, Ngoại kỷ 1, lembar 11a–11b",1740],
 "5400":["W. G. Aston (terj.), Nihongi: Chronicles of Japan from the Earliest Times to A.D. 697, jil. 1, Kegan Paul, Trench, Trübner, hlm. 378",1777],
@@ -172,7 +172,7 @@
 "6822":["2 Tawarikh 26:11",32,"https://www.biblegateway.com/passage/?search=2%20Chronicles%2026%3A11&version=NRSVUE","2 Tawarikh 26:11"],
 "6850":["Yeremia 28",32,"https://www.biblegateway.com/passage/?search=Jeremiah%2028&version=NRSVUE","Yeremia 28"],
 "6888":["Yeremia 37:13",32,"https://www.biblegateway.com/passage/?search=Jeremiah%2037%3A13&version=NRSVUE","Yeremia 37:13"],
-"6948":["Poole, Matthew, Commentary on the Holy Bible, Bible Hub, Yeremia 37:13",1881]
+"6948":["Poole, Matthew, Commentary on the Holy Bible, Bible Hub, Yeremia 37:13",1881,"https://biblehub.com/commentaries/poole/jeremiah/37.htm#13","Yeremia 37:13"]
 },"cards":{
 "abdrahmansulaiman":{"notes":["Disenaraikan Ibn Hazm antara anak Sulaiman yang meninggalkan keturunan."],"refs":[3541]},
 "abdullahhisyam":{"notes":["Anak Hisyam daripada ‘Abdah binti ‘Abdullah bin Yazid."],"dis":"Ibn Hazm menyebut nama Yahya dan ‘Abdullah dua kali dalam senarai anak Hisyam; tidak jelas sama ada mereka dua pasang berbeza.","refs":[3560]},
