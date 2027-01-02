@@ -134,6 +134,7 @@
 "5620":["Ibn al-Athir, al-Kamil fi at-Tarikh, jil. 10, hlm. 446, peristiwa tahun 622 H (teks OpenITI, 0630IbnAthirCizzDin.Kamil.JK000911)",916,"https://shamela.ws/book/21712","Ibn al-Athir, al-Kamil fi at-Tarikh"],
 "6092":["2 Samuel 23:29",32,"https://www.biblegateway.com/passage/?search=2%20Samuel%2023%3A29&version=NRSVUE","2 Samuel 23:29"],
 "6132":["Pleiades, place 749935552 (Tell al-Fūl)",571],
+"6134":["Pleiades, place 687928 (Ierusalem)",571],
 "6179":["2 Samuel 23:11",32,"https://www.biblegateway.com/passage/?search=2%20Samuel%2023%3A11&version=NRSVUE","2 Samuel 23:11"],
 "6180":["2 Samuel 23:25",32,"https://www.biblegateway.com/passage/?search=2%20Samuel%2023%3A25&version=NRSVUE","2 Samuel 23:25"],
 "6183":["1 Tawarikh 11:27",32,"https://www.biblegateway.com/passage/?search=1%20Chronicles%2011%3A27&version=NRSVUE","1 Tawarikh 11:27"],
@@ -146,7 +147,10 @@
 "6350":["Ellicott, C.J. (peny.), Commentary for English Readers, Bible Hub, 1 Tawarikh 27:8",1876,"https://biblehub.com/commentaries/ellicott/1_chronicles/27.htm#:~:text=The%20fifth%20captain%20for%20the","1 Tawarikh 27:8"],
 "6351":["Ellicott, C.J. (peny.), Commentary for English Readers, Bible Hub, 2 Samuel 23:25",1876,"https://biblehub.com/commentaries/ellicott/2_samuel/23.htm#:~:text=Shammah%20the%20Harodite%2C%20Elika%20the","2 Samuel 23:25"],
 "6419":["1 Tawarikh 27:22",32,"https://www.biblegateway.com/passage/?search=1%20Chronicles%2027%3A22&version=NRSVUE","1 Tawarikh 27:22"],
-"6953":["TDV İslâm Ansiklopedisi, “Zâhir el-Ömer” (F. Emecen)",700]
+"6953":["TDV İslâm Ansiklopedisi, “Zâhir el-Ömer” (F. Emecen)",700],
+"6984":["Encyclopaedia Iranica, “Eber-Nāri”",217,"https://www.iranicaonline.org/articles/eber-nari/","“Eber-Nāri”"],
+"7074":["Nehemia 6:14",32,"https://www.biblegateway.com/passage/?search=Nehemiah%206%3A14&version=NRSVUE","Nehemia 6:14"],
+"7075":["Cambridge Bible for Schools and Colleges, Bible Hub, Nehemia 6:14",1879,"https://biblehub.com/commentaries/cambridge/nehemiah/6.htm#14","Nehemia 6:14"]
 },"cards":{
 "abdmalikhajjaj":{"notes":["Anak al-Hajjaj; anaknya ‘Abdullah memegang jawatan untuk al-Walid II (Ibn Hazm)."],"refs":[2553]},
 "abdullah":{"notes":["Bapa Nabi ﷺ; wafat di Madinah sebelum baginda lahir."],"refs":[4525]},
@@ -193,6 +197,7 @@
 "mustanjidyusuf2":{"notes":["Dibaiah selepas saudaranya al-Qa’im dilucutkan, semasa Sultan al-Asyraf Inal. Dalam zamannya dia melantik sultan al-Mu’ayyad Ahmad, Khusyqadam, Yalbay, Timurbugha dan al-Asyraf Qaytbay (as-Suyuti).","Sultan Khusyqadam tidak membenarkannya pulang ke kediamannya dan dia terus tinggal di kubu Kaherah. Dia wafat selepas sekitar dua tahun lumpuh dan dikebumikan di perkuburan khalifah berhampiran masyhad Sayyidah Nafisah (as-Suyuti)."],"dis":"Salinan OpenITI bab as-Suyuti menulis namanya Yunus, tetapi senarai anak al-Mutawakkil dalam kitab yang sama menyebut Yusuf. Al-Ghazzi pula memberi kunyahnya Abu al-Muzaffar, bukan Abu al-Mahasin.","yrsrc":"as-Suyuti, Tarikh al-Khulafa’","office":["Saudara al-Qa’im, selepas dia dilucutkan.",[2707]],"refs":[2736,2710]},
 "ninbanda":{"notes":["Cop silinder lapis lazuli (U 8981, Penn Museum CBS 16852) bertulis “nin-tur nin, dam mes-an-ne2-pa3-da”, iaitu “Nintur/Ninbanda, ratu, isteri Mesannepada”. Penn Museum menyifatkannya rekod sejarah tentang ratu pertama Dinasti Pertama Ur.","Woolley menemui cop ini dalam tanah longgar di atas makam diraja Ur. Kesan cop yang menamakan Mesannepada “raja Kish” dan Ninbanda “ratu” juga ditemui (Zettler)."],"yrsrc":"CDLI P247685","refs":[7,41,349,957,1603]},
 "nizamibrahim":{"notes":["TDV İslâm Ansiklopedisi (“Artuklular”) menyebut Nizam ad-Din Ibrahim menggantikan bapanya ‘Imad ad-Din Abu Bakr pada 1204 M.","Ibn al-Athir (peristiwa 601 H) menyebut anak ‘Imad ad-Din, yang dinamakannya Nizam ad-Din Abu Bakr, berlindung kepada Rukn ad-Din bin Qilij Arslan dan kemudian kepada saudaranya Ghiyath ad-Din, untuk bertahan daripada sepupunya Nasir ad-Din Mahmud bin Muhammad."],"dis":"Nama: Nizam ad-Din Ibrahim (TDV; Ibn al-Athir dalam nasab anaknya, peristiwa 622 H) atau Nizam ad-Din Abu Bakr (Ibn al-Athir, peristiwa 601 H).","yrsrc":"TDV İslâm Ansiklopedisi (“Artuklular”)","geonote":"Peta menunjukkan Harput, pusat pemerintahannya.","office":["Nizam ad-Din Ibrahim menggantikan bapanya pada 1204 M",[5607,5619]],"refs":[5607,5619,5620]},
+"pb_noadya":{"notes":["Nehemia menyebut dia dan nabi-nabi lain cuba menakutkannya (Nehemia 6:14)."],"dis":"Diletakkan di bawah kumpulan ini dengan garisan putus-putus: nas tidak menyebut suku Noadya. Kedudukan ini bukan nasab yang bersumber.","yrsrc":"Nehemia 6:14; tarikh: Encyclopaedia Iranica, “Eber-Nāri”","refs":[7074,7075,6984,6134]},
 "pg_azarel":{"notes":["Ketua suku Dan pada zaman Daud (1 Tawarikh 27:22)."],"yrsrc":"1 Tawarikh 27:22; tarikh: ESV Global Study Bible, “Old Testament Timeline”","geonote":"Hanya wilayah Palestin diserlahkan: kotanya tidak dinyatakan.","refs":[6419,5033]},
 "phg_abubakar":{"notes":["Anak Sultan Abdullah."],"yrsrc":"Berita Harian, \"Sejarah Kesultanan Melayu Pahang\" (2019)","refs":[117,36,2851]},
 "qin_laoai":{"notes":["Dimasukkan ke istana sebagai sida palsu dan menjadi kekasih ibu Raja Zheng. Beliau memberontak dengan menyalahgunakan mohor raja dan mohor balu permaisuri, tetapi ditewaskan dan keluarganya dihapuskan (Shiji 6, 85)."],"dis":"Garisan putus-putus ini pautan bangsa, bukan nasab. Nama bapanya tidak disebut dalam sumber yang disemak.","yrsrc":"Dikira daripada tahun pemerintahan dalam Shiji, dengan 221 SM sebagai tahun ke-26 Raja Zheng","refs":[5474,5476]},

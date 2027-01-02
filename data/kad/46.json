@@ -75,6 +75,7 @@
 "959":["CDLI (Cuneiform Digital Library Initiative), P448341, RIME 4.02.04.01 composite (bata dari Larsa)",143],
 "969":["CDLI (Cuneiform Digital Library Initiative), “The Old Elamite Treaty of Naram-Sin”",143],
 "1110":["Encyclopaedia Britannica, “Mohenjo-daro”",213],
+"1176":["Ezra 3:2",32,"https://www.biblegateway.com/passage/?search=Ezra%203%3A2&version=NRSVUE","Ezra 3:2"],
 "1177":["Ezra 4:10 (Osnapar)",32,"https://www.biblegateway.com/passage/?search=Ezra%204%3A10&version=NRSVUE","Ezra 4:10 (Osnapar)"],
 "1218":["Graves, C., “Comfort Classics”, Classical Studies Support, stela Seped-Hor, Penn Museum E10984",266],
 "1362":["Kejadian 21–35",32],
@@ -133,8 +134,11 @@
 "5933":["2 Samuel 2:10",32,"https://www.biblegateway.com/passage/?search=2%20Samuel%202%3A10&version=NRSVUE","2 Samuel 2:10"],
 "5934":["2 Samuel 17:24",32,"https://www.biblegateway.com/passage/?search=2%20Samuel%2017%3A24&version=NRSVUE","2 Samuel 17:24"],
 "6117":["Jewish Encyclopedia, “Ish-bosheth”",337,"https://www.jewishencyclopedia.com/articles/8250-ish-bosheth","“Ish-bosheth”"],
+"6134":["Pleiades, place 687928 (Ierusalem)",571],
+"6703":["1 Tawarikh 3:19",32,"https://www.biblegateway.com/passage/?search=1%20Chronicles%203%3A19&version=NRSVUE","1 Tawarikh 3:19"],
 "6972":["C. E. Bosworth, “Mazyad”, dalam Encyclopaedia of Islam, Second Edition, Brill, DOI 10.1163/1573-3912_islam_SIM_5099",1909],
-"6973":["Encyclopaedia Britannica, Mazyadid dynasty",213]
+"6973":["Encyclopaedia Britannica, Mazyadid dynasty",213],
+"7026":["1 Tawarikh 3:24",32,"https://www.biblegateway.com/passage/?search=1%20Chronicles%203%3A24&version=NRSVUE","1 Tawarikh 3:24"]
 },"cards":{
 "abdrahmanmuhtadi":{"notes":["Alim dan zuhud; menetap di Mesir (Ibn Hazm)."],"refs":[3586]},
 "amargirid":{"notes":["Diangkat menjadi raja di Uruk semasa Pemberontakan Besar terhadap Naram-Sin, serentak dengan Iphur-Kish di Kish (inskripsi Naram-Sin, CDLI).","Teks “Pemberontakan Besar terhadap Narām-Sîn” dari Mari menyebutnya “Amar-gin, raja Uruk”, dalam senarai pemimpin pemberontak bersama tokoh dari Umma, Nippur dan Lullubi.","Diletakkan di bawah kota Uruk, bukan sebagai keturunan raja Uruk sebelumnya. Dihubungkan dengan Naram-Sin dan Iphur-Kish melalui garisan pautan."],"dis":"Ejaan berbeza antara sumber (Amar-girid, Amar-gin). Ia tidak tersenarai dalam Senarai Raja Sumeria.","yrsrc":"RIME 2 (inskripsi Naram-Sin)","refs":[0,7,218,556,1741]},
@@ -181,6 +185,8 @@
 "osorkon1":{"notes":["Anak Shoshenq I dan Karomama, menurut salasilah Stela Pasenhor."],"yrsrc":"Met Museum","refs":[0,1,74,281,474]},
 "ouazebas":{"notes":["Penggantian takhta, bukan nasab: hubungan keluarga dengan raja sebelumnya tidak diketahui."],"dis":"Garisan putus-putus: urutan takhta, bukan nasab. Raja ini dikenali terutamanya daripada syilingnya, dan hubungan keluarganya dengan raja sebelumnya tidak diketahui.","refs":[61,105,114]},
 "p_hussein":{"notes":["Menggantikan bapanya sebagai Penghulu Arau, kemudian Raja Perlis pertama apabila Perlis berpisah daripada Kedah (1843)."],"refs":[124,125,126]},
+"pb_hodawya":{"notes":["Salah seorang daripada tujuh anak Elyoenai (1 Tawarikh 3:24)."],"yrsrc":"1 Tawarikh 3:24; anggaran daripada tarikh Zerubabel: ESV Global Study Bible, “Old Testament Timeline”","geonote":"Tempat tinggalnya tidak disebut dalam nas; titik ini menunjukkan kota leluhurnya.","refs":[7026,5033,6134]},
+"pb_simei":{"notes":["Anak Pedaya dan saudara Zerubabel (1 Tawarikh 3:19)."],"dis":"1 Tawarikh 3:19 menyebut Zerubabel dan Simei anak Pedaya, tetapi Ezra 3:2 menyebut Zerubabel anak Sealtiel. Dalam pokok ini Zerubabel diletakkan di bawah Sealtiel.","yrsrc":"1 Tawarikh 3:19; anggaran daripada tarikh Zerubabel: ESV Global Study Bible, “Old Testament Timeline”","geonote":"Tempat tinggalnya tidak disebut dalam nas; titik ini menunjukkan kota leluhurnya.","refs":[6703,1176,5033,6134]},
 "pp_gregory8":{"notes":["Paus ke-173 dalam senarai Catholic Encyclopedia."],"yrsrc":"Catholic Encyclopedia, “List of Popes”","office":["",[2616]],"refs":[2616]},
 "pugnusmili1":{"notes":["Bapa Arnuwanti I menurut inskripsi Melid; Arnuwanti I dan Runtiya ialah cucu Kuzi-Teššub (Hittite Monuments, berdasarkan Hawkins). Nama ini ditulis secara logogram (PUGNUS = “penumbuk”); bacaan fonetiknya tidak pasti, mungkin Allumalli."],"dis":"Inskripsi menyebut anak-anaknya sebagai cucu Kuzi-Teššub, jadi beliau anak (atau menantu) Kuzi-Teššub; sumber yang disemak tidak menyatakannya secara langsung.","refs":[20,371,528]},
 "saidhalim":{"notes":["TDV İslâm Ansiklopedisi (“Said Halim Paşa”) menyebut Sa‘id Halim Pasya cucu Muhammad ‘Ali Pasya; bapanya Muhammad ‘Abd al-Halim Pasya, ahli Syura-yi Devlet. Dia lahir di Kaherah pada 19 Februari 1864 M, menjadi nazir luar dan wazir agung (Jun 1913 M – 3 Februari 1917 M), dan dibunuh di hadapan rumahnya di Rom pada 5 Disember 1921 M."],"yrsrc":"TDV İslâm Ansiklopedisi (“Said Halim Paşa”)","geonote":"Peta menunjukkan Rom, tempat dia dibunuh.","refs":[5662]},

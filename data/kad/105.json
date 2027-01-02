@@ -95,7 +95,9 @@
 "5653":["TDV İslâm Ansiklopedisi, “Abbas Hilmi I” (İ. Şahin), jil. 1 (1988), h. 25",700],
 "6134":["Pleiades, place 687928 (Ierusalem)",571],
 "6867":["Yeremia 38:1",32,"https://www.biblegateway.com/passage/?search=Jeremiah%2038%3A1&version=NRSVUE","Yeremia 38:1"],
-"6868":["Yeremia 38:1, 4, 6",32,"https://www.biblegateway.com/passage/?search=Jeremiah%2038%3A1%2C4%2C6&version=NRSVUE","Yeremia 38:1, 4, 6"]
+"6868":["Yeremia 38:1, 4, 6",32,"https://www.biblegateway.com/passage/?search=Jeremiah%2038%3A1%2C4%2C6&version=NRSVUE","Yeremia 38:1, 4, 6"],
+"6984":["Encyclopaedia Iranica, “Eber-Nāri”",217,"https://www.iranicaonline.org/articles/eber-nari/","“Eber-Nāri”"],
+"7065":["Nehemia 6:18",32,"https://www.biblegateway.com/passage/?search=Nehemiah%206%3A18&version=NRSVUE","Nehemia 6:18"]
 },"cards":{
 "abdullahmutasim":{"notes":["Ibunya seorang wanita berkulit hitam (Ibn Hazm)."],"refs":[3584]},
 "abisare":{"notes":["Raja Larsa ke-6 dalam senarai CDLI (c. 1905–1895 SM).","Kedudukan dalam pokok: pemerintah berikutnya di Larsa menurut senarai CDLI, bukan semestinya keturunan."],"yrsrc":"CDLI Wiki (Oxford)","refs":[0,89]},
@@ -133,6 +135,7 @@
 "munirasultan":{"notes":["TDV İslâm Ansiklopedisi (“Abbas Hilmi I”) menyebut Munirah Sultan, puteri Sultan ‘Abd al-Majid, berkahwin dengan Ibrahim Ilhami, anak ‘Abbas Hilmi I."],"geonote":"Peta menunjukkan Kaherah, pusat keluarga suaminya.","refs":[5653]},
 "muradisfandiyar":{"notes":["TDV İslâm Ansiklopedisi (“İsfendiyar Bey”) menyenaraikan Murad antara anak-anak Isfandiyar."],"refs":[2784]},
 "nauplius":{"notes":["Apollodorus 3.2.2: suami Clymene, bapa Oeax dan Palamedes."],"refs":[25]},
+"pb_sekhanyaarah":{"notes":["Anak perempuannya berkahwin dengan Tobia orang Amon; nama anak itu tidak disebut (Nehemia 6:18)."],"yrsrc":"Nehemia 6:18; tarikh: Encyclopaedia Iranica, “Eber-Nāri”","geonote":"Tempat tinggalnya tidak disebut dalam nas; titik ini menunjukkan pusat wilayah Yehuda.","refs":[7065,6984,6134]},
 "ptolemy9":{"notes":["Anak Ptolemy VIII dan Cleopatra III. Dua kali memerintah, diselangi pemerintahan adiknya Ptolemy X."],"yrsrc":"Livius; Met: 116–80 SM","refs":[1,55]},
 "qabul":{"notes":["Anak Tumanay Khan dan pengasas persekutuan Khamag Mongol. Anak keduanya Bartan Ba’atur ialah datuk Genghis Khan."],"refs":[190,367,4810]},
 "ruknaddinkhwarazm":{"notes":["Ibn al-Athir menyebut bapanya Khwarazmsyah Muhammad menyerahkan negeri al-Jibal kepadanya pada 614 H, dengan ‘Imad al-Mulk as-Sawi sebagai pengurusnya. Itu sahaja yang disebut tentangnya dalam al-Kamil."],"yrsrc":"Ibn al-Athir, al-Kamil fi at-Tarikh","refs":[3708]},

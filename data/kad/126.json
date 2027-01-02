@@ -94,6 +94,7 @@
 "5825":["Yosua 19:42",32,"https://www.biblegateway.com/passage/?search=Joshua%2019%3A42&version=NRSVUE","Yosua 19:42"],
 "6108":["at-Tabari, Tarikh al-Rusul wa al-Muluk, jil. 1, hlm. 473–475 (teks OpenITI, 0310Tabari.Tarikh)",825,"https://shamela.ws/book/9783/470","jil. 1, hlm. 473–475 (teks OpenITI, 0310Tabari.Tarikh)"],
 "6114":["Ibn Kathir, al-Bidayah wa an-Nihayah, jil. 2, hlm. 298 (teks OpenITI, 0774IbnKathir.Bidaya)",934,"https://shamela.ws/book/4445/817","jil. 2, hlm. 298 (teks OpenITI, 0774IbnKathir.Bidaya)"],
+"6134":["Pleiades, place 687928 (Ierusalem)",571],
 "6187":["2 Samuel 23:26",32,"https://www.biblegateway.com/passage/?search=2%20Samuel%2023%3A26&version=NRSVUE","2 Samuel 23:26"],
 "6189":["1 Tawarikh 11:28",32,"https://www.biblegateway.com/passage/?search=1%20Chronicles%2011%3A28&version=NRSVUE","1 Tawarikh 11:28"],
 "6191":["1 Tawarikh 27:9",32,"https://www.biblegateway.com/passage/?search=1%20Chronicles%2027%3A9&version=NRSVUE","1 Tawarikh 27:9"],
@@ -107,7 +108,9 @@
 "6641":["Poole, Matthew, Commentary on the Holy Bible, Bible Hub, 1 Tawarikh 27:30",1881,"https://biblehub.com/commentaries/poole/1_chronicles/27.htm#30","1 Tawarikh 27:30"],
 "6952":["TDV İslâm Ansiklopedisi, “Celîlî” (M. İpşirli)",700],
 "6953":["TDV İslâm Ansiklopedisi, “Zâhir el-Ömer” (F. Emecen)",700],
-"6971":["R. S. Humphreys, “Munḳid̲h̲”, dalam Encyclopaedia of Islam, Second Edition, Brill, DOI 10.1163/1573-3912_islam_COM_0796",1908]
+"6971":["R. S. Humphreys, “Munḳid̲h̲”, dalam Encyclopaedia of Islam, Second Edition, Brill, DOI 10.1163/1573-3912_islam_COM_0796",1908],
+"7018":["1 Tawarikh 3:22",32,"https://www.biblegateway.com/passage/?search=1%20Chronicles%203%3A22&version=NRSVUE","1 Tawarikh 3:22"],
+"7019":["Cambridge Bible for Schools and Colleges, Bible Hub, 1 Tawarikh 3:22",1879,"https://biblehub.com/commentaries/cambridge/1_chronicles/3.htm#22","1 Tawarikh 3:22"]
 },"cards":{
 "abduljalil":{"notes":["Pengasas keluarga tempatan Jalili (Celîlî) yang banyak anggotanya menjadi gabenor wilayah Mosul antara 1726 hingga 1834 M (TDV İslâm Ansiklopedisi, “Celîlî”).","TDV (“Celîlî”) menyebut bahawa riwayat tentang dirinya beragama Kristian, berada dalam rombongan pasya Mosul dan dikebumikan di halaman gereja kekal sekadar riwayat sahaja."],"dis":"Tiada nasab di atas ‘Abd al-Jalil dalam TDV (“Celîlî”). Laporan bahawa beliau beragama Kristian, berkhidmat dalam rombongan gabenor Mosul dan dikebumikan di halaman gereja hanyalah riwayat yang belum pasti menurut TDV.","geonote":"Peta menunjukkan Mosul, Iraq, wilayah tempat keluarga Jalili bertapak dan memerintah.","refs":[6952]},
 "abuhasansyafii":{"notes":["Menjadi qadi Qinnasrin dan al-‘Awasim; tidak berketurunan (Ibn Hazm)."],"refs":[3588]},
@@ -146,6 +149,7 @@
 "nedishta":{"notes":["Viṣṇu Purāṇa 4.1: disenaraikan antara anak-anak Manu Vaivasvata."],"refs":[62]},
 "nefrethenut":{"notes":["Piramidnya salah satu daripada empat piramid di utara piramid Senwosret III yang dibina kemudian dalam pemerintahannya, dengan bilik pengebumian bersarkofagus batu di bawahnya (The Met)."],"dis":"The Met menyebutnya “Ratu Nefrethenut” tanpa menamakan suaminya; diletakkan bersama Senwosret III kerana piramidnya dalam kompleks raja ini.","refs":[712]},
 "parrattarna2":{"notes":["Wilhelm (1976) mencadangkan seorang Parrattarna II mungkin memerintah selepas Sauštatar, kurang daripada sepuluh tahun, sebelum Artatama I."],"dis":"Kewujudannya hanyalah cadangan sarjana; tidak ada dokumen yang pasti merujuk kepadanya.","refs":[164]},
+"pb_safat":{"notes":["Anak Semaya bin Sekhanya (1 Tawarikh 3:22)."],"dis":"1 Tawarikh 3:22 menyebut jumlah enam, tetapi hanya lima nama anak Semaya yang disenaraikan.","yrsrc":"1 Tawarikh 3:22; anggaran daripada tarikh Zerubabel: ESV Global Study Bible, “Old Testament Timeline”","geonote":"Tempat tinggalnya tidak disebut dalam nas; titik ini menunjukkan kota leluhurnya.","refs":[7018,7019,5033,6134]},
 "pg_obil":{"notes":["Orang Ismail yang mengurus unta Daud (1 Tawarikh 27:30).","Ellicott mengaitkan namanya dengan maksud pemilik atau pengurus unta (ulasan 1 Tawarikh 27:30)."],"dis":"Garisan putus-putus ini pautan bangsa, bukan nasab: nas hanya menyebutnya orang Ismail (1 Tawarikh 27:30), tanpa menamakan bapa atau kabilahnya. Matthew Poole menyebut dua kemungkinan: dia lahir daripada kaum itu atau pernah tinggal bersama mereka (ulasan 1 Tawarikh 27:30).","yrsrc":"1 Tawarikh 27:30; tarikh: ESV Global Study Bible, “Old Testament Timeline”","geonote":"Hanya wilayah Palestin diserlahkan: kota asalnya tidak dinyatakan.","refs":[6430,6590,6641,5033]},
 "qasimmutaman":{"notes":["Putera mahkota ketiga dalam dokumen Ka‘bah, tetapi tidak menjadi khalifah. Ibn Hazm mencatat beliau lemah akal dan keturunannya pupus."],"refs":[2584,2588,3569]},
 "qin_hui1":{"notes":["Menggantikan datuknya kerana bapanya wafat awal (Shiji 5)."],"yrsrc":"Dikira daripada tempoh pemerintahan dalam Shiji 5–6, dengan penyatuan pada 221 SM sebagai tahun ke-26 Raja Zheng; tahun boleh berbeza setahun dua","office":["Cucu, kerana putera mahkota wafat lebih awal",[5473]],"refs":[5473]},

@@ -145,11 +145,14 @@
 "6026":["2 Tawarikh 11:20",32,"https://www.biblegateway.com/passage/?search=2%20Chronicles%2011%3A20&version=NRSVUE","2 Tawarikh 11:20"],
 "6122":["Jewish Encyclopedia, “Amasa”",337,"https://www.jewishencyclopedia.com/articles/1364-amasa","“Amasa”"],
 "6134":["Pleiades, place 687928 (Ierusalem)",571],
+"6203":["Nehemia 7:26",32,"https://www.biblegateway.com/passage/?search=Nehemiah%207%3A26&version=NRSVUE","Nehemia 7:26"],
 "6793":["Pleiades, place 893951 (Babylon)",571],
 "6880":["Yeremia 29:24",32,"https://www.biblegateway.com/passage/?search=Jeremiah%2029%3A24&version=NRSVUE","Yeremia 29:24"],
 "6881":["Yeremia 29:24–28",32,"https://www.biblegateway.com/passage/?search=Jeremiah%2029%3A24-28&version=NRSVUE","Yeremia 29:24–28"],
 "6882":["Yeremia 29:31–32",32,"https://www.biblegateway.com/passage/?search=Jeremiah%2029%3A31-32&version=NRSVUE","Yeremia 29:31–32"],
-"6883":["Yeremia 29:28",32,"https://www.biblegateway.com/passage/?search=Jeremiah%2029%3A28&version=NRSVUE","Yeremia 29:28"]
+"6883":["Yeremia 29:28",32,"https://www.biblegateway.com/passage/?search=Jeremiah%2029%3A28&version=NRSVUE","Yeremia 29:28"],
+"7031":["Yeremia 40:8",32,"https://www.biblegateway.com/passage/?search=Jeremiah%2040%3A8&version=NRSVUE","Yeremia 40:8"],
+"7036":["2 Raja-raja 25:23",32,"https://www.biblegateway.com/passage/?search=2%20Kings%2025%3A23&version=NRSVUE","2 Raja-raja 25:23"]
 },"cards":{
 "abdwahhabmuti":{"notes":["Anak al-Muti‘ (Ibn Hazm)."],"refs":[3595]},
 "adadnirari2":{"notes":["Senarai Raja Assyria: “Adad-nērārī II, anak Aššur-dān, memerintah 21 tahun.”"],"yrsrc":"Oracc RIA 3 (Novotny 2023)","refs":[0,8,97,4742]},
@@ -197,6 +200,7 @@
 "neheri":{"notes":["Inskripsi Beni Hasan makam 23 (PNM, Mainz) menamakan bapa Khnumhotep II sebagai Neheri (nḥrj)."],"refs":[467]},
 "neoelam":{"notes":["Elam Baharu I (c. 1100–770 SM) ialah zaman gelap: tiada dokumen Elam yang memberi maklumat sejarah. Tablet Malyan menunjukkan Anshan masih sekurang-kurangnya sebahagiannya Elam, dan raja Babylon Mar-biti-apla-usur (984–979 SM) berasal dari Elam (Vallat). Kerana jeda ini, kumpulan ini disambung dari Shilhina-hamru-Lagamar dengan label “selepas jeda”.","Elam Baharu II (c. 770–646 SM): Elam bersekutu dengan Babylon menentang Asyur, dari Sargon II hingga Ashurbanipal. Ia berakhir dengan Ashurbanipal merompak Susa pada 646 SM selepas memusnahkan Susiana.","Elam Baharu III (646–539? SM): menurut Vallat, kekalahan itu tidak semutlak dakwaan catatan Ashurbanipal; kerajaan pulih, tetapi kuasa diraja berpecah kepada kerajaan-kerajaan kecil.","Di bawah Akhamenia, Elam menjadi wilayah ketiga empayar selepas Persis dan Media. Susa kembali gemilang, dan tablet arkib Persepolis ditulis dalam bahasa Elam (Vallat). Dihubungkan dengan Darius I melalui garisan pautan.","Kira-kira 70 peratus atau lebih tablet Arkib Kubu Persepolis ditulis dalam tulisan paku dan bahasa Elam (Iranica)."],"dis":"Disambung dari Shilhina-hamru-Lagamar hanya kerana kesinambungan kerajaan Elam di Susa; tiada salasilah yang menghubungkan Shutrukid dengan raja-raja Elam Baharu.","yrsrc":"Vallat, Encyclopaedia Iranica “Elam i”","refs":[10,14,3441]},
 "og_orhan":{"notes":["Salah seorang daripada empat anak Dib Yavku; bapa saudara Oghuz Khan (Togan)."],"dis":"Tokoh legenda dalam Oghuzname Rashid al-Din (abad ke-14 M), bukan rekod sejarah.","geonote":"Peta peringkat kumpulan: kawasan hilir Sir Darya, tempat puak Oghuz menetap dan mempunyai pusat di Yenikent (TDV); tokoh legenda ini tiada tapak khusus.","refs":[5541]},
+"pb_serayatan":{"notes":["Salah seorang panglima yang datang menemui Gedalya di Mizpa (2 Raja-raja 25:23; Yeremia 40:8)."],"dis":"2 Raja-raja 25:23 memberi gelaran “orang Netofa” selepas nama Tanhumet, manakala Yeremia 40:8 memberikannya kepada Efai.","yrsrc":"2 Raja-raja 25:23; Yeremia 40:8; tarikh: ESV Global Study Bible, carta “The Divided Kingdom: Kings of Judah”","refs":[7036,7031,2025,6203]},
 "pirbudakjs":{"notes":["TDV İslâm Ansiklopedisi (“Karakoyunlular”) menyebut Pir Budaq, anak Jahan Syah, menjadi gabenor Fars dan kemudian Baghdad. Dia memberontak terhadap bapanya, dan selepas kepungan Baghdad yang berakhir pada 1 Zulkaedah 870 H / 15 Jun 1466 M, Jahan Syah membunuhnya."],"yrsrc":"TDV İslâm Ansiklopedisi (“Karakoyunlular”)","geonote":"Peta menunjukkan Baghdad, tempat dia dikepung dan dibunuh.","refs":[5644]},
 "pp_alexander2":{"notes":["Paus Rom sezaman khilafah ‘Abbasiyyah dari al-Muti‘ hingga al-Muqtadi (Catholic Encyclopedia)."],"yrsrc":"Catholic Encyclopedia, “List of Popes”","office":["",[2616]],"refs":[2616]},
 "pp_gregory5":{"notes":["Paus Rom sezaman khilafah ‘Abbasiyyah dari al-Muti‘ hingga al-Muqtadi (Catholic Encyclopedia)."],"yrsrc":"Catholic Encyclopedia, “List of Popes”","office":["",[2616]],"refs":[2616]},

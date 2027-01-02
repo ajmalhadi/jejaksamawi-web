@@ -76,11 +76,14 @@
 "5936":["2 Samuel 21:8",32,"https://www.biblegateway.com/passage/?search=2%20Samuel%2021%3A8&version=NRSVUE","2 Samuel 21:8"],
 "5945":["2 Samuel 3:7",32,"https://www.biblegateway.com/passage/?search=2%20Samuel%203%3A7&version=NRSVUE","2 Samuel 3:7"],
 "6134":["Pleiades, place 687928 (Ierusalem)",571],
+"6135":["Pleiades, place 697728 (Amman/Philadelpheia)",571],
 "6854":["Yeremia 36:26",32,"https://www.biblegateway.com/passage/?search=Jeremiah%2036%3A26&version=NRSVUE","Yeremia 36:26"],
 "6953":["TDV İslâm Ansiklopedisi, “Zâhir el-Ömer” (F. Emecen)",700],
 "6970":["R. Le Tourneau, “Būrids”, dalam Encyclopaedia of Islam, Second Edition, Brill, DOI 10.1163/1573-3912_islam_SIM_1549",1907],
 "6971":["R. S. Humphreys, “Munḳid̲h̲”, dalam Encyclopaedia of Islam, Second Edition, Brill, DOI 10.1163/1573-3912_islam_COM_0796",1908],
-"6981":["QS Ghafir 40",28,"https://quran.com/ms/40","Ghafir 40"]
+"6981":["QS Ghafir 40",28,"https://quran.com/ms/40","Ghafir 40"],
+"7029":["Yeremia 40:14",32,"https://www.biblegateway.com/passage/?search=Jeremiah%2040%3A14&version=NRSVUE","Yeremia 40:14"],
+"7041":["Lexham Bible Dictionary, “Baalis”",417,"https://biblia.com/books/lbd/word/Baalis","“Baalis”"]
 },"cards":{
 "abdwudd":{"notes":["Dalam nasab Saudah binti Zam‘ah."],"refs":[4339,4397,4638]},
 "abutahirjannabi":{"notes":["Anak Abu Sa‘id; memimpin serangan Qaramitah ke Kufah (312 H) dan ke Makkah pada musim haji 317 H, membunuh jemaah haji dan membawa lari Hajar al-Aswad (Ibn al-Athir)."],"yrsrc":"Ibn al-Athir (tahun 317 H)","refs":[3764]},
@@ -116,6 +119,7 @@
 "muhammadisat":{"notes":["Bapa Fatimah, isteri al-Mansur (Ibn Hazm)."],"refs":[2582]},
 "musaisa":{"notes":["Suami ‘Ulayyah binti al-Mahdi (Ibn Hazm)."],"refs":[3572]},
 "mustafaazm":{"notes":["TDV İslâm Ansiklopedisi (“Azmzâdeler”) menyebut Mustafa Pasya, anak Isma‘il Pasya, wafat pada 1755 M."],"yrsrc":"TDV İslâm Ansiklopedisi (“Azmzâdeler”)","geonote":"Peta menunjukkan Damsyik, pusat keluarga ‘Azm.","refs":[5645]},
+"pb_baalis":{"notes":["Raja Amon yang menurut Yohanan bin Kareah menghantar Ismael untuk membunuh Gedalya (Yeremia 40:14).","Sebuah bula (kesan cap mohor pada tanah liat) yang ditemui di Tell el-Umeiri, Jordan, pada tahun 1984 tertulis milik Milkomor, hamba “Baalisha”, yang mungkin raja ini (Lexham Bible Dictionary)."],"dis":"Garisan putus-putus ini pautan bangsa, bukan nasab: nas menyebutnya raja Bani Amon tanpa menamakan bapanya.","yrsrc":"Yeremia 40:14; tarikh: ESV Global Study Bible, carta “The Divided Kingdom: Kings of Judah”","refs":[7029,7041,2025,6135]},
 "pp_leo8":{"notes":["Paus Rom sezaman khilafah ‘Abbasiyyah dari al-Muti‘ hingga al-Muqtadi (Catholic Encyclopedia)."],"yrsrc":"Catholic Encyclopedia, “List of Popes”","office":["",[2616]],"refs":[2616]},
 "pp_urban4":{"notes":["Paus ke-182 dalam senarai Catholic Encyclopedia."],"yrsrc":"Catholic Encyclopedia, “List of Popes”","office":["",[2616]],"refs":[2616]},
 "sabta":{"notes":["Anak ketiga Kusy. Kejadian 10:7 mengejanya Sabtah, 1 Tawarikh 1:9 mengejanya Sabta.","Encyclopedia of the Bible: juga nama tempat di Arab, mungkin di atau dekat pantai timur; beberapa lokasi dicadangkan tetapi tiada yang pasti. Orang Kusy dipercayai tersebar dari Nubia menyeberangi Laut Merah ke Semenanjung Arab."],"geonote":"Peta peringkat wilayah: lokasi Sabta tidak dapat dipastikan.","refs":[2626,2630]},

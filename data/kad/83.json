@@ -115,7 +115,9 @@
 "6123":["Jewish Encyclopedia, “Geshur, Geshurites”",337,"https://www.jewishencyclopedia.com/articles/6640-geshur-geshurites","“Geshur, Geshurites”"],
 "6134":["Pleiades, place 687928 (Ierusalem)",571],
 "6144":["al-Ya‘qubi, Tarikh al-Ya‘qubi, jil. 1, hlm. 51 (teks OpenITI, 0292Yacqubi.Tarikh)",827,"https://archive.org/details/in.ernet.dli.2015.361126","al-Ya‘qubi, Tarikh al-Ya‘qubi"],
-"6145":["al-Ya‘qubi, Tarikh al-Ya‘qubi, jil. 1, hlm. 53 (teks OpenITI, 0292Yacqubi.Tarikh)",827,"https://archive.org/details/in.ernet.dli.2015.361126","al-Ya‘qubi, Tarikh al-Ya‘qubi"]
+"6145":["al-Ya‘qubi, Tarikh al-Ya‘qubi, jil. 1, hlm. 53 (teks OpenITI, 0292Yacqubi.Tarikh)",827,"https://archive.org/details/in.ernet.dli.2015.361126","al-Ya‘qubi, Tarikh al-Ya‘qubi"],
+"6984":["Encyclopaedia Iranica, “Eber-Nāri”",217,"https://www.iranicaonline.org/articles/eber-nari/","“Eber-Nāri”"],
+"7068":["Nehemia 3:4",32,"https://www.biblegateway.com/passage/?search=Nehemiah%203%3A4&version=NRSVUE","Nehemia 3:4"]
 },"cards":{
 "abdsamadmuhtadi":{"notes":["Alim dan zuhud (Ibn Hazm)."],"refs":[3586]},
 "abdullahnabi":{"notes":["Anak Nabi ﷺ dan Khadijah, lahir selepas kenabian; digelar at-Tayyib dan at-Tahir. Wafat semasa kecil."],"dis":"Sebahagian ahli sirah mengira at-Tayyib dan at-Tahir sebagai dua anak berasingan; pendapat jumhur, kedua-duanya gelaran untuk ‘Abdullah.","refs":[4345,4433,4528]},
@@ -154,6 +156,7 @@
 "meritites1":{"notes":["Isteri Khufu dan ibu Putera Kawab."],"yrsrc":"Met Museum: julat raja","refs":[16,621]},
 "musanatiq":{"notes":["Dilantik al-Amin sebagai putera mahkota, menggantikan al-Ma’mun; pelantikan inilah yang mencetuskan perang saudara (at-Tabari).","Wafat pada usia 14 tahun tanpa zuriat (Ibn Hazm)."],"refs":[3599,3629]},
 "musaumar2":{"notes":["Anak ‘Umar daripada Fatimah binti ‘Abd al-Malik; wafat tanpa meninggalkan keturunan (Ibn Sa‘d)."],"refs":[2549,2577]},
+"pb_berekhyames":{"notes":["Anak Mesezabel dan bapa Mesulam (Nehemia 3:4)."],"yrsrc":"Nehemia 3:4; tarikh: Encyclopaedia Iranica, “Eber-Nāri”","geonote":"Tempat tinggalnya tidak disebut dalam nas; titik ini menunjukkan pusat wilayah Yehuda.","refs":[7068,6984,6134]},
 "pinedjem1":{"notes":["Imam Besar Amun di Thebes selepas Paiankh, yang menguasai selatan Mesir. Anaknya Psusennes I menjadi raja di Tanis, manakala anak-anak lain menjadi Imam Besar di Thebes; hubungan ini menyatukan dua pusat kuasa itu."],"dis":"Garisan putus-putus: urutan Herihor, Paiankh dan Pinedjem I dibahaskan, dan hubungan keluarganya dengan Paiankh tidak disahkan oleh sumber yang disemak.","yrsrc":"Met Museum (Imam Besar Amun)","refs":[1,2,319]},
 "pippin1":{"notes":["Pippin of Landen (atau Pippin the Elder), anak Carloman. Bersekutu dengan Arnulf of Metz menentang Ratu Brunhild (613), kemudian menjadi datuk bandar istana (major domus) Austrasia di bawah Dagobert I dan Sigebert III.","Bersama Arnulf of Metz, beliau ialah leluhur paling awal Charlemagne yang diterima sarjana. Nama keluarga “Pippinid” berasal daripadanya. Perkahwinan anaknya Begga dengan Ansegisel, anak Arnulf, menyatukan kedua-dua keluarga."],"yrsrc":"Encyclopaedia Britannica, \"Pippin I\"","refs":[562,600,603,4851]},
 "pisistratus":{"notes":["Anak Nestor menurut Apollodorus 1.9.9. Menemani Telemachus ke Sparta dalam Odyssey 3–4."],"refs":[40]},

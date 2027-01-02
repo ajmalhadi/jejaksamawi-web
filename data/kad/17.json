@@ -62,6 +62,7 @@
 "2020":["Keluaran 6:16–17",32,"https://www.biblegateway.com/passage/?search=Exodus%206%3A16-17&version=NRSVUE","Keluaran 6:16–17"],
 "2021":["1 Tawarikh 6:39–43",32,"https://www.biblegateway.com/passage/?search=1%20Chronicles%206%3A39-43&version=NRSVUE","1 Tawarikh 6:39–43"],
 "2024":["2 Tawarikh 20:14",32,"https://www.biblegateway.com/passage/?search=2%20Chronicles%2020%3A14&version=NRSVUE","2 Tawarikh 20:14"],
+"2025":["ESV Global Study Bible, carta “The Divided Kingdom: Kings of Judah” (kronologi Thiele)",881],
 "2123":["Keluaran 6:16",32,"https://www.biblegateway.com/passage/?search=Exodus%206%3A16&version=NRSVUE","Keluaran 6:16"],
 "2124":["1 Tawarikh 6:44–47",32,"https://www.biblegateway.com/passage/?search=1%20Chronicles%206%3A44-47&version=NRSVUE","1 Tawarikh 6:44–47"],
 "2184":["Hosea 1:3–4",32,"https://www.biblegateway.com/passage/?search=Hosea%201%3A3-4&version=NRSVUE","Hosea 1:3–4"],
@@ -165,7 +166,14 @@
 "6393":["2 Samuel 20:25",32,"https://www.biblegateway.com/passage/?search=2%20Samuel%2020%3A25&version=NRSVUE","2 Samuel 20:25"],
 "6394":["1 Tawarikh 18:16",32,"https://www.biblegateway.com/passage/?search=1%20Chronicles%2018%3A16&version=NRSVUE","1 Tawarikh 18:16"],
 "6505":["International Standard Bible Encyclopedia, entri “Shavsha”",322,"https://www.internationalstandardbible.com/S/shavsha.html","entri “Shavsha”"],
-"6525":["Keil, C.F. & Delitzsch, F., Biblical Commentary on the Old Testament, Bible Hub, 2 Samuel 8:17",1875,"https://biblehub.com/commentaries/kad/2_samuel/8.htm#:~:text=And%20Zadok%20the%20son%20of","2 Samuel 8:17"]
+"6525":["Keil, C.F. & Delitzsch, F., Biblical Commentary on the Old Testament, Bible Hub, 2 Samuel 8:17",1875,"https://biblehub.com/commentaries/kad/2_samuel/8.htm#:~:text=And%20Zadok%20the%20son%20of","2 Samuel 8:17"],
+"6836":["2 Raja-raja 25:23–25",32,"https://www.biblegateway.com/passage/?search=2%20Kings%2025%3A23-25&version=NRSVUE","2 Raja-raja 25:23–25"],
+"6951":["Pleiades, place 666067876 (Tell en-Nasbeh)",571],
+"6984":["Encyclopaedia Iranica, “Eber-Nāri”",217,"https://www.iranicaonline.org/articles/eber-nari/","“Eber-Nāri”"],
+"7031":["Yeremia 40:8",32,"https://www.biblegateway.com/passage/?search=Jeremiah%2040%3A8&version=NRSVUE","Yeremia 40:8"],
+"7065":["Nehemia 6:18",32,"https://www.biblegateway.com/passage/?search=Nehemiah%206%3A18&version=NRSVUE","Nehemia 6:18"],
+"7069":["Nehemia 3:4, 30",32,"https://www.biblegateway.com/passage/?search=Nehemiah%203%3A4%2C30&version=NRSVUE","Nehemia 3:4, 30"],
+"7070":["Cambridge Bible for Schools and Colleges, Bible Hub, Nehemia 6:18",1879,"https://biblehub.com/commentaries/cambridge/nehemiah/6.htm#18","Nehemia 6:18"]
 },"cards":{
 "abbashadi":{"notes":["Disenaraikan oleh Ibn Hazm antara anak al-Hadi."],"refs":[3568]},
 "abs_muhammad":{"notes":["Ketua keluarga dan pewaris dakwah ‘Abbasiyyah; ibunya al-‘Aliyah binti ‘Ubaidullah bin al-‘Abbas (Ibn Hazm)."],"yrsrc":"Ibn Hazm","refs":[2578]},
@@ -210,6 +218,8 @@
 "neferneferuaten":{"notes":["Pemerintah singkat pada akhir zaman Amarna. Identitinya dibahaskan: ramai sarjana mengenal pastinya sebagai Nefertiti, permaisuri Akhenaten, yang turut dikenali sebagai Neferneferuaten-Nefertiti; pendapat lain mencadangkan salah seorang puteri Akhenaten.","Met Museum meletakkannya c. 1338–1336 SM, bertindih dengan akhir pemerintahan Akhenaten."],"dis":"Garisan putus-putus: identiti dan kedudukan tepatnya dalam urutan pengganti Akhenaten masih dibahaskan.","yrsrc":"Met Museum","refs":[0,1,1057]},
 "nuradad":{"notes":["Raja Larsa ke-8 dalam senarai CDLI (c. 1865–1850 SM).","Kedudukan dalam pokok: pemerintah berikutnya di Larsa menurut senarai CDLI, bukan semestinya keturunan."],"yrsrc":"CDLI Wiki (Oxford)","refs":[0,89]},
 "otto1":{"notes":["Anak Henry the Fowler. Mengalahkan orang Magyar di Lechfeld (955) dan dimahkotakan maharaja di Rom pada 962 — permulaan Empayar Rom Suci yang bertahan hingga 1806.","Isteri pertamanya Eadgyth (Edith) ialah anak Edward the Elder dan cucu Alfred the Great. Anak perempuan mereka, Liutgard, menjadi nenek moyang maharaja-maharaja Salian."],"yrsrc":"Encyclopaedia Britannica, \"Saxon Dynasty\"","refs":[96,347,768]},
+"pb_mesulam":{"notes":["Dia membaiki dua bahagian tembok Baitulmaqdis, termasuk yang berhadapan dengan biliknya (Nehemia 3:4, 30).","Anak perempuannya berkahwin dengan Yohanan, anak Tobia (Nehemia 6:18)."],"dis":"Nas tidak menyebut sukunya. Cambridge Bible menyimpulkan bahawa dia daripada keturunan imam (ulasan Nehemia 6:18).","yrsrc":"Nehemia 3:4, 30; 6:18; tarikh: Encyclopaedia Iranica, “Eber-Nāri”","refs":[7069,7065,7070,6984,6134]},
+"pb_yonatankar":{"notes":["Saudara Yohanan. Mereka bersama para panglima datang menemui Gedalya di Mizpa (Yeremia 40:8)."],"dis":"2 Raja-raja 25:23 menyebut Yohanan sahaja, tanpa Yonatan.","yrsrc":"Yeremia 40:8; tarikh: ESV Global Study Bible, carta “The Divided Kingdom: Kings of Judah”","refs":[7031,6836,2025,6951]},
 "pg_seraya":{"notes":["Jurutulis kerajaan Daud (2 Samuel 8:17; 20:25; 1 Tawarikh 18:16).","Dua anaknya, Elihoref dan Ahia, menjadi jurutulis Sulaiman (1 Raja-raja 4:3)."],"dis":"Diletakkan di bawah Yaakub, leluhur Bani Israel, dengan garisan putus-putus: nas tidak menyebut nasab atau suku Seraya. Kedudukan ini bukan nasab yang bersumber. Namanya ditulis dengan empat bentuk: Seraya (2 Samuel 8:17), Syewa (2 Samuel 20:25), Syawsya (1 Tawarikh 18:16) dan Syisya (1 Raja-raja 4:3). Keil & Delitzsch menganggap semuanya orang yang sama, dan Seraya bentuk lain bagi nama itu, bukan kesilapan penyalin (ulasan 2 Samuel 8:17). International Standard Bible Encyclopedia (“Shavsha”) mencadangkan dia bukan orang Israel, kerana nama bapanya tidak disebut dan namanya berbunyi asing.","yrsrc":"2 Samuel 8:17; tarikh: ESV Global Study Bible, “Old Testament Timeline”","refs":[6392,6393,6394,6389,6003,6525,6505,6134,5033]},
 "pp_agapetus2":{"notes":["Paus Rom sezaman khilafah ‘Abbasiyyah dari al-Muti‘ hingga al-Muqtadi (Catholic Encyclopedia)."],"yrsrc":"Catholic Encyclopedia, “List of Popes”","office":["",[2616]],"refs":[2616]},
 "pp_john18":{"notes":["Paus Rom sezaman khilafah ‘Abbasiyyah dari al-Muti‘ hingga al-Muqtadi (Catholic Encyclopedia)."],"yrsrc":"Catholic Encyclopedia, “List of Popes”","office":["",[2616]],"refs":[2616]},

@@ -113,12 +113,15 @@
 "6110":["at-Tabari, Tarikh al-Rusul wa al-Muluk, jil. 1, hlm. 497 (teks OpenITI, 0310Tabari.Tarikh)",825,"https://shamela.ws/book/9783/494","jil. 1, hlm. 497 (teks OpenITI, 0310Tabari.Tarikh)"],
 "6115":["Ibn Kathir, al-Bidayah wa an-Nihayah, jil. 2, hlm. 335 (teks OpenITI, 0774IbnKathir.Bidaya)",934,"https://shamela.ws/book/4445/854","jil. 2, hlm. 335 (teks OpenITI, 0774IbnKathir.Bidaya)"],
 "6131":["Jewish Encyclopedia, “Asaph ben Berechiah”",337,"https://www.jewishencyclopedia.com/articles/1877-asaph-ben-berechiah","“Asaph ben Berechiah”"],
+"6134":["Pleiades, place 687928 (Ierusalem)",571],
 "6148":["Ibn Kathir, Tafsir al-Qur’an al-‘Azim, jil. 6, hlm. 192, QS an-Naml 27:40 (teks OpenITI, 0774IbnKathir.TafsirQuran)",937,"https://shamela.ws/book/8473/3097","jil. 6, hlm. 192, QS an-Naml 27:40 (teks OpenITI, 0774IbnKathir.TafsirQuran)"],
 "6150":["QS an-Naml 27:40",28,"https://quran.com/ms/27/40","an-Naml 27:40"],
 "6614":["Pleiades, place 678437 (Tyrus/Col. Septimia Severa)",571],
 "6618":["Josephus, Against Apion, 1.121 (memetik Menander; terj. Whiston, Lexundria)",955],
 "6619":["Jewish Encyclopedia, “Hiram, Huram”",337,"https://www.jewishencyclopedia.com/articles/7720-hiram-huram","“Hiram, Huram”"],
-"6637":["Barnes, Albert, Notes on the Bible, Bible Hub, 1 Raja-raja 5:1",1880,"https://biblehub.com/commentaries/barnes/1_kings/5.htm#:~:text=And%20Hiram%20king%20of%20Tyre","1 Raja-raja 5:1"]
+"6637":["Barnes, Albert, Notes on the Bible, Bible Hub, 1 Raja-raja 5:1",1880,"https://biblehub.com/commentaries/barnes/1_kings/5.htm#:~:text=And%20Hiram%20king%20of%20Tyre","1 Raja-raja 5:1"],
+"7013":["1 Tawarikh 3:20",32,"https://www.biblegateway.com/passage/?search=1%20Chronicles%203%3A20&version=NRSVUE","1 Tawarikh 3:20"],
+"7014":["Cambridge Bible for Schools and Colleges, Bible Hub, 1 Tawarikh 3:20",1879,"https://biblehub.com/commentaries/cambridge/1_chronicles/3.htm#20","1 Tawarikh 3:20"]
 },"cards":{
 "abbasmustain":{"notes":["Anak al-Musta‘in (Ibn Hazm)."],"refs":[3584]},
 "abdullahamin":{"notes":["Penyair yang berumur panjang dan hidup hingga zaman al-Mu‘tamid; zuriat al-Amin hanya melalui beliau (Ibn Hazm)."],"refs":[3599]},
@@ -161,6 +164,7 @@
 "mundhirabdmalik":{"notes":["Anak ‘Abd al-Malik daripada ummu walad."],"refs":[2518]},
 "nakhtbh":{"notes":["Inskripsi Agung Khnumhotep II (baris 121–150) mencatat penghormatan diraja kepada anak sulungnya Nakht (Newberry: “Necht [II.]”)."],"refs":[322]},
 "osmanselim2":{"notes":["TDV İslâm Ansiklopedisi (“Selim II”) menyebut lima şehzade, iaitu Osman, Mustafa, Süleyman, Cihangir dan Abdullah, dibunuh dan dikebumikan bersama Salim II di makamnya di Ayasofya."],"dis":"Muhammad Farid Bey tidak menyenaraikan Osman antara anak Salim II.","geonote":"Peta menunjukkan Istanbul, tempat makamnya di Ayasofya.","refs":[2832]},
+"pb_yusabhesed":{"notes":["Salah satu daripada lima nama yang disenaraikan selepas Selomit (1 Tawarikh 3:20).","Namanya bermaksud “belas kasihan dipulihkan” (Cambridge Bible, ulasan 1 Tawarikh 3:20)."],"dis":"Nama bapa tidak diulang dalam 1 Tawarikh 3:20. Ayat itu dibaca sebagai sambungan senarai anak Zerubabel, tetapi Cambridge Bible mencadangkan bacaan “anak-anak Mesyulam”.","yrsrc":"1 Tawarikh 3:20; anggaran daripada tarikh Zerubabel: ESV Global Study Bible, “Old Testament Timeline”","geonote":"Tempat tinggalnya tidak disebut dalam nas; titik ini menunjukkan kota leluhurnya.","refs":[7013,7014,5033,6134]},
 "pg_baleazar":{"notes":["Mengambil alih kerajaan Tirus selepas bapanya, Hiram, meninggal; dia hidup 43 tahun dan memerintah tujuh tahun (Josephus, Against Apion 1.121, memetik Menander).","Barnes turut menyebut bahawa Hiram digantikan oleh anaknya, Baleazar (ulasan 1 Raja-raja 5:1)."],"yrsrc":"Josephus, Against Apion 1.121; anggaran daripada tarikh akhir Hiram, 936 SM: Jewish Encyclopedia (“Hiram, Huram”)","office":["",[6618]],"refs":[6618,6619,6637,6614]},
 "phocus":{"notes":["Anak Aeacus daripada Psamathe (Apollodorus 3.12.6)."],"refs":[46,92]},
 "pp_paul1":{"notes":["Adik Stephen II dan ahli penting kuria semasa pemerintahan abangnya. Mendapat sokongan Pippin III menentang Raja Lombard Desiderius dan Maharaja Konstantinus V (Britannica)."],"yrsrc":"Britannica, “Saint Paul I”","office":["Menggantikan abangnya.",[2620]],"refs":[2616,2620,3486]},
