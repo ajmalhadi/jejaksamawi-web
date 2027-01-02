@@ -9179,11 +9179,13 @@
   <url><loc>https://jejaksamawi.my/tokoh/kglihyan/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/tokoh/kgmain/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/tokoh/kgnabataea/</loc><priority>0.5</priority></url>
+  <url><loc>https://jejaksamawi.my/tokoh/kgpegawaiparsi/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/tokoh/kgqataban/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/tokoh/kgqedar/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/tokoh/kgsaba/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/tokoh/kgsamal/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/tokoh/kgsasan/</loc><priority>0.5</priority></url>
+  <url><loc>https://jejaksamawi.my/tokoh/kgyehud/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/tokoh/kgyehuda/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/tokoh/kh_aftal/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/tokoh/kh_amir1/</loc><priority>0.5</priority></url>
@@ -10772,6 +10774,74 @@
   <url><loc>https://jejaksamawi.my/tokoh/pativilcafortaleza/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/tokoh/patrusim/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/tokoh/pausiris/</loc><priority>0.5</priority></url>
+  <url><loc>https://jejaksamawi.my/tokoh/pb_anani/</loc><priority>0.5</priority></url>
+  <url><loc>https://jejaksamawi.my/tokoh/pb_arah/</loc><priority>0.5</priority></url>
+  <url><loc>https://jejaksamawi.my/tokoh/pb_arnan/</loc><priority>0.5</priority></url>
+  <url><loc>https://jejaksamawi.my/tokoh/pb_azaryahos/</loc><priority>0.5</priority></url>
+  <url><loc>https://jejaksamawi.my/tokoh/pb_azrikam/</loc><priority>0.5</priority></url>
+  <url><loc>https://jejaksamawi.my/tokoh/pb_baalis/</loc><priority>0.5</priority></url>
+  <url><loc>https://jejaksamawi.my/tokoh/pb_bariah/</loc><priority>0.5</priority></url>
+  <url><loc>https://jejaksamawi.my/tokoh/pb_berekhyames/</loc><priority>0.5</priority></url>
+  <url><loc>https://jejaksamawi.my/tokoh/pb_bislam/</loc><priority>0.5</priority></url>
+  <url><loc>https://jejaksamawi.my/tokoh/pb_delayaely/</loc><priority>0.5</priority></url>
+  <url><loc>https://jejaksamawi.my/tokoh/pb_delayameh/</loc><priority>0.5</priority></url>
+  <url><loc>https://jejaksamawi.my/tokoh/pb_efai/</loc><priority>0.5</priority></url>
+  <url><loc>https://jejaksamawi.my/tokoh/pb_elisama/</loc><priority>0.5</priority></url>
+  <url><loc>https://jejaksamawi.my/tokoh/pb_elyasib/</loc><priority>0.5</priority></url>
+  <url><loc>https://jejaksamawi.my/tokoh/pb_elyasibely/</loc><priority>0.5</priority></url>
+  <url><loc>https://jejaksamawi.my/tokoh/pb_elyoenai/</loc><priority>0.5</priority></url>
+  <url><loc>https://jejaksamawi.my/tokoh/pb_hakhalya/</loc><priority>0.5</priority></url>
+  <url><loc>https://jejaksamawi.my/tokoh/pb_hanani/</loc><priority>0.5</priority></url>
+  <url><loc>https://jejaksamawi.my/tokoh/pb_hananyakota/</loc><priority>0.5</priority></url>
+  <url><loc>https://jejaksamawi.my/tokoh/pb_hasuba/</loc><priority>0.5</priority></url>
+  <url><loc>https://jejaksamawi.my/tokoh/pb_hatus/</loc><priority>0.5</priority></url>
+  <url><loc>https://jejaksamawi.my/tokoh/pb_hodawya/</loc><priority>0.5</priority></url>
+  <url><loc>https://jejaksamawi.my/tokoh/pb_hosaya/</loc><priority>0.5</priority></url>
+  <url><loc>https://jejaksamawi.my/tokoh/pb_ismael/</loc><priority>0.5</priority></url>
+  <url><loc>https://jejaksamawi.my/tokoh/pb_kareah/</loc><priority>0.5</priority></url>
+  <url><loc>https://jejaksamawi.my/tokoh/pb_manasye/</loc><priority>0.5</priority></url>
+  <url><loc>https://jejaksamawi.my/tokoh/pb_mehetabel/</loc><priority>0.5</priority></url>
+  <url><loc>https://jejaksamawi.my/tokoh/pb_mesezabel/</loc><priority>0.5</priority></url>
+  <url><loc>https://jejaksamawi.my/tokoh/pb_mesulam/</loc><priority>0.5</priority></url>
+  <url><loc>https://jejaksamawi.my/tokoh/pb_mitredat/</loc><priority>0.5</priority></url>
+  <url><loc>https://jejaksamawi.my/tokoh/pb_mitredatsam/</loc><priority>0.5</priority></url>
+  <url><loc>https://jejaksamawi.my/tokoh/pb_nearya/</loc><priority>0.5</priority></url>
+  <url><loc>https://jejaksamawi.my/tokoh/pb_nebuzaradan/</loc><priority>0.5</priority></url>
+  <url><loc>https://jejaksamawi.my/tokoh/pb_nehemia/</loc><priority>0.5</priority></url>
+  <url><loc>https://jejaksamawi.my/tokoh/pb_netanya/</loc><priority>0.5</priority></url>
+  <url><loc>https://jejaksamawi.my/tokoh/pb_nikaso/</loc><priority>0.5</priority></url>
+  <url><loc>https://jejaksamawi.my/tokoh/pb_noadya/</loc><priority>0.5</priority></url>
+  <url><loc>https://jejaksamawi.my/tokoh/pb_ohel/</loc><priority>0.5</priority></url>
+  <url><loc>https://jejaksamawi.my/tokoh/pb_pelatya/</loc><priority>0.5</priority></url>
+  <url><loc>https://jejaksamawi.my/tokoh/pb_pelaya/</loc><priority>0.5</priority></url>
+  <url><loc>https://jejaksamawi.my/tokoh/pb_refaya/</loc><priority>0.5</priority></url>
+  <url><loc>https://jejaksamawi.my/tokoh/pb_rehum/</loc><priority>0.5</priority></url>
+  <url><loc>https://jejaksamawi.my/tokoh/pb_safat/</loc><priority>0.5</priority></url>
+  <url><loc>https://jejaksamawi.my/tokoh/pb_sanbalat/</loc><priority>0.5</priority></url>
+  <url><loc>https://jejaksamawi.my/tokoh/pb_sekhanyaarah/</loc><priority>0.5</priority></url>
+  <url><loc>https://jejaksamawi.my/tokoh/pb_selomit/</loc><priority>0.5</priority></url>
+  <url><loc>https://jejaksamawi.my/tokoh/pb_semayadel/</loc><priority>0.5</priority></url>
+  <url><loc>https://jejaksamawi.my/tokoh/pb_serayatan/</loc><priority>0.5</priority></url>
+  <url><loc>https://jejaksamawi.my/tokoh/pb_sesybazar/</loc><priority>0.5</priority></url>
+  <url><loc>https://jejaksamawi.my/tokoh/pb_setarboznai/</loc><priority>0.5</priority></url>
+  <url><loc>https://jejaksamawi.my/tokoh/pb_simei/</loc><priority>0.5</priority></url>
+  <url><loc>https://jejaksamawi.my/tokoh/pb_simsyai/</loc><priority>0.5</priority></url>
+  <url><loc>https://jejaksamawi.my/tokoh/pb_tabeel/</loc><priority>0.5</priority></url>
+  <url><loc>https://jejaksamawi.my/tokoh/pb_tanhumet/</loc><priority>0.5</priority></url>
+  <url><loc>https://jejaksamawi.my/tokoh/pb_tatnai/</loc><priority>0.5</priority></url>
+  <url><loc>https://jejaksamawi.my/tokoh/pb_tobia/</loc><priority>0.5</priority></url>
+  <url><loc>https://jejaksamawi.my/tokoh/pb_yadua/</loc><priority>0.5</priority></url>
+  <url><loc>https://jejaksamawi.my/tokoh/pb_yesuayoy/</loc><priority>0.5</priority></url>
+  <url><loc>https://jejaksamawi.my/tokoh/pb_yezanya/</loc><priority>0.5</priority></url>
+  <url><loc>https://jejaksamawi.my/tokoh/pb_yigal/</loc><priority>0.5</priority></url>
+  <url><loc>https://jejaksamawi.my/tokoh/pb_yohanan/</loc><priority>0.5</priority></url>
+  <url><loc>https://jejaksamawi.my/tokoh/pb_yohananely/</loc><priority>0.5</priority></url>
+  <url><loc>https://jejaksamawi.my/tokoh/pb_yohanankar/</loc><priority>0.5</priority></url>
+  <url><loc>https://jejaksamawi.my/tokoh/pb_yohanantob/</loc><priority>0.5</priority></url>
+  <url><loc>https://jejaksamawi.my/tokoh/pb_yonatankar/</loc><priority>0.5</priority></url>
+  <url><loc>https://jejaksamawi.my/tokoh/pb_yoyada/</loc><priority>0.5</priority></url>
+  <url><loc>https://jejaksamawi.my/tokoh/pb_yoyakim/</loc><priority>0.5</priority></url>
+  <url><loc>https://jejaksamawi.my/tokoh/pb_yusabhesed/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/tokoh/pedagangkanesh/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/tokoh/pedubaste1/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/tokoh/pedubaste3/</loc><priority>0.5</priority></url>
