@@ -147,7 +147,8 @@
 "6792":["Pleiades, place 626129075 (Arumâ)",571],
 "6862":["1 Tawarikh 24:14",32,"https://www.biblegateway.com/passage/?search=1%20Chronicles%2024%3A14&version=NRSVUE","1 Tawarikh 24:14"],
 "6863":["Yeremia 20:1",32,"https://www.biblegateway.com/passage/?search=Jeremiah%2020%3A1&version=NRSVUE","Yeremia 20:1"],
-"6864":["1 Tawarikh 24:1",32,"https://www.biblegateway.com/passage/?search=1%20Chronicles%2024%3A1&version=NRSVUE","1 Tawarikh 24:1"]
+"6864":["1 Tawarikh 24:1",32,"https://www.biblegateway.com/passage/?search=1%20Chronicles%2024%3A1&version=NRSVUE","1 Tawarikh 24:1"],
+"7119":["al-Zirikli, al-A‘lam, jil. 8, hlm. 110, “Waththab bin Sabiq”",828,"https://shamela.ws/book/12286/7309","jil. 8, hlm. 110, “Waththab bin Sabiq”"]
 },"cards":{
 "abdullahkhalidasid":{"notes":["Bapa mentua beberapa putera Bani Umayyah: anak-anak perempuannya menjadi ibu ‘Abd al-‘Aziz bin ‘Abd al-Malik dan ‘Abd al-Wahid bin Sulaiman (Ibn Hazm)."],"refs":[3546]},
 "ahmadmamun":{"notes":["Anak al-Ma’mun daripada ummu walad (Ibn Hazm)."],"refs":[3576]},
@@ -202,6 +203,7 @@
 "vn_trungtrac":{"notes":["Isteri Thi Sách dari Chu Diên. Pada 40 M beliau bangkit menentang pentadbir Han, Tô Định, lalu mengisytiharkan diri sebagai raja dengan pusat di Mê Linh (Đại Việt sử ký toàn thư).","Kebangkitan itu disertai penduduk Cửu Chân, Nhật Nam dan Hợp Phố (Hou Hanshu).","Tentera Han di bawah Mã Viện menewaskannya; Hou Hanshu mencatat beliau dan adiknya dibunuh."],"dis":"Kronik Việt menyebut Tô Định membunuh Thi Sách, manakala Hou Hanshu hanya menyebut Tô Định mengenakan undang-undang terhadap Trưng Trắc.","yrsrc":"Hou Hanshu; Đại Việt sử ký toàn thư","refs":[5361,5320,5321,5355]},
 "wabar":{"notes":["Anak Umaim menurut riwayat Ibn al-Kalbi (al-Sahari); nama bumi Wabar dikaitkan dengannya. Riwayat yang sama menyelitkan kisah dongeng tentang makhluk an-Nasnas, yang dicatat di sini sebagai legenda sahaja."],"refs":[350]},
 "wandalus":{"notes":["Leluhur sempena nama bangsa Vandal dalam Jadual Bangsa-bangsa Frank (c. 520 M) dan Historia Brittonum §17."],"geonote":"Legenda: peta ikut masyarakat yang mencipta kisah ini (Historia Brittonum, Wales); bukan tanah air bangsa eponim.","refs":[83,85]},
+"waththab_numayri":{"notes":["Amir Harran; wafat di sana (al-Zirikli, al-A‘lam)."],"yrsrc":"al-Zirikli, al-A‘lam","geonote":"Harran, kota yang dikuasainya dan tempat wafatnya.","refs":[7119]},
 "weni":{"notes":["Pegawai yang berkhidmat di bawah Teti, Pepi I dan Merenre I. Autobiografinya di Abydos ialah teks naratif terpanjang Kerajaan Lama. Ia mengisahkan dia mengadili komplot harem terhadap Pepi I, memimpin tentera menentang “penghuni pasir” di timur laut, dan membawa batu dari selatan untuk piramid raja."],"dis":"Lokasi tepat kempen menentang “penghuni pasir” (Sinai atau selatan Kan‘an) dibahaskan.","yrsrc":"Met Museum: julat raja","refs":[16,1486]},
 "yaqazah":{"notes":["Anak Murrah bin Ka‘b; saudara Kilab. Leluhur Bani Makhzum."],"refs":[4512]},
 "yarlagab":{"notes":["Raja Guti ke-7 dalam Senarai Raja Sumeria; memerintah 15 tahun.","Kedudukan dalam pokok: susunan dalam Senarai Raja Sumeria, bukan semestinya bapa."],"yrsrc":"tiada tarikh mutlak","refs":[7]},

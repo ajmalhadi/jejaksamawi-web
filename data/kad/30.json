@@ -156,7 +156,9 @@
 "6926":["Pulpit Commentary, Bible Hub, 2 Raja-raja 12:21",1026,"https://biblehub.com/commentaries/pulpit/2_kings/12.htm#:~:text=For%20Jozachar%20the%20son%20of","2 Raja-raja 12:21"],
 "6935":["Keil, C.F. & Delitzsch, F., Biblical Commentary on the Old Testament, Bible Hub, 2 Raja-raja 12:21",1875,"https://biblehub.com/commentaries/kad/2_kings/12.htm#:~:text=For%20Jozachar%20the%20son%20of","2 Raja-raja 12:21"],
 "6946":["Poole, Matthew, Commentary on the Holy Bible, Bible Hub, 2 Raja-raja 12:21",1881,"https://biblehub.com/commentaries/poole/2_kings/12.htm#21","2 Raja-raja 12:21"],
-"6952":["TDV İslâm Ansiklopedisi, “Celîlî” (M. İpşirli)",700]
+"6952":["TDV İslâm Ansiklopedisi, “Celîlî” (M. İpşirli)",700],
+"7096":["Ibn Khallikan, Wafayat al-A‘yan, jil. 5, hlm. 260, no. 735, “al-Muqallad al-‘Uqaili”",1872,"https://shamela.ws/book/1000/2258","jil. 5, hlm. 260, no. 735, “al-Muqallad al-‘Uqaili”"],
+"7101":["Ibn Khallikan, Wafayat al-A‘yan, jil. 5, hlm. 269, “al-Muqallad al-‘Uqaili”",1872,"https://shamela.ws/book/1000/2267","jil. 5, hlm. 269, “al-Muqallad al-‘Uqaili”"]
 },"cards":{
 "abdghaffarmarwan2":{"notes":["Disenaraikan Ibn Hazm antara anak Marwan II."],"refs":[2562]},
 "abdsyams":{"notes":["Saudara Hasyim; leluhur Bani ‘Abd Syams, termasuk Bani Umayyah."],"refs":[4338,4431]},
@@ -220,6 +222,7 @@
 "sueyya":{"notes":["Anak lelaki sulung Pūšu-kēn, yang membesar dan bersekolah di Assur (British Museum)."],"refs":[0,179]},
 "tm_jandal":{"notes":["Dalam nasab Laila binti Mas‘ud at-Tamimiyyah ad-Darimiyyah, isteri Ali."],"refs":[2479,2482]},
 "ukabah":{"notes":["Dalam nasab Imam Ahmad bin Hanbal (al-Khatib; Ibn Hazm)."],"refs":[2660,3608]},
+"uq_muqallad":{"notes":["Datuk al-Musayyab. Amir Muharisy bin al-Mujalli, penguasa al-Hadithah, juga daripada keturunannya (Ibn Khallikan, Wafayat al-A‘yan)."],"refs":[7096,7101]},
 "ut_ummsaid":{"notes":["Anak ‘Uthman daripada Fatimah binti al-Walid."],"refs":[2467]},
 "zh_ubaidullah":{"notes":["Dalam nasab Ibn Syihab az-Zuhri."],"refs":[2556,2859,4650]}
 }}

@@ -135,7 +135,10 @@
 "6877":["Yeremia 28:1",32,"https://www.biblegateway.com/passage/?search=Jeremiah%2028%3A1&version=NRSVUE","Yeremia 28:1"],
 "6915":["Ellicott, C.J. (peny.), Commentary for English Readers, Bible Hub, Yeremia 36:12",1876,"https://biblehub.com/commentaries/ellicott/jeremiah/36.htm#:~:text=Then%20he%20went%20down%20into","Yeremia 36:12"],
 "7013":["1 Tawarikh 3:20",32,"https://www.biblegateway.com/passage/?search=1%20Chronicles%203%3A20&version=NRSVUE","1 Tawarikh 3:20"],
-"7014":["Cambridge Bible for Schools and Colleges, Bible Hub, 1 Tawarikh 3:20",1879,"https://biblehub.com/commentaries/cambridge/1_chronicles/3.htm#20","1 Tawarikh 3:20"]
+"7014":["Cambridge Bible for Schools and Colleges, Bible Hub, 1 Tawarikh 3:20",1879,"https://biblehub.com/commentaries/cambridge/1_chronicles/3.htm#20","1 Tawarikh 3:20"],
+"7110":["Ibn Khallikan, Wafayat al-A‘yan, jil. 5, hlm. 270, “Mukhlis ad-Daulah Ibn Munqidz”",1872,"https://shamela.ws/book/1000/2268","jil. 5, hlm. 270, “Mukhlis ad-Daulah Ibn Munqidz”"],
+"7117":["Ibn al-‘Adim, Bughyat at-Talab, jil. 3, hlm. 1358, “Usamah bin Mursyid”",1592,"https://shamela.ws/book/10798/1304","jil. 3, hlm. 1358, “Usamah bin Mursyid”"],
+"7118":["Ibn al-‘Adim, Bughyat at-Talab, jil. 3, hlm. 1359, “Usamah bin Mursyid”",1592,"https://shamela.ws/book/10798/1305","jil. 3, hlm. 1359, “Usamah bin Mursyid”"]
 },"cards":{
 "abdullahjafar":{"notes":["Anak Ja‘far dan Asma’ binti ‘Umais, dilahirkan di Habsyah. Terkenal dengan kemurahan hatinya. Suami Zainab al-Kubra binti Ali."],"yrsrc":"Ibn ‘Abd al-Barr, al-Isti‘ab","refs":[4343,4400]},
 "abdulmuin":{"notes":["Dikenali dalam nasab Syarif-syarif Makkah."],"refs":[29,32]},
@@ -172,6 +175,7 @@
 "madri":{"notes":["Mahābhārata Ādi Parva 95: isteri Pāṇḍu."],"refs":[13]},
 "mehetabel":{"notes":["“Nama isterinya Mehetabel, anak perempuan Matred, anak perempuan Mezahab” (Kejadian 36:39)."],"yrsrc":"Kejadian 36","refs":[133,143]},
 "mehmedkocasinan":{"notes":["TDV İslâm Ansiklopedisi (“Koca Sinan Paşa”, M. İpşirli) menyebut Koca Sinan menghantar anaknya Mehmed Pasya ke medan Hungary sebagai serdar."],"geonote":"Sumber tidak menyatakan tempatnya; peta menunjukkan Istanbul, tempat bapanya berkhidmat.","refs":[2903]},
+"mqz_munqidz2":{"notes":["Bapa Nasr dan datuk Muqallad daripada Banu Munqidz (Ibn al-‘Adim, Bughyat at-Talab)."],"yrsrc":"Anggaran generasi: datuk Muqallad, yang wafat pada 450 H / 1059 M (Ibn Khallikan, Wafayat al-A‘yan)","refs":[7117,7118,7110]},
 "muhammadghuri":{"notes":["Ibn Tulun menulis dia amir akhur dan berkahwin dengan puteri Sibay, gabenor Damsyik, yang disebut sebagai “besan” sultan. Bapanya meninggalkannya di kubu Aleppo (al-Ghazzi), dan dia memasuki Damsyik selepas Marj Dabiq pada Isnin 4 Syaaban 922 H.","Pada 923 H Sultan Salim “memberinya jubah kehormatan, memuliakannya dan menempatkannya di turbah bapanya” (Ibn Tulun)."],"yrsrc":"Ibn Tulun, Mufakahat al-Khillan; Najm ad-Din al-Ghazzi, al-Kawakib as-Sa’irah","refs":[4077,4089]},
 "muslimhajjaj":{"notes":["Salah seorang imam huffaz hadis dan penyusun al-Musnad as-Sahih; mengembara ke Iraq, Hijaz, Syam dan Mesir. Antara gurunya Ahmad bin Hanbal dan Ishaq bin Rahawaih (al-Khatib)."],"yrsrc":"al-Khatib, Tarikh Baghdad (no. 7089)","refs":[3619]},
 "nun":{"notes":["Bapa Yusya‘. Dalam nasab Ibn Kathir, Nun ialah anak Afrayim (Efraim) bin Yusuf secara langsung. Bilangan 13:8 menyebut “Hosea bin Nun” daripada suku Efraim, yang kemudiannya dinamakan Musa sebagai Yosua (13:16)."],"dis":"Jarak generasi tidak sepakat: Ibn Kathir meletakkan Nun sebagai anak Afrayim, manakala 1 Tawarikh 7:25–27 meletakkannya sebagai anak Elisyama, dalam rantaian Refah, Telah, Tahan, Ladan, Amihud dan Elisyama. Rantaian itu mempunyai kad sendiri dan Elisyama dihubungkan dengan Nun melalui garisan pautan. Kerana itu garisan ke Afrayim ditanda tidak pasti.","yrsrc":"Bilangan 13:8, 16; tempoh: Encyclopaedia Britannica, “Moses”","refs":[421,830,924,5667,5677]},

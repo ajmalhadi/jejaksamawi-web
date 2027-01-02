@@ -152,7 +152,9 @@
 "7083":["Ezra 5:3–17",32,"https://www.biblegateway.com/passage/?search=Ezra%205%3A3-17&version=NRSVUE","Ezra 5:3–17"],
 "7084":["Ezra 6:6–13",32,"https://www.biblegateway.com/passage/?search=Ezra%206%3A6-13&version=NRSVUE","Ezra 6:6–13"],
 "7085":["Ezra 4:24",32,"https://www.biblegateway.com/passage/?search=Ezra%204%3A24&version=NRSVUE","Ezra 4:24"],
-"7086":["Encyclopaedia Iranica, “Assyria ii. Achaemenid Aθurā”",217,"https://www.iranicaonline.org/articles/assyria-ii/","“Assyria ii. Achaemenid Aθurā”"]
+"7086":["Encyclopaedia Iranica, “Assyria ii. Achaemenid Aθurā”",217,"https://www.iranicaonline.org/articles/assyria-ii/","“Assyria ii. Achaemenid Aθurā”"],
+"7128":["Kamal ad-Din Ibn al-‘Adim, Zubdat al-Halab fi Tarikh Halab, Shamela, hlm. 135",1904,"https://shamela.ws/book/9872/121","hlm. 135"],
+"7140":["Kamal ad-Din Ibn al-‘Adim, Zubdat al-Halab fi Tarikh Halab, Shamela, hlm. 163",1904,"https://shamela.ws/book/9872/149","hlm. 163"]
 },"cards":{
 "abdmanaf":{"notes":["Leluhur Bani Hasyim dan Bani Umayyah."],"refs":[4515]},
 "abubakrmutawakkil":{"notes":["Anak al-Mutawakkil (Ibn Hazm)."],"refs":[3583]},
@@ -217,7 +219,7 @@
 "shim03":{"notes":["Nama ke-3 dalam lajur Shimashki senarai raja dari Susa (Livius: Ebarti). Senarai itu tidak menyebut tempoh pemerintahan atau hubungan keluarga."],"yrsrc":"Senarai Susa tanpa tempoh pemerintahan","refs":[10,102]},
 "tantalus":{"notes":["Bapa Pelops. Epitome Apollodorus mengisahkan beliau merebus anaknya Pelops untuk dihidangkan kepada para dewa."],"dis":"Tradisi menjadikan Tantalus anak Zeus; asal-usulnya tidak dipaparkan. Diletakkan sebagai titik permulaan cabang Pelopid.","refs":[67]},
 "th_abuaqil":{"notes":["Moyang al-Hajjaj; keluarganya dikenali sebagai Bani Abi ‘Aqil daripada Thaqif."],"refs":[2529,3468]},
-"thimal_mirdas":{"notes":["Pemerintah Mirdasid Halab dalam dua tempoh utama: 433–449 H / 1042–1057 M dan 453–454 H / 1061–1062 M (James Wilson, 2023)."],"dis":"Pautan bapa ke Salih bin Mirdas perlu disahkan lanjut melalui EI² (Mirdās, Banū / Ḥalab).","yrsrc":"James Wilson (2023), Glossary (Thimal ibn Salih)","geonote":"Halab (Aleppo), utara Syria.","refs":[6980]},
+"thimal_mirdas":{"notes":["Pemerintah Mirdasid Halab dalam dua tempoh utama: 433–449 H / 1042–1057 M dan 453–454 H / 1061–1062 M (James Wilson, 2023).","Selepas bapanya Salih terbunuh, dia memegang kubu Halab dan saudaranya Nasr memegang kotanya (Ibn al-‘Adim, Zubdat al-Halab).","Dia wafat pada 24 Zulkaedah 454 H / November 1062 M (Ibn al-‘Adim, Zubdat al-Halab)."],"yrsrc":"James Wilson (2023), Glossary (Thimal ibn Salih)","geonote":"Halab (Aleppo), utara Syria.","refs":[6980,7128,7140]},
 "tushratta":{"notes":["Raja Mitanni yang menulis 13 surat dalam arkib Amarna. Dalam surat kepada Amenhotep III, beliau memanggil firaun “saudara, menantu, yang aku kasihi”, kerana anak perempuannya Tadukhepa berkahwin dengan Amenhotep III.","Anak Shuttarna II dan cucu Artatama I. Beliau menaiki takhta ketika masih muda selepas saudaranya Artashumara dibunuh (EA 17).","Surat Amarna EA 17: “Kepada Nibmuaria (Amenhotep III), raja Mesir, saudaraku… beginilah kata Tushratta, raja Mitanni” – salah satu daripada siri surat Tushratta kepada Amenhotep III. Dihubungkan dengan Amenhotep III melalui garisan pautan."],"yrsrc":"Surat Amarna EA 17–29","refs":[460,944,353,570,459,2848]},
 "ummfarwah":{"notes":["Saudara perempuan Abu Bakr; ibunya Hind binti Nuqaid. Abu Bakr mengahwinkannya dengan al-Asy‘ath bin Qais al-Kindi, dan beliau melahirkan Muhammad, Ishaq, Quraibah dan Hababah."],"refs":[2490,3459]},
 "vn_cuthi":{"notes":["Berasal dari Handan. Beliau berkahwin dengan Anh Tề ketika Anh Tề menjadi tebusan di Chang’an (Đại Việt sử ký toàn thư).","Beliau dibunuh bersama anaknya, Triệu Hưng, atas arahan Lữ Gia."],"dis":"Ibu bapanya tidak disebut dalam bahagian yang disemak.","yrsrc":"Đại Việt sử ký toàn thư","refs":[5316,5317]},
