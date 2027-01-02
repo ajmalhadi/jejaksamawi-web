@@ -322,5 +322,9 @@
 ["slav",321,"Puak Slavik Selatan menetap di Balkan barat termasuk wilayah Bosnia sekitar abad ke-6 hingga ke-7 M.","bosnia","pecah",600],
 ["slav",322,"Puak Slavik Selatan menetap di wilayah Duklja/Montenegro sekitar abad ke-6 hingga ke-7 M.","montenegro","pecah",600],
 ["slav",323,"Puak Slavik berhijrah ke wilayah Macedonia antara abad ke-6 hingga ke-8 M.","macedoniautara","pecah",600],
-["turk",324,"Empayar Uthmaniyah menakluki Kerajaan Bosnia pada 1463 M dan menubuhkan Sanjak Bosnia.","bosnia","gabung",1463]
+["turk",324,"Empayar Uthmaniyah menakluki Kerajaan Bosnia pada 1463 M dan menubuhkan Sanjak Bosnia.","bosnia","gabung",1463],
+["shan",325,"Orang Ahom, bangsa Shan dari Burma, memerintah Assam dari 1228 M hingga awal abad ke-19 M.","assam","gabung",1228],
+["arab",326,"Tentera Arab tiba di muara Indus pada 711 M dan menguasai Sindh dalam beberapa tahun.","sindhi","gabung",711],
+["rajput",327,"Antara abad ke-11 hingga ke-14 M ketua Rajput atau berketurunan campuran menggantikan ketua Bhil di Rewakantha. Tahun ini ialah anggaran permulaan tempoh itu.","bhil","gabung",1000],
+["marathi",328,"Selepas dekad 1740-an kuasa Maratha menggulingkan raja-raja Gond dan mengambil wilayah mereka.","gond","gabung",1740]
 ]}
