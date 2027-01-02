@@ -937,6 +937,116 @@ window.CardMedia = (() => {
       url: 'https://commons.wikimedia.org/wiki/File:Lion_Gate,_Hattusa,_Bo%C4%9Fazkale,_%C3%87orum,_Turkey_01.jpg',
       pos: '50% 45%',
       kind: 'Tapak arkeologi'
+    },
+    'lang:arablama': {
+      src: '/assets/card-media/img/lang-arablama.webp',
+      alt: 'Epitaf an-Namara (328 M) dalam bahasa Arab bertulisan Nabati',
+      cap: 'Epitaf an-Namara (328 M) — antara inskripsi bahasa Arab terawal yang ditulis dalam aksara Nabati, kini di Muzium Louvre (AO 4083).',
+      by: 'Marie-Lan Nguyen · Muzium Louvre',
+      from: 'Wikimedia Commons (Domain awam)',
+      url: 'https://commons.wikimedia.org/wiki/File:Epitaph_Imru-l-Qays_Louvre_AO4083.jpg',
+      pos: '50% 48%',
+      kind: 'Inskripsi kuno'
+    },
+    'lang:sayhadic': {
+      src: '/assets/card-media/img/lang-sayhadic.webp',
+      alt: 'Inskripsi batu Sabaean dalam aksara Musnad dari Arab Selatan',
+      cap: 'Serpihan inskripsi Sabaean (Arab Selatan Lama) abad ke-1 M dalam aksara Musnad, kini di Muzium Louvre (AO 7359).',
+      by: 'Muzium Louvre, AO 7359',
+      from: 'Wikimedia Commons (Domain awam)',
+      url: 'https://commons.wikimedia.org/wiki/File:Inscription_Saadil_Louvre_AO7359.jpg',
+      pos: '50% 45%',
+      kind: 'Inskripsi Musnad'
+    },
+    'lang:libyalama': {
+      src: '/assets/card-media/img/lang-libyalama.webp',
+      alt: 'Makam Libyco-Punic di Dougga, Tunisia',
+      cap: 'Makam Libyco-Punic di Dougga, Tunisia — lokasi penemuan inskripsi dwibahasa yang menjadi kunci pentafsiran abjad Libya Purba.',
+      by: 'IssamBarhoumi (CC BY-SA 4.0)',
+      from: 'Wikimedia Commons',
+      url: 'https://commons.wikimedia.org/wiki/File:Libyco-Punic_Mausoleum-_Dougga.jpg',
+      pos: '50% 45%',
+      kind: 'Tapak arkeologi'
+    },
+    'lang:samaria': {
+      src: '/assets/card-media/img/lang-samaria.webp',
+      alt: 'Inskripsi batu Samaria sembilan baris dari Nablus, Palestin',
+      cap: 'Inskripsi Samaria abad ke-13 M dari Nablus, Palestin, kini disimpan di Muzium British.',
+      by: 'Osama Shukir Muhammed Amin (CC BY-SA 4.0)',
+      from: 'Wikimedia Commons',
+      url: 'https://commons.wikimedia.org/wiki/File:Samaritan_Inscription_containing_portion_of_the_Bible_in_nine_lines_of_Hebrew_text,_currently_housed_in_the_British_Museum.jpg',
+      pos: '50% 45%',
+      kind: 'Inskripsi kuno'
+    },
+    'lang:aramaic': {
+      src: '/assets/card-media/img/lang-aramaic.webp',
+      alt: 'Mangkuk tanah liat berinskripsi bahasa Aram',
+      cap: 'Mangkuk tanah liat berinskripsi bahasa Aram dalam koleksi The Metropolitan Museum of Art.',
+      by: 'The Metropolitan Museum of Art (CC0)',
+      from: 'Wikimedia Commons',
+      url: 'https://commons.wikimedia.org/wiki/File:Incantation_bowl_with_Aramaic_inscription_MET_ME86_11_259.jpg',
+      pos: '50% 50%',
+      kind: 'Artifak muzium'
+    },
+    'lang:modhebrew': {
+      src: '/assets/card-media/img/lang-modhebrew.webp',
+      alt: 'Helaian manuskrip Ibrani A.37',
+      cap: 'Manuskrip Ibrani A.37 daripada koleksi Wellcome Collection yang memperlihatkan tradisi tulisan Ibrani segi empat.',
+      by: 'Wellcome Collection (CC BY 4.0)',
+      from: 'Wikimedia Commons',
+      url: 'https://commons.wikimedia.org/wiki/File:Hebrew_manuscript_A.37_Wellcome_L0063627.jpg',
+      pos: '50% 45%',
+      kind: 'Manuskrip Ibrani'
+    },
+    'lang:amharic': {
+      src: '/assets/card-media/img/lang-amharic.webp',
+      alt: 'Kitab dalam tulisan Fidel Ge‘ez di Aksum, Ethiopia',
+      cap: 'Tradisi manuskrip dalam tulisan Fidel Ge‘ez di Aksum, Ethiopia, aksara yang sama digunakan oleh bahasa Amhara.',
+      by: 'Charliefleurene (CC BY 4.0)',
+      from: 'Wikimedia Commons',
+      url: 'https://commons.wikimedia.org/wiki/File:Ethiopia_Aksum_MonksPresentingTheBible.JPG',
+      pos: '50% 40%',
+      kind: 'Manuskrip Ge‘ez'
+    },
+    'lang:turoyo': {
+      src: '/assets/card-media/img/lang-turoyo.webp',
+      alt: 'Batu berinskripsi Suryani di Arkah, Tur Abdin',
+      cap: 'Batu berinskripsi Suryani di Arkah, wilayah Tur Abdin yang menjadi tanah asal komuniti penutur bahasa Turoyo.',
+      by: 'Athra Kado (CC BY-SA 4.0)',
+      from: 'Wikimedia Commons',
+      url: 'https://commons.wikimedia.org/wiki/File:Assyrian_slab_in_Arkah,_Tur_Abdin_(%DC%90%DC%9D%DC%A9%DC%AA%DC%AC%DC%90_%DC%95%DC%92%DC%9D%DC%AC_%DC%A1%DC%A0%DC%9F%DC%90_%DC%A2%DC%9D%DC%9A%DC%90).jpg',
+      pos: '50% 45%',
+      kind: 'Inskripsi Suryani'
+    },
+    'lang:bamum': {
+      src: '/assets/card-media/img/lang-bamum.webp',
+      alt: 'Contoh teks skrip Bamum a-ka-u-ku tahun 1910',
+      cap: 'Teks skrip a-ka-u-ku (1910) yang diasaskan daripada sistem tulisan Bamum ciptaan Sultan Ibrahim Njoya.',
+      by: 'Arkib 1910',
+      from: 'Wikimedia Commons (Domain awam)',
+      url: 'https://commons.wikimedia.org/wiki/File:Shumom-text.jpg',
+      pos: '50% 35%',
+      kind: 'Arkib tulisan'
+    },
+    'lang:malta': {
+      src: '/assets/card-media/img/lang-malta.webp',
+      alt: 'Basilika San Jorge di Victoria, pulau Gozo, Malta',
+      cap: 'Basilika San Jorge di Gozo, Malta — kawasan utama penutur bahasa Malta, satu-satunya bahasa Semitik yang ditulis dalam abjad Latin secara rasmi.',
+      by: 'Diego Delso (CC BY-SA 4.0)',
+      from: 'Wikimedia Commons',
+      url: 'https://commons.wikimedia.org/wiki/File:Bas%C3%ADlica_de_San_Jorge,_Victoria,_isla_de_Gozo,_Malta,_2021-08-22,_DD_11-13_HDR.jpg',
+      pos: '50% 45%',
+      kind: 'Seni bina lokasi'
+    },
+    'lang:hausa': {
+      src: '/assets/card-media/img/lang-hausa.webp',
+      alt: 'Seni bina tradisional Hausa di Kano, Nigeria',
+      cap: 'Seni bina tradisional Hausa di Kano, Nigeria — pusat bersejarah masyarakat penutur bahasa Hausa.',
+      by: 'Anasskoko (CC BY-SA 4.0)',
+      from: 'Wikimedia Commons',
+      url: 'https://commons.wikimedia.org/wiki/File:Hausa_Building_in_Kano_04.jpg',
+      pos: '50% 45%',
+      kind: 'Seni bina lokasi'
     }
   };
 
