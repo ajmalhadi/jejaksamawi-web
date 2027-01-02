@@ -1047,6 +1047,126 @@ window.CardMedia = (() => {
       url: 'https://commons.wikimedia.org/wiki/File:Hausa_Building_in_Kano_04.jpg',
       pos: '50% 45%',
       kind: 'Seni bina lokasi'
+    },
+    'lang:ana': {
+      src: '/assets/card-media/img/lang-ana.webp',
+      alt: 'Ukiran unta dan inskripsi Safaitik di atas batu basalt dari Jordan',
+      cap: 'Ukiran padang pasir dan inskripsi Safaitik (abad ke-1 SM hingga ke-4 M) dari Jordan, kini disimpan di Muzium Jordan.',
+      by: 'Osama Shukir Muhammed Amin (CC BY-SA 4.0)',
+      from: 'Wikimedia Commons',
+      url: 'https://commons.wikimedia.org/wiki/File:Desert_Drawing_and_Safaitic_Inscription_from_Jordan,_1st_century_BCE_to_4th_century_CE._Jordan_Museum.jpg',
+      pos: '50% 45%',
+      kind: 'Inskripsi kuno'
+    },
+    'lang:aramimperial': {
+      src: '/assets/card-media/img/lang-aramimperial.webp',
+      alt: 'Papirus bahasa Aram dari Elephantine bertarikh 402 SM',
+      cap: 'Papirus Elephantine dalam bahasa Aram Imperial bertarikh 10 Mac 402 SM (dokumen Ananiah dan Yehoishema), koleksi Muzium Brooklyn.',
+      by: 'Muzium Brooklyn · Charles Edwin Wilbour',
+      from: 'Wikimedia Commons (Domain awam)',
+      url: 'https://commons.wikimedia.org/wiki/File:Ananiah_Gives_Yehoishema_a_House,_Marh_10,_402_B.C.E,_47.218.88.jpg',
+      pos: '50% 45%',
+      kind: 'Papirus kuno'
+    },
+    'lang:qibti': {
+      src: '/assets/card-media/img/lang-qibti.webp',
+      alt: 'Inskripsi liturgi bahasa Qibti dari Mesir Hulu',
+      cap: 'Inskripsi liturgi bahasa Qibti abad ke-5 hingga ke-6 M dari Mesir Hulu, kini dalam koleksi Muzium Vatican.',
+      by: 'Infinitebistromathics · Muzium Vatican',
+      from: 'Wikimedia Commons (Domain awam)',
+      url: 'https://commons.wikimedia.org/wiki/File:Coptic_liturgic_inscription.JPG',
+      pos: '50% 45%',
+      kind: 'Inskripsi liturgi'
+    },
+    'lang:saba': {
+      src: '/assets/card-media/img/lang-saba.webp',
+      alt: 'Blok batu berinskripsi bahasa Saba dari Arab Selatan',
+      cap: 'Blok batu berinskripsi bahasa Saba abad ke-5 M dari Arab Selatan dalam koleksi Louvre Abu Dhabi.',
+      by: 'Francesco Bini (CC BY-SA 4.0)',
+      from: 'Wikimedia Commons',
+      url: 'https://commons.wikimedia.org/wiki/File:Arabia_meridionale,_blocco_con_iscrizione_sabea,_V_secolo.jpg',
+      pos: '50% 45%',
+      kind: 'Inskripsi kuno'
+    },
+    'lang:eblaite': {
+      src: '/assets/card-media/img/lang-eblaite.webp',
+      alt: 'Acuan tablet tanah liat bertulisan paku dari arkib Ebla',
+      cap: 'Acuan tablet tanah liat bertulisan paku daripada arkib istana diraja Ebla (Tell Mardikh, Syria), dipamerkan di Museo d’Arte Orientale, Rom.',
+      by: 'Davide Mauro (CC BY-SA 4.0)',
+      from: 'Wikimedia Commons',
+      url: 'https://commons.wikimedia.org/wiki/File:Calco_di_tavoletta_in_terracotta_da_Ebla_-_Museo_d%27Arte_Orientale_Roma.jpg',
+      pos: '50% 45%',
+      kind: 'Tablet tulisan paku'
+    },
+    'lang:punik': {
+      src: '/assets/card-media/img/lang-punik.webp',
+      alt: 'Inskripsi dwibahasa Latin dan Neo-Punik di teater Leptis Magna, Libya',
+      cap: 'Gerbang berinskripsi dwibahasa Latin dan Neo-Punik (sekitar 1–2 M) di teater purba Leptis Magna, Libya.',
+      by: 'Papageizichta (CC BY-SA 3.0)',
+      from: 'Wikimedia Commons',
+      url: 'https://commons.wikimedia.org/wiki/File:Inscription_Theatre_Leptis_Magna_Libya.JPG',
+      pos: '50% 48%',
+      kind: 'Inskripsi kuno'
+    },
+    'lang:aramlama': {
+      src: '/assets/card-media/img/lang-aramlama.webp',
+      alt: 'Plat inskripsi batu bersurat Sefire dalam bahasa Aram Lama',
+      cap: 'Dokumentasi plat inskripsi batu bersurat Sefire dalam bahasa Aram Lama dari utara Syria (terbitan Sébastien Ronzevalle).',
+      by: 'Sébastien Ronzevalle',
+      from: 'Wikimedia Commons (Domain awam)',
+      url: 'https://commons.wikimedia.org/wiki/File:Ronzevalle%27s_publication_of_the_Sefire_steles_-_Plate_XLI.jpg',
+      pos: '50% 50%',
+      kind: 'Arkib inskripsi'
+    },
+    'lang:elam': {
+      src: '/assets/card-media/img/lang-elam.webp',
+      alt: 'Tablet tulisan paku dalam bahasa Elam dari zaman Achaemenid',
+      cap: 'Tablet berinskripsi tulisan paku dalam bahasa Elam daripada zaman Achaemenid (559–331 SM), koleksi MARQ.',
+      by: 'Dorieo (CC BY-SA 4.0)',
+      from: 'Wikimedia Commons',
+      url: 'https://commons.wikimedia.org/wiki/File:Tablilla_con_inscripci%C3%B3n_cuneiforme_en_lengua_elamita._Per%C3%ADodo_aquem%C3%A9nida_(559-331_a._C.)_-_MARQ.jpg',
+      pos: '50% 50%',
+      kind: 'Tablet tulisan paku'
+    },
+    'lang:nubialama': {
+      src: '/assets/card-media/img/lang-nubialama.webp',
+      alt: 'Helaian manuskrip perkamen dalam bahasa Nubia Lama dari Qasr Ibrim',
+      cap: 'Helaian perkamen kitab abad ke-9 hingga ke-10 M dalam bahasa Nubia Lama dari Qasr Ibrim, kini di Muzium British (EA 71305).',
+      by: 'Osama Shukir Muhammed Amin (CC BY-SA 4.0)',
+      from: 'Wikimedia Commons',
+      url: 'https://commons.wikimedia.org/wiki/File:Parchment_page_of_a_book,_Liber_Institionis_Michaelis_Archangeli,_written_in_Old_Nubian._9th-10_century_CE._From_Qasr_Ibrahim,_Egypt._British_Museum._EA_71305.jpg',
+      pos: '50% 45%',
+      kind: 'Manuskrip kuno'
+    },
+    'lang:karakhanid': {
+      src: '/assets/card-media/img/lang-karakhanid.webp',
+      alt: 'Peta dunia Mahmud al-Kashgari dalam kitab Diwan Lughat al-Turk',
+      cap: 'Peta dunia Mahmud al-Kashgari dalam manuskrip Diwan Lughat al-Turk (abad ke-11 M), antara karya agung zaman Turki Karakhanid.',
+      by: 'Mahmud al-Kashgari (salinan abad ke-13 M)',
+      from: 'Wikimedia Commons (Domain awam)',
+      url: 'https://commons.wikimedia.org/wiki/File:D%C4%ABw%C4%81n_Lugh%C4%81t_al-Turk_(original).jpg',
+      pos: '50% 48%',
+      kind: 'Manuskrip sejarah'
+    },
+    'lang:melayuklasik': {
+      src: '/assets/card-media/img/lang-melayuklasik.webp',
+      alt: 'Batu Bersurat Terengganu sisi A bertulisan Jawi',
+      cap: 'Batu Bersurat Terengganu (sisi A, bertarikh 702 H / 1303 M) — bukti terawal tulisan Jawi di Alam Melayu.',
+      by: 'Meursault2004 (CC BY-SA 3.0)',
+      from: 'Wikimedia Commons',
+      url: 'https://commons.wikimedia.org/wiki/File:Pr_Trengganu_A.jpg',
+      pos: '50% 45%',
+      kind: 'Inskripsi Jawi'
+    },
+    'lang:georgiakuno': {
+      src: '/assets/card-media/img/lang-georgiakuno.webp',
+      alt: 'Inskripsi batu awal bahasa Georgia di basilika Bolnisi Sioni',
+      cap: 'Inskripsi batu awal bahasa Georgia Kuno dalam aksara Asomtavruli di basilika Bolnisi Sioni (478–493 M), Georgia.',
+      by: 'Oleg Moro (CC BY-SA 4.0)',
+      from: 'Wikimedia Commons',
+      url: 'https://commons.wikimedia.org/wiki/File:Bolnisi.Georgian_Orthodox_basilica_(478%E2%80%93493).Early_inscription.jpg',
+      pos: '50% 45%',
+      kind: 'Inskripsi kuno'
     }
   };
 
