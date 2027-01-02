@@ -2011,7 +2011,7 @@ function succLines(id,link){
   const s=SUCCEED[id], nx=Object.keys(SUCCEED).filter(k=>SUCCEED[k][0]===id&&by[k]);
   if(!s&&!nx.length) return '';
   let h='';
-  if(s){ h+=`<dt>Kedudukan</dt><dd>${esc(s[1])}${s[2]?`<br><span style="opacity:.75">${esc(s[2])}</span>`:''}${s[3]&&s[3].length?`<br><span style="opacity:.6;font-size:.9em">Sumber: ${s[3].map(i=>esc(REFLIST[i])).join('; ')}</span>`:''}</dd>`;
+  if(s){ if(s[1]||s[2]) h+=`<dt>Kedudukan</dt><dd>${esc(s[1]||'')}${s[2]?`${s[1]?'<br>':''}<span style="opacity:.75">${esc(s[2])}</span>`:''}${s[3]&&s[3].length?`<br><span style="opacity:.6;font-size:.9em">Sumber: ${s[3].map(i=>esc(REFLIST[i])).join('; ')}</span>`:''}</dd>`;
     if(s[0]&&by[s[0]]) h+=`<dt>Didahului oleh</dt><dd>${link(s[0])}</dd>`; }
   if(nx.length) h+=`<dt>Digantikan oleh</dt><dd>${nx.map(k=>link(k)).join(', ')}</dd>`;
   return h;
