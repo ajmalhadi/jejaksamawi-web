@@ -5085,6 +5085,7 @@
   <url><loc>https://jejaksamawi.my/bangsa/aram/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/bangsa/armenia/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/bangsa/arya/</loc><priority>0.5</priority></url>
+  <url><loc>https://jejaksamawi.my/bangsa/assam/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/bangsa/assyria/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/bangsa/atoni/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/bangsa/austronesia/</loc><priority>0.5</priority></url>
@@ -5108,9 +5109,12 @@
   <url><loc>https://jejaksamawi.my/bangsa/belarus/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/bangsa/bengali/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/bangsa/betawi/</loc><priority>0.5</priority></url>
+  <url><loc>https://jejaksamawi.my/bangsa/bhil/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/bangsa/bidayuh/</loc><priority>0.5</priority></url>
+  <url><loc>https://jejaksamawi.my/bangsa/bihari/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/bangsa/bikol/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/bangsa/bima/</loc><priority>0.5</priority></url>
+  <url><loc>https://jejaksamawi.my/bangsa/bodo/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/bangsa/bosnia/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/bangsa/breton/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/bangsa/brunei/</loc><priority>0.5</priority></url>
@@ -5141,6 +5145,7 @@
   <url><loc>https://jejaksamawi.my/bangsa/gayo/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/bangsa/georgia/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/bangsa/gokturk/</loc><priority>0.5</priority></url>
+  <url><loc>https://jejaksamawi.my/bangsa/gond/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/bangsa/gorontalo/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/bangsa/goth/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/bangsa/guanche/</loc><priority>0.5</priority></url>
@@ -5180,6 +5185,7 @@
   <url><loc>https://jejaksamawi.my/bangsa/karen/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/bangsa/karia/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/bangsa/karluk/</loc><priority>0.5</priority></url>
+  <url><loc>https://jejaksamawi.my/bangsa/kashmir/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/bangsa/kassite/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/bangsa/katalan/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/bangsa/kayan/</loc><priority>0.5</priority></url>
@@ -5188,6 +5194,7 @@
   <url><loc>https://jejaksamawi.my/bangsa/kelt/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/bangsa/kerinci/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/bangsa/khaldea/</loc><priority>0.5</priority></url>
+  <url><loc>https://jejaksamawi.my/bangsa/khasi/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/bangsa/khazar/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/bangsa/khitan/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/bangsa/khmer/</loc><priority>0.5</priority></url>
@@ -5228,8 +5235,10 @@
   <url><loc>https://jejaksamawi.my/bangsa/maranao/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/bangsa/marathi/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/bangsa/mari/</loc><priority>0.5</priority></url>
+  <url><loc>https://jejaksamawi.my/bangsa/marwari/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/bangsa/media/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/bangsa/mehri/</loc><priority>0.5</priority></url>
+  <url><loc>https://jejaksamawi.my/bangsa/meitei/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/bangsa/melanau/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/bangsa/melayu/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/bangsa/mentawai/</loc><priority>0.5</priority></url>
@@ -5237,14 +5246,17 @@
   <url><loc>https://jejaksamawi.my/bangsa/minahasa/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/bangsa/minangkabau/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/bangsa/minoa/</loc><priority>0.5</priority></url>
+  <url><loc>https://jejaksamawi.my/bangsa/mizo/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/bangsa/moab/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/bangsa/mon/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/bangsa/mongol/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/bangsa/montenegro/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/bangsa/mordvin/</loc><priority>0.5</priority></url>
+  <url><loc>https://jejaksamawi.my/bangsa/munda/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/bangsa/muong/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/bangsa/murut/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/bangsa/nabataea/</loc><priority>0.5</priority></url>
+  <url><loc>https://jejaksamawi.my/bangsa/naga/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/bangsa/nanzhao/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/bangsa/negrito/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/bangsa/nepal/</loc><priority>0.5</priority></url>
@@ -5256,9 +5268,11 @@
   <url><loc>https://jejaksamawi.my/bangsa/norway/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/bangsa/nubiamoden/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/bangsa/numidia/</loc><priority>0.5</priority></url>
+  <url><loc>https://jejaksamawi.my/bangsa/odia/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/bangsa/oksitan/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/bangsa/orangasli/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/bangsa/oranglaut/</loc><priority>0.5</priority></url>
+  <url><loc>https://jejaksamawi.my/bangsa/oraon/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/bangsa/palestin/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/bangsa/pangasinan/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/bangsa/parsi/</loc><priority>0.5</priority></url>
@@ -5290,6 +5304,7 @@
   <url><loc>https://jejaksamawi.my/bangsa/samaria/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/bangsa/sami/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/bangsa/samnit/</loc><priority>0.5</priority></url>
+  <url><loc>https://jejaksamawi.my/bangsa/santal/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/bangsa/sardinia/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/bangsa/sarmatia/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/bangsa/sasak/</loc><priority>0.5</priority></url>
@@ -5298,6 +5313,7 @@
   <url><loc>https://jejaksamawi.my/bangsa/sepanyol/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/bangsa/serb/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/bangsa/shan/</loc><priority>0.5</priority></url>
+  <url><loc>https://jejaksamawi.my/bangsa/sindhi/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/bangsa/sinhala/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/bangsa/sisilia/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/bangsa/slav/</loc><priority>0.5</priority></url>
