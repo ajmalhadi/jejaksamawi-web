@@ -1,4 +1,4 @@
-{"counts":{"sources":1757,"peoples":278,"languages":5023},
+{"counts":{"sources":1761,"peoples":278,"languages":5058},
 "nodes":{"c":["id","n","ar","alt","src","yr","era","parent","side","mum","gs","people_link","extra"],"r":[
 ["adam","Adam","آدم","Adam","q",null,null,null,null,null,231,null,{"age":"930 tahun (Kejadian 5:5)","gen":1,"places":["Turun ke bumi: riwayat menyebut Hind (Sri Lanka/India)","Bertemu Hawa di Arafah (riwayat)"],"prophet":"y"}],
 ["hawa","Hawa","حواء","Eve / Havah","h",null,null,null,"adam",null,null,null,{"qref":"QS al-Baqarah 2:35; al-A‘raf 7:19–27 (“pasanganmu”); nama Hawa daripada hadis dan tafsir","prophet":"df"}],
