@@ -5835,6 +5835,7 @@
   <url><loc>https://jejaksamawi.my/tokoh/alauddinriayat/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/tokoh/alawi1/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/tokoh/alawi2/</loc><priority>0.5</priority></url>
+  <url><loc>https://jejaksamawi.my/tokoh/alawiyyah_numayri/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/tokoh/alazar/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/tokoh/albaniabangsa/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/tokoh/albanus/</loc><priority>0.5</priority></url>
@@ -6130,8 +6131,13 @@
   <url><loc>https://jejaksamawi.my/tokoh/arwamansur/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/tokoh/arwium/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/tokoh/as_habib/</loc><priority>0.5</priority></url>
+  <url><loc>https://jejaksamawi.my/tokoh/as_malik/</loc><priority>0.5</priority></url>
+  <url><loc>https://jejaksamawi.my/tokoh/as_nasr/</loc><priority>0.5</priority></url>
+  <url><loc>https://jejaksamawi.my/tokoh/as_nasyirah/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/tokoh/as_rabiah/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/tokoh/as_rabiahhabib/</loc><priority>0.5</priority></url>
+  <url><loc>https://jejaksamawi.my/tokoh/as_saad/</loc><priority>0.5</priority></url>
+  <url><loc>https://jejaksamawi.my/tokoh/as_sawaah/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/tokoh/asadhasyim/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/tokoh/asadidris/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/tokoh/asadquraisy/</loc><priority>0.5</priority></url>
@@ -6224,6 +6230,7 @@
   <url><loc>https://jejaksamawi.my/tokoh/atikali/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/tokoh/atiq/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/tokoh/atiyemahmud2/</loc><priority>0.5</priority></url>
+  <url><loc>https://jejaksamawi.my/tokoh/atiyyah_mirdas/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/tokoh/atossa/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/tokoh/atpa/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/tokoh/atreus/</loc><priority>0.5</priority></url>
@@ -6325,6 +6332,7 @@
   <url><loc>https://jejaksamawi.my/tokoh/babyloncity/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/tokoh/badkurdi/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/tokoh/badraddinlulu/</loc><priority>0.5</priority></url>
+  <url><loc>https://jejaksamawi.my/tokoh/badran_uqayli/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/tokoh/badriyyahinal/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/tokoh/badriyyahsyaikh/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/tokoh/baghbar/</loc><priority>0.5</priority></url>
@@ -6357,6 +6365,7 @@
   <url><loc>https://jejaksamawi.my/tokoh/baqetbh/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/tokoh/baqir/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/tokoh/baraka/</loc><priority>0.5</priority></url>
+  <url><loc>https://jejaksamawi.my/tokoh/barakah_uqayli/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/tokoh/barakiel/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/tokoh/barakiil/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/tokoh/baranamtara/</loc><priority>0.5</priority></url>
@@ -8303,6 +8312,7 @@
   <url><loc>https://jejaksamawi.my/tokoh/ibrahim/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/tokoh/ibrahim_nasir_hamdan/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/tokoh/ibrahim_sk/</loc><priority>0.5</priority></url>
+  <url><loc>https://jejaksamawi.my/tokoh/ibrahim_uqayli/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/tokoh/ibrahimabdullah/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/tokoh/ibrahimagakavala/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/tokoh/ibrahimamin/</loc><priority>0.5</priority></url>
@@ -9894,6 +9904,7 @@
   <url><loc>https://jejaksamawi.my/tokoh/mahmud_ar/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/tokoh/mahmud_buri/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/tokoh/mahmud_md/</loc><priority>0.5</priority></url>
+  <url><loc>https://jejaksamawi.my/tokoh/mahmud_mirdas/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/tokoh/mahmudaq/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/tokoh/mahmudbayezid2/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/tokoh/mahmudcelaleddin/</loc><priority>0.5</priority></url>
@@ -9952,6 +9963,7 @@
   <url><loc>https://jejaksamawi.my/tokoh/manahath/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/tokoh/manasye/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/tokoh/mandaru/</loc><priority>0.5</priority></url>
+  <url><loc>https://jejaksamawi.my/tokoh/mani_numayri/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/tokoh/manishtushu/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/tokoh/mansamusa/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/tokoh/mansur/</loc><priority>0.5</priority></url>
@@ -10037,6 +10049,7 @@
   <url><loc>https://jejaksamawi.my/tokoh/maysun/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/tokoh/mazin/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/tokoh/mazinsyaiban/</loc><priority>0.5</priority></url>
+  <url><loc>https://jejaksamawi.my/tokoh/mazyad_asadi/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/tokoh/medan/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/tokoh/medonel/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/tokoh/medusasth/</loc><priority>0.5</priority></url>
@@ -10140,6 +10153,16 @@
   <url><loc>https://jejaksamawi.my/tokoh/meulmash/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/tokoh/mezahab/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/tokoh/mhdys/</loc><priority>0.5</priority></url>
+  <url><loc>https://jejaksamawi.my/tokoh/mi_abdqais/</loc><priority>0.5</priority></url>
+  <url><loc>https://jejaksamawi.my/tokoh/mi_abdullah/</loc><priority>0.5</priority></url>
+  <url><loc>https://jejaksamawi.my/tokoh/mi_abubakr/</loc><priority>0.5</priority></url>
+  <url><loc>https://jejaksamawi.my/tokoh/mi_humaid/</loc><priority>0.5</priority></url>
+  <url><loc>https://jejaksamawi.my/tokoh/mi_idris/</loc><priority>0.5</priority></url>
+  <url><loc>https://jejaksamawi.my/tokoh/mi_kaab/</loc><priority>0.5</priority></url>
+  <url><loc>https://jejaksamawi.my/tokoh/mi_mudrik/</loc><priority>0.5</priority></url>
+  <url><loc>https://jejaksamawi.my/tokoh/mi_nasr/</loc><priority>0.5</priority></url>
+  <url><loc>https://jejaksamawi.my/tokoh/mi_rabiah/</loc><priority>0.5</priority></url>
+  <url><loc>https://jejaksamawi.my/tokoh/mi_syaddad/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/tokoh/michaelangelus/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/tokoh/migirdagan/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/tokoh/mihrimah/</loc><priority>0.5</priority></url>
@@ -10159,6 +10182,7 @@
   <url><loc>https://jejaksamawi.my/tokoh/minos/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/tokoh/miranshah/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/tokoh/mirbat/</loc><priority>0.5</priority></url>
+  <url><loc>https://jejaksamawi.my/tokoh/mirdas_kilabi/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/tokoh/miryam/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/tokoh/misirhoca/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/tokoh/misma/</loc><priority>0.5</priority></url>
@@ -10193,6 +10217,20 @@
   <url><loc>https://jejaksamawi.my/tokoh/moulayismail/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/tokoh/moulaysharif/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/tokoh/movakan/</loc><priority>0.5</priority></url>
+  <url><loc>https://jejaksamawi.my/tokoh/mqz_abumalik/</loc><priority>0.5</priority></url>
+  <url><loc>https://jejaksamawi.my/tokoh/mqz_amr1/</loc><priority>0.5</priority></url>
+  <url><loc>https://jejaksamawi.my/tokoh/mqz_amr2/</loc><priority>0.5</priority></url>
+  <url><loc>https://jejaksamawi.my/tokoh/mqz_harith/</loc><priority>0.5</priority></url>
+  <url><loc>https://jejaksamawi.my/tokoh/mqz_hasyim/</loc><priority>0.5</priority></url>
+  <url><loc>https://jejaksamawi.my/tokoh/mqz_makhul/</loc><priority>0.5</priority></url>
+  <url><loc>https://jejaksamawi.my/tokoh/mqz_malik/</loc><priority>0.5</priority></url>
+  <url><loc>https://jejaksamawi.my/tokoh/mqz_muhammad/</loc><priority>0.5</priority></url>
+  <url><loc>https://jejaksamawi.my/tokoh/mqz_munqidz1/</loc><priority>0.5</priority></url>
+  <url><loc>https://jejaksamawi.my/tokoh/mqz_munqidz2/</loc><priority>0.5</priority></url>
+  <url><loc>https://jejaksamawi.my/tokoh/mqz_nasr1/</loc><priority>0.5</priority></url>
+  <url><loc>https://jejaksamawi.my/tokoh/mqz_sarar/</loc><priority>0.5</priority></url>
+  <url><loc>https://jejaksamawi.my/tokoh/mqz_ziyad/</loc><priority>0.5</priority></url>
+  <url><loc>https://jejaksamawi.my/tokoh/mqz_zughaib/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/tokoh/mshaddad/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/tokoh/mt_yaakub/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/tokoh/mtskhetos/</loc><priority>0.5</priority></url>
@@ -10237,6 +10275,7 @@
   <url><loc>https://jejaksamawi.my/tokoh/muhammad_murshid_munqidh/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/tokoh/muhammad_musayyab/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/tokoh/muhammad_sultan_munqidh/</loc><priority>0.5</priority></url>
+  <url><loc>https://jejaksamawi.my/tokoh/muhammad_uqayli/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/tokoh/muhammadabdmalik/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/tokoh/muhammadabisufyan/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/tokoh/muhammadakbarmamun/</loc><priority>0.5</priority></url>
@@ -10511,6 +10550,8 @@
   <url><loc>https://jejaksamawi.my/tokoh/nasiryusufhalab/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/tokoh/nasiryusufmasud/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/tokoh/nasr/</loc><priority>0.5</priority></url>
+  <url><loc>https://jejaksamawi.my/tokoh/nasr1_mirdas/</loc><priority>0.5</priority></url>
+  <url><loc>https://jejaksamawi.my/tokoh/nasr2_mirdas/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/tokoh/nasr_ali_munqidh/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/tokoh/nasr_l/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/tokoh/nasr_munqidh/</loc><priority>0.5</priority></url>
@@ -10614,6 +10655,7 @@
   <url><loc>https://jejaksamawi.my/tokoh/nue001/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/tokoh/nufail/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/tokoh/nuh/</loc><priority>0.5</priority></url>
+  <url><loc>https://jejaksamawi.my/tokoh/numair_amir/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/tokoh/numan3/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/tokoh/numanabushamir/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/tokoh/numanaswad/</loc><priority>0.5</priority></url>
@@ -11507,6 +11549,7 @@
   <url><loc>https://jejaksamawi.my/tokoh/sabghahkhatun/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/tokoh/sabikah/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/tokoh/sabiq_mirdas/</loc><priority>0.5</priority></url>
+  <url><loc>https://jejaksamawi.my/tokoh/sabiq_numayri/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/tokoh/sabium/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/tokoh/sabta/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/tokoh/sabteka/</loc><priority>0.5</priority></url>
@@ -12023,6 +12066,7 @@
   <url><loc>https://jejaksamawi.my/tokoh/sy_wail/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/tokoh/sy_zaid/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/tokoh/sy_zuhair/</loc><priority>0.5</priority></url>
+  <url><loc>https://jejaksamawi.my/tokoh/syabib_numayri/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/tokoh/syafi/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/tokoh/syafii/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/tokoh/syafiisyamil/</loc><priority>0.5</priority></url>
@@ -12441,6 +12485,22 @@
   <url><loc>https://jejaksamawi.my/tokoh/uobos/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/tokoh/upanisadguru/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/tokoh/uplos/</loc><priority>0.5</priority></url>
+  <url><loc>https://jejaksamawi.my/tokoh/uq_abdrahman/</loc><priority>0.5</priority></url>
+  <url><loc>https://jejaksamawi.my/tokoh/uq_abdullah/</loc><priority>0.5</priority></url>
+  <url><loc>https://jejaksamawi.my/tokoh/uq_amr/</loc><priority>0.5</priority></url>
+  <url><loc>https://jejaksamawi.my/tokoh/uq_buraid/</loc><priority>0.5</priority></url>
+  <url><loc>https://jejaksamawi.my/tokoh/uq_hazn/</loc><priority>0.5</priority></url>
+  <url><loc>https://jejaksamawi.my/tokoh/uq_jafar/</loc><priority>0.5</priority></url>
+  <url><loc>https://jejaksamawi.my/tokoh/uq_jauthah/</loc><priority>0.5</priority></url>
+  <url><loc>https://jejaksamawi.my/tokoh/uq_kaab/</loc><priority>0.5</priority></url>
+  <url><loc>https://jejaksamawi.my/tokoh/uq_muhanna/</loc><priority>0.5</priority></url>
+  <url><loc>https://jejaksamawi.my/tokoh/uq_muqallad/</loc><priority>0.5</priority></url>
+  <url><loc>https://jejaksamawi.my/tokoh/uq_qais/</loc><priority>0.5</priority></url>
+  <url><loc>https://jejaksamawi.my/tokoh/uq_rafi/</loc><priority>0.5</priority></url>
+  <url><loc>https://jejaksamawi.my/tokoh/uq_tahfah/</loc><priority>0.5</priority></url>
+  <url><loc>https://jejaksamawi.my/tokoh/uq_ubadah/</loc><priority>0.5</priority></url>
+  <url><loc>https://jejaksamawi.my/tokoh/uq_uqail/</loc><priority>0.5</priority></url>
+  <url><loc>https://jejaksamawi.my/tokoh/uq_zaid/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/tokoh/uqbah/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/tokoh/uqnitum/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/tokoh/uraidhi/</loc><priority>0.5</priority></url>
@@ -12632,6 +12692,7 @@
   <url><loc>https://jejaksamawi.my/tokoh/wathiq/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/tokoh/wathiqibrahim/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/tokoh/wathiqumar/</loc><priority>0.5</priority></url>
+  <url><loc>https://jejaksamawi.my/tokoh/waththab_numayri/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/tokoh/wazeba/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/tokoh/weiziqi/</loc><priority>0.5</priority></url>
   <url><loc>https://jejaksamawi.my/tokoh/wenang/</loc><priority>0.5</priority></url>
